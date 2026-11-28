@@ -1,0 +1,229 @@
+{
+  "period": "daily",
+  "period_start": "2026-11-27",
+  "period_end": "2026-11-28",
+  "fetched_at": "2026-11-28T17:25:14Z",
+  "patches": [
+    {
+      "title": "[bpf-next,v2,2/2] selftests/bpf: Define FUNC_REG_ARG_CNT for LoongArch",
+      "author": "Tiezhu Yang",
+      "url": "https://lore.kernel.org/bpf/20261128091007.25084-3-yangtiezhu@loongson.cn/",
+      "date": "2026-11-28T09:10:07",
+      "series": [
+        {
+          "id": 1225068,
+          "url": "https://patchwork.kernel.org/api/series/1225068/",
+          "web_url": "https://patchwork.kernel.org/series/1225068/",
+          "date": "2026-11-28T09:10:06",
+          "name": "selftests/bpf: Fix uprobe_autoattach test",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1225068/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/2] selftests/bpf: Move FUNC_REG_ARG_CNT to bpf_arch_regs.h",
+      "author": "Tiezhu Yang",
+      "url": "https://lore.kernel.org/bpf/20261128091007.25084-2-yangtiezhu@loongson.cn/",
+      "date": "2026-11-28T09:10:06",
+      "series": [
+        {
+          "id": 1225068,
+          "url": "https://patchwork.kernel.org/api/series/1225068/",
+          "web_url": "https://patchwork.kernel.org/series/1225068/",
+          "date": "2026-11-28T09:10:06",
+          "name": "selftests/bpf: Fix uprobe_autoattach test",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1225068/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,3/3] selftests/bpf: Test loads through __iomem pointers",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/be149a9ba5e6dae5cf5eb536199d1dbbcf629e69.1795834380.git.memxor@gmail.com/",
+      "date": "2026-11-28T02:53:17",
+      "series": [
+        {
+          "id": 1224966,
+          "url": "https://patchwork.kernel.org/api/series/1224966/",
+          "web_url": "https://patchwork.kernel.org/series/1224966/",
+          "date": "2026-11-28T02:53:14",
+          "name": "bpf: Do not follow __iomem pointers",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1224966/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,2/3] bpf: Treat __iomem pointers as scalars",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/52249df7401e63679e1ec5c416ef9b12d3ad318c.1795834380.git.memxor@gmail.com/",
+      "date": "2026-11-28T02:53:16",
+      "series": [
+        {
+          "id": 1224966,
+          "url": "https://patchwork.kernel.org/api/series/1224966/",
+          "web_url": "https://patchwork.kernel.org/series/1224966/",
+          "date": "2026-11-28T02:53:14",
+          "name": "bpf: Do not follow __iomem pointers",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1224966/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,1/3] compiler_types: Emit a BTF type tag for __iomem",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/c4f497b6646542ba7d856ddec7d912b680b017bf.1795834380.git.memxor@gmail.com/",
+      "date": "2026-11-28T02:53:15",
+      "series": [
+        {
+          "id": 1224966,
+          "url": "https://patchwork.kernel.org/api/series/1224966/",
+          "web_url": "https://patchwork.kernel.org/series/1224966/",
+          "date": "2026-11-28T02:53:14",
+          "name": "bpf: Do not follow __iomem pointers",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1224966/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,3/3] selftests/bpf: Test PROBE_MEM loads from invalid addresses",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/44a6c33e241845271afd6f9cd5eb16276003f082.1795829324.git.memxor@gmail.com/",
+      "date": "2026-11-28T01:28:56",
+      "series": [
+        {
+          "id": 1224950,
+          "url": "https://patchwork.kernel.org/api/series/1224950/",
+          "web_url": "https://patchwork.kernel.org/series/1224950/",
+          "date": "2026-11-28T01:28:53",
+          "name": "bpf, x86: Drop the PROBE_MEM address range check under SMAP",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1224950/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/3] bpf, x86: Skip the PROBE_MEM address range check under SMAP",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/f2beca95aa1eb81f00c6baf408c681063e13ce83.1795829324.git.memxor@gmail.com/",
+      "date": "2026-11-28T01:28:55",
+      "series": [
+        {
+          "id": 1224950,
+          "url": "https://patchwork.kernel.org/api/series/1224950/",
+          "web_url": "https://patchwork.kernel.org/series/1224950/",
+          "date": "2026-11-28T01:28:53",
+          "name": "bpf, x86: Drop the PROBE_MEM address range check under SMAP",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1224950/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/3] x86/mm: Resolve BPF exception fixups for user address faults under SMAP",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/0a30eeab6bea7ddfc0202d1970ab1b7f3a4d580c.1795829324.git.memxor@gmail.com/",
+      "date": "2026-11-28T01:28:54",
+      "series": [
+        {
+          "id": 1224950,
+          "url": "https://patchwork.kernel.org/api/series/1224950/",
+          "web_url": "https://patchwork.kernel.org/series/1224950/",
+          "date": "2026-11-28T01:28:53",
+          "name": "bpf, x86: Drop the PROBE_MEM address range check under SMAP",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1224950/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next] libbpf: Fix ALU relocation check for a local value with bit 31 set",
+      "author": "Yonghong Song",
+      "url": "https://lore.kernel.org/bpf/20261127184334.860594-1-yonghong.song@linux.dev/",
+      "date": "2026-11-27T18:43:34",
+      "series": [
+        {
+          "id": 1224783,
+          "url": "https://patchwork.kernel.org/api/series/1224783/",
+          "web_url": "https://patchwork.kernel.org/series/1224783/",
+          "date": "2026-11-27T18:43:34",
+          "name": "[bpf-next] libbpf: Fix ALU relocation check for a local value with bit 31 set",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1224783/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "linux-next: manual merge of the bpf-next tree with the bpf tree",
+      "author": "Mark Brown",
+      "url": "https://lore.kernel.org/bpf/awmn-8pxvHphS_xZ@sirena.org.uk/",
+      "date": "2026-11-27T15:55:39",
+      "series": [
+        {
+          "id": 1224635,
+          "url": "https://patchwork.kernel.org/api/series/1224635/",
+          "web_url": "https://patchwork.kernel.org/series/1224635/",
+          "date": "2026-11-27T15:55:39",
+          "name": "linux-next: manual merge of the bpf-next tree with the bpf tree",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1224635/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "linux-next: manual merge of the bpf-next tree with the bpf tree",
+      "author": "Mark Brown",
+      "url": "https://lore.kernel.org/bpf/awmn4OTEiDdqyi6t@sirena.org.uk/",
+      "date": "2026-11-27T15:55:12",
+      "series": [
+        {
+          "id": 1224634,
+          "url": "https://patchwork.kernel.org/api/series/1224634/",
+          "web_url": "https://patchwork.kernel.org/series/1224634/",
+          "date": "2026-11-27T15:55:12",
+          "name": "linux-next: manual merge of the bpf-next tree with the bpf tree",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1224634/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v10,2/2] selftests/bpf: add selftests for bpf_tcp_ops ecn_init",
+      "author": "Irlanki Sandeep",
+      "url": "https://lore.kernel.org/bpf/20261127133051.2540069-2-irlanki.s@samsung.com/",
+      "date": "2026-11-27T13:30:51",
+      "series": [
+        {
+          "id": 1224491,
+          "url": "https://patchwork.kernel.org/api/series/1224491/",
+          "web_url": "https://patchwork.kernel.org/series/1224491/",
+          "date": "2026-11-27T13:24:09",
+          "name": "bpf: tcp: add ecn_init callback to bpf_tcp_ops",
+          "version": 10,
+          "mbox": "https://patchwork.kernel.org/series/1224491/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v10,1/2] bpf: tcp: add ecn_init callback to bpf_tcp_ops for per-connection ECN",
+      "author": "Irlanki Sandeep",
+      "url": "https://lore.kernel.org/bpf/20261127133051.2540069-1-irlanki.s@samsung.com/",
+      "date": "2026-11-27T13:30:50",
+      "series": [
+        {
+          "id": 1224491,
+          "url": "https://patchwork.kernel.org/api/series/1224491/",
+          "web_url": "https://patchwork.kernel.org/series/1224491/",
+          "date": "2026-11-27T13:24:09",
+          "name": "bpf: tcp: add ecn_init callback to bpf_tcp_ops",
+          "version": 10,
+          "mbox": "https://patchwork.kernel.org/series/1224491/mbox/"
+        }
+      ]
+    }
+  ]
+}
