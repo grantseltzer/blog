@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-11-29T00:00:00Z",
+  "period_start": "2026-11-27",
+  "period_end": "2026-11-28",
+  "patch_count": 13,
+  "thread_count": 7,
+  "top_contributors": ["Kumar Kartikeya Dwivedi", "Irlanki Sandeep", "Tiezhu Yang", "Yonghong Song"],
+  "key_topics": ["verifier", "iomem", "btf", "smap", "x86", "libbpf", "tcp", "selftests"],
+  "overview": "Activity on November 27-28, 2026 was dominated by Kumar Kartikeya Dwivedi, who submitted two series focused on memory-safety improvements in BPF programs. One series adds a BTF type tag for __iomem to prevent the verifier from dereferencing MMIO memory, and a second optimizes PROBE_MEM loads on x86 by removing a redundant address-range check when SMAP is active. Additional contributions included a v10 of the BPF TCP ECN callback series, a libbpf ALU relocation fix, and a selftest portability improvement for LoongArch.",
+  "patches": [
+    {
+      "title": "compiler_types: Emit a BTF type tag for __iomem",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/c4f497b6646542ba7d856ddec7d912b680b017bf.1795834380.git.memxor@gmail.com/",
+      "summary": "Adds a __attribute__((btf_type_tag(\"iomem\"))) annotation to the __iomem qualifier so that the kernel's BTF infrastructure records it as a type tag. This is the foundation of the companion patch that teaches the BPF verifier to treat __iomem-annotated pointers as scalars rather than following them as kernel pointers. Without this annotation the verifier has no reliable way to know at load time that a pointer points into device-mapped I/O memory, where arbitrary dereferences are unsafe.",
+      "related_links": []
+    },
+    {
+      "title": "bpf: Treat __iomem pointers as scalars",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/52249df7401e63679e1ec5c416ef9b12d3ad318c.1795834380.git.memxor@gmail.com/",
+      "summary": "Teaches the BPF verifier to detect the new 'iomem' BTF type tag and mark such pointers as scalars, preventing the verifier from walking them as ordinary kernel memory references. MMIO regions should not be read with standard pointer-chasing logic; treating them as opaque scalars enforces that BPF programs must use proper accessor helpers instead. This closes a potential class of incorrect verifier behavior when BPF programs interact with driver-exposed __iomem pointers.",
+      "related_links": []
+    },
+    {
+      "title": "x86/mm: Resolve BPF exception fixups for user address faults under SMAP",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/0a30eeab6bea7ddfc0202d1970ab1b7f3a4d580c.1795829324.git.memxor@gmail.com/",
+      "summary": "Extends the x86 exception fixup path so that SMAP-triggered faults (user-space address accesses from kernel context) are routed through the BPF exception table when a BPF PROBE_MEM instruction caused them. Currently such faults panic rather than being handled gracefully, because the existing BPF fixup check is bypassed before SMAP triggers. This is prerequisite infrastructure so that the subsequent patch can safely remove the BPF JIT's explicit address-range guard on x86 when SMAP is available.",
+      "related_links": []
+    },
+    {
+      "title": "bpf: tcp: add ecn_init callback to bpf_tcp_ops for per-connection ECN",
+      "author": "Irlanki Sandeep",
+      "url": "https://lore.kernel.org/bpf/20261127133051.2540069-1-irlanki.s@samsung.com/",
+      "summary": "Adds an ecn_init callback to the bpf_tcp_ops struct so that BPF-implemented congestion-control algorithms can override the kernel's default Explicit Congestion Notification (ECN) initialization on a per-connection basis. Without this hook, BPF congestion-control programs cannot influence whether ECN is negotiated during the TCP handshake, limiting their ability to fully control transport behavior. This is v10 of the series, indicating significant iteration in response to reviewer feedback.",
+      "related_links": []
+    },
+    {
+      "title": "libbpf: Fix ALU relocation check for a local value with bit 31 set",
+      "author": "Yonghong Song",
+      "url": "https://lore.kernel.org/bpf/20261127184334.860594-1-yonghong.song@linux.dev/",
+      "summary": "Fixes a bug in libbpf's ALU relocation processing where a local 32-bit value with bit 31 set is incorrectly treated as a negative number during a signed comparison, causing valid relocations to be rejected. The fix adjusts the check to use an unsigned comparison so that values with the high bit set are handled correctly. Without this fix, BPF programs that rely on such constants may fail to load even though the relocation is semantically correct.",
+      "related_links": []
+    }
+  ]
+}
