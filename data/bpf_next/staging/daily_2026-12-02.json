@@ -1,0 +1,1708 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-02",
+  "fetched_at": "2026-12-02T06:39:11Z",
+  "patches": [
+    {
+      "title": "[bpf-next,v2,4/4] riscv, bpf: Remove arch_bpf_trampoline_skip",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261202023237.3775024-5-pulehui@huaweicloud.com/",
+      "date": "2026-12-02T02:32:37",
+      "series": [
+        {
+          "id": 1228812,
+          "url": "https://patchwork.kernel.org/api/series/1228812/",
+          "web_url": "https://patchwork.kernel.org/series/1228812/",
+          "date": "2026-12-02T02:32:33",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1228812/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,3/4] riscv, bpf: Eliminate stop_machine in bpf_arch_text_poke with per-image PLT",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261202023237.3775024-4-pulehui@huaweicloud.com/",
+      "date": "2026-12-02T02:32:36",
+      "series": [
+        {
+          "id": 1228812,
+          "url": "https://patchwork.kernel.org/api/series/1228812/",
+          "web_url": "https://patchwork.kernel.org/series/1228812/",
+          "date": "2026-12-02T02:32:33",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1228812/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/4] riscv, bpf: Reuse tailcall epilogue across tailcall sites",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261202023237.3775024-3-pulehui@huaweicloud.com/",
+      "date": "2026-12-02T02:32:35",
+      "series": [
+        {
+          "id": 1228812,
+          "url": "https://patchwork.kernel.org/api/series/1228812/",
+          "web_url": "https://patchwork.kernel.org/series/1228812/",
+          "date": "2026-12-02T02:32:33",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1228812/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/4] riscv, bpf: Fix forward jump offset calculation during JIT passes",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261202023237.3775024-2-pulehui@huaweicloud.com/",
+      "date": "2026-12-02T02:32:34",
+      "series": [
+        {
+          "id": 1228812,
+          "url": "https://patchwork.kernel.org/api/series/1228812/",
+          "web_url": "https://patchwork.kernel.org/series/1228812/",
+          "date": "2026-12-02T02:32:33",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1228812/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test missing strong typeless ksym in light skeleton",
+      "author": "Thi\u00e9baud Weksteen",
+      "url": "https://lore.kernel.org/bpf/20261202003234.2630157-3-tweek@google.com/",
+      "date": "2026-12-02T00:32:34",
+      "series": [
+        {
+          "id": 1228756,
+          "url": "https://patchwork.kernel.org/api/series/1228756/",
+          "web_url": "https://patchwork.kernel.org/series/1228756/",
+          "date": "2026-12-02T00:32:32",
+          "name": "libbpf: Skip host /proc/kallsyms for typeless ksyms in gen_loader",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228756/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] libbpf: Skip reading /proc/kallsyms for typeless ksyms in gen_loader",
+      "author": "Thi\u00e9baud Weksteen",
+      "url": "https://lore.kernel.org/bpf/20261202003234.2630157-2-tweek@google.com/",
+      "date": "2026-12-02T00:32:33",
+      "series": [
+        {
+          "id": 1228756,
+          "url": "https://patchwork.kernel.org/api/series/1228756/",
+          "web_url": "https://patchwork.kernel.org/series/1228756/",
+          "date": "2026-12-02T00:32:32",
+          "name": "libbpf: Skip host /proc/kallsyms for typeless ksyms in gen_loader",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228756/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,6/6] selftests/bpf: Test programs that share subprogs",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-7-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:39",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,5/6] libbpf: Share subprogs in light skeletons",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-6-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:38",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/6] libbpf, bpftool: Share subprogs between programs",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-5-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:37",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/6] bpf: Take entries at BPF_PROG_LOAD",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:36",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/6] bpf: Check many main programs in one set of insns",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:35",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/6] bpf: Prepare for many main programs in one load",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:34",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,10/10] selftests/bpf: Test typeless module ksym resolution",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-22-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:51",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,09/10] libbpf: Resolve typeless ksyms via KALLSYMS_QUERY_BY_NAME ioctl",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-21-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:50",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,08/10] selftests/proc: Add KALLSYMS_QUERY_* ioctl tests",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-20-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:49",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,07/10] tools: Copy KALLSYMS_QUERY_* definitions to linux/fs.h",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-19-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:48",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,06/10] docs/procfs: Document KALLSYMS_QUERY_* ioctls on /proc/kallsyms",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-18-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:47",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,05/10] kallsyms: Add KALLSYMS_QUERY_BY_ADDR ioctl to /proc/kallsyms",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-17-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:46",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,04/10] kallsyms: Add KALLSYMS_QUERY_BY_NAME ioctl to /proc/kallsyms",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-16-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:45",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,03/10] bpf: Add bpf_kallsyms_query_name()",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-15-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:44",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,02/10] module: Add module_kallsyms_query_name()",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-14-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:43",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,01/10] Documentation: ioctl-number: Add PROCFS_IOCTL_MAGIC range 0x10-0x11",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-13-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:42",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,3/3] selftests/bpf: Run stacktrace_ips raw_tp, tp and fentry tests on arm64",
+      "author": "Andrii Nakryiko",
+      "url": "https://lore.kernel.org/bpf/20261201230247.73877-4-andrii@kernel.org/",
+      "date": "2026-12-01T23:02:47",
+      "series": [
+        {
+          "id": 1228698,
+          "url": "https://patchwork.kernel.org/api/series/1228698/",
+          "web_url": "https://patchwork.kernel.org/series/1228698/",
+          "date": "2026-12-01T23:02:44",
+          "name": "Fix duplicate caller frame in arm64 stack traces",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1228698/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,2/3] selftests/bpf: Add stacktrace_ips test for tracepoint",
+      "author": "Andrii Nakryiko",
+      "url": "https://lore.kernel.org/bpf/20261201230247.73877-3-andrii@kernel.org/",
+      "date": "2026-12-01T23:02:46",
+      "series": [
+        {
+          "id": 1228698,
+          "url": "https://patchwork.kernel.org/api/series/1228698/",
+          "web_url": "https://patchwork.kernel.org/series/1228698/",
+          "date": "2026-12-01T23:02:44",
+          "name": "Fix duplicate caller frame in arm64 stack traces",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1228698/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,1/3] arm64: perf: Don't report the caller twice in caller-regs callchains",
+      "author": "Andrii Nakryiko",
+      "url": "https://lore.kernel.org/bpf/20261201230247.73877-2-andrii@kernel.org/",
+      "date": "2026-12-01T23:02:45",
+      "series": [
+        {
+          "id": 1228698,
+          "url": "https://patchwork.kernel.org/api/series/1228698/",
+          "web_url": "https://patchwork.kernel.org/series/1228698/",
+          "date": "2026-12-01T23:02:44",
+          "name": "Fix duplicate caller frame in arm64 stack traces",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1228698/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2] bpf: orphan prefetched sk on skb_do_redirect",
+      "author": "Nikolay Aleksandrov",
+      "url": "https://lore.kernel.org/bpf/20261201203618.3146031-1-razor@blackwall.org/",
+      "date": "2026-12-01T20:36:18",
+      "series": [
+        {
+          "id": 1228620,
+          "url": "https://patchwork.kernel.org/api/series/1228620/",
+          "web_url": "https://patchwork.kernel.org/series/1228620/",
+          "date": "2026-12-01T20:36:18",
+          "name": "[bpf-next,v2] bpf: orphan prefetched sk on skb_do_redirect",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1228620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,4/4] selftests/bpf: Add light skeleton struct_ops tests",
+      "author": "Siddharth Nayyar",
+      "url": "https://lore.kernel.org/bpf/20261201-lskel-struct-ops-v3-4-057f3d23ac0c@google.com/",
+      "date": "2026-12-01T17:33:40",
+      "series": [
+        {
+          "id": 1228455,
+          "url": "https://patchwork.kernel.org/api/series/1228455/",
+          "web_url": "https://patchwork.kernel.org/series/1228455/",
+          "date": "2026-12-01T17:33:36",
+          "name": "bpf: Support struct_ops in light skeletons",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1228455/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,3/4] bpftool: Generate attach and detach for struct_ops in light skeletons",
+      "author": "Siddharth Nayyar",
+      "url": "https://lore.kernel.org/bpf/20261201-lskel-struct-ops-v3-3-057f3d23ac0c@google.com/",
+      "date": "2026-12-01T17:33:39",
+      "series": [
+        {
+          "id": 1228455,
+          "url": "https://patchwork.kernel.org/api/series/1228455/",
+          "web_url": "https://patchwork.kernel.org/series/1228455/",
+          "date": "2026-12-01T17:33:36",
+          "name": "bpf: Support struct_ops in light skeletons",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1228455/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,2/4] libbpf: Support struct_ops in light skeleton loader",
+      "author": "Siddharth Nayyar",
+      "url": "https://lore.kernel.org/bpf/20261201-lskel-struct-ops-v3-2-057f3d23ac0c@google.com/",
+      "date": "2026-12-01T17:33:38",
+      "series": [
+        {
+          "id": 1228455,
+          "url": "https://patchwork.kernel.org/api/series/1228455/",
+          "web_url": "https://patchwork.kernel.org/series/1228455/",
+          "date": "2026-12-01T17:33:36",
+          "name": "bpf: Support struct_ops in light skeletons",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1228455/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,1/4] bpf: Support struct_ops with object BTF",
+      "author": "Siddharth Nayyar",
+      "url": "https://lore.kernel.org/bpf/20261201-lskel-struct-ops-v3-1-057f3d23ac0c@google.com/",
+      "date": "2026-12-01T17:33:37",
+      "series": [
+        {
+          "id": 1228455,
+          "url": "https://patchwork.kernel.org/api/series/1228455/",
+          "web_url": "https://patchwork.kernel.org/series/1228455/",
+          "date": "2026-12-01T17:33:36",
+          "name": "bpf: Support struct_ops in light skeletons",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1228455/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,5/5] selftests/bpf: Add preemption recursion test for tracing programs",
+      "author": "Mike Bazov",
+      "url": "https://lore.kernel.org/bpf/20261201-bpf-preempt-v2-r2-v5-5-a6bb30daae35@sentinelone.com/",
+      "date": "2026-12-01T15:32:16",
+      "series": [
+        {
+          "id": 1228314,
+          "url": "https://patchwork.kernel.org/api/series/1228314/",
+          "web_url": "https://patchwork.kernel.org/series/1228314/",
+          "date": "2026-12-01T15:32:12",
+          "name": "bpf: Check recursion per task for preemptible programs",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1228314/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,4/5] bpf: Remove the per-CPU recursion counter of programs",
+      "author": "Mike Bazov",
+      "url": "https://lore.kernel.org/bpf/20261201-bpf-preempt-v2-r2-v5-4-a6bb30daae35@sentinelone.com/",
+      "date": "2026-12-01T15:32:15",
+      "series": [
+        {
+          "id": 1228314,
+          "url": "https://patchwork.kernel.org/api/series/1228314/",
+          "web_url": "https://patchwork.kernel.org/series/1228314/",
+          "date": "2026-12-01T15:32:12",
+          "name": "bpf: Check recursion per task for preemptible programs",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1228314/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,3/5] bpf: Check program recursion per task via bpf_ctx",
+      "author": "Mike Bazov",
+      "url": "https://lore.kernel.org/bpf/20261201-bpf-preempt-v2-r2-v5-3-a6bb30daae35@sentinelone.com/",
+      "date": "2026-12-01T15:32:14",
+      "series": [
+        {
+          "id": 1228314,
+          "url": "https://patchwork.kernel.org/api/series/1228314/",
+          "web_url": "https://patchwork.kernel.org/series/1228314/",
+          "date": "2026-12-01T15:32:12",
+          "name": "bpf: Check recursion per task for preemptible programs",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1228314/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,2/5] bpf: Mark programs that keep per-CPU state",
+      "author": "Mike Bazov",
+      "url": "https://lore.kernel.org/bpf/20261201-bpf-preempt-v2-r2-v5-2-a6bb30daae35@sentinelone.com/",
+      "date": "2026-12-01T15:32:13",
+      "series": [
+        {
+          "id": 1228314,
+          "url": "https://patchwork.kernel.org/api/series/1228314/",
+          "web_url": "https://patchwork.kernel.org/series/1228314/",
+          "date": "2026-12-01T15:32:12",
+          "name": "bpf: Check recursion per task for preemptible programs",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1228314/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,1/5] bpf: Avoid per-CPU private stack in preemptible tracing progs",
+      "author": "Mike Bazov",
+      "url": "https://lore.kernel.org/bpf/20261201-bpf-preempt-v2-r2-v5-1-a6bb30daae35@sentinelone.com/",
+      "date": "2026-12-01T15:32:12",
+      "series": [
+        {
+          "id": 1228314,
+          "url": "https://patchwork.kernel.org/api/series/1228314/",
+          "web_url": "https://patchwork.kernel.org/series/1228314/",
+          "date": "2026-12-01T15:32:12",
+          "name": "bpf: Check recursion per task for preemptible programs",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1228314/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/4] riscv, bpf: Remove arch_bpf_trampoline_skip",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261201133404.2227100-5-pulehui@huaweicloud.com/",
+      "date": "2026-12-01T13:34:04",
+      "series": [
+        {
+          "id": 1228160,
+          "url": "https://patchwork.kernel.org/api/series/1228160/",
+          "web_url": "https://patchwork.kernel.org/series/1228160/",
+          "date": "2026-12-01T13:34:01",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228160/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/4] riscv, bpf: Eliminate stop_machine in bpf_arch_text_poke with per-image PLT",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261201133404.2227100-4-pulehui@huaweicloud.com/",
+      "date": "2026-12-01T13:34:03",
+      "series": [
+        {
+          "id": 1228160,
+          "url": "https://patchwork.kernel.org/api/series/1228160/",
+          "web_url": "https://patchwork.kernel.org/series/1228160/",
+          "date": "2026-12-01T13:34:01",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228160/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/4] riscv, bpf: Reuse tailcall epilogue across tailcall sites",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261201133404.2227100-3-pulehui@huaweicloud.com/",
+      "date": "2026-12-01T13:34:02",
+      "series": [
+        {
+          "id": 1228160,
+          "url": "https://patchwork.kernel.org/api/series/1228160/",
+          "web_url": "https://patchwork.kernel.org/series/1228160/",
+          "date": "2026-12-01T13:34:01",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228160/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/4] riscv, bpf: Fix forward jump offset calculation during JIT passes",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261201133404.2227100-2-pulehui@huaweicloud.com/",
+      "date": "2026-12-01T13:34:01",
+      "series": [
+        {
+          "id": 1228160,
+          "url": "https://patchwork.kernel.org/api/series/1228160/",
+          "web_url": "https://patchwork.kernel.org/series/1228160/",
+          "date": "2026-12-01T13:34:01",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228160/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,73/73] sched_ext: Treat a cancelled program as a scheduler error",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/48315625f3762d677648ac0786736eec034c54c2.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:40",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,72/73] bpf: Give cancelled tcp_congestion_ops programs values that TCP can take",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/b320b07cf2d2cb83b9c4e67653f4d2faa1691712.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:39",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,71/73] bpf: Let a struct_ops say what a cancelled program returns",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/cb007f163bf69529d824f96a66358f60e2e309d2.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:38",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,70/73] bpf: Tell struct_ops when cancel_exit returns to the kernel",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/44fb85933f86c5a16bf392203cf38d26da79c013.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:37",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,69/73] bpf: Tell struct_ops when a program was cancelled",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/180df8546fd4e33593235d9d7b327b34ed251768.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:36",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,68/73] bpf: End the path at a call of a global subprog that never returns",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/b79b894f7f95054a4c3599b452bfcf809509e347.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:35",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,67/73] bpf: Run the cleanup pads of a program when the kernel cancels it",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/c91da650d0f96b6dd6931fe5f3cefa87de1f362c.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:34",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,66/73] bpf: Let the entry of a cleanup pad save the pointers of the frame",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/89473c9bc0bb2af9568d1a2bc5a5d964c1a80d7d.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:33",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,65/73] bpf: Emit the stub, the entry and the remainder of a cleanup pad",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/2017e4f48d394a7bdc4ab1d90744b47dab9cd0dc.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:32",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,64/73] bpf: Find the code that a cleanup pad can reach",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/7f9d2815cc3feaddff9dc26e1e877edc8331dab3.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:31",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,63/73] bpf: Reject a program whose cleanup pad a cancellation cannot enter",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/eb3cae5e701839f5bf7fb0cc0fc0b3dac0bb26a1.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:30",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,62/73] bpf: Verify a cleanup pad for a frame that is cancelled",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/d30b79d55c51927d30291f56c53736277aa5a017.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:29",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,61/73] bpf: Add a landing pad per site for frames that are cancelled already",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/7adbbae50be39a7b77951714321113cc930dd9fc.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:28",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,60/73] bpf: Don't let hidden stack words turn on the private stack",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/d732b4bfe44c57e2efe36639e3896b4f57d32071.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:27",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,59/73] bpf: Find the landing pads of a program that can only clean up",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/a3b68558d9d7ecb9df6a8ddc6be93977ae0baec4.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:26",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,58/73] bpf: Check that a helper whose callback may unwind has an unwind label",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/2907dc24ce96eb35a94b4d43a2b89928b3284905.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:25",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,57/73] bpf: Use cancel_exit to leave a frame that the kernel cancels",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/c5e56b187b3084f1dfbe6e87cb20bc59a8102015.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:24",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,56/73] bpf, arm64: Return to cancel_goto at cancel_exit",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/4e1716756dec0d2da119d6946b804f040774bd5f.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:23",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,55/73] bpf, x86: Return to cancel_goto at cancel_exit",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/d93ef0588fdf5a085a82fb51af9991bfa20afef5.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:22",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,54/73] bpf, x86: Put the landing of unwind_goto after the function",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/3ff89e4cf0fd193cf30bbd455cf9567484c8f70e.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:21",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,53/73] bpf: Give the unwind label of a helper a second way in",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/8880338a36e9af1e3ce6bd5b94ae675f70c62bdf.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:20",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,52/73] bpf: Add cancel_goto and cancel_exit, which only the verifier emits",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/a4248a12ea719ecec9a0ef1c59d33bb20808ff47.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:19",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,51/73] bpf: Log why a call is a site and which functions cannot be cancelled",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/90b48c3d28c7a042a23f4acd5f41fbecc048cf48.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:18",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,50/73] bpf: Reject a program that has no landing pad for a fault in arena",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/1c939772ffa4ca6566a0ae0956b0750751b436e8.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:17",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,49/73] bpf: Cancel the program when the time of its own may_goto is up",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/33bbfdec2a3e0b6c2d26bfddc849feeb82d0ec2c.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:16",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,48/73] bpf: Find at a site that a frame holds more than a landing pad releases",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/6cfcc9682569a0a297a8b65a8a858d8757cf6c97.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:15",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,47/73] bpf: Remove the stack walk of bpf_throw()",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/371b1a748170595d41456a8c2b3114d5f02535c6.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:14",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,46/73] powerpc64/bpf: Remove the exception boundary",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/efe7c56faccfc6d0130a18e4d0aa43338906f2ee.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:13",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,45/73] s390/bpf: Remove the exception boundary",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/080d6c27146fdc871f1d9310ed2df195f5d06b4e.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:12",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,44/73] bpf, arm64: Remove the exception boundary",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/6acf484c7ba69966f5aecd07de97d2dfc4545093.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:11",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,43/73] bpf, x86: Remove the exception boundary",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/86ea7ea84710219eeeff436b2297038a711c5641.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:10",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,42/73] bpf: Make bpf_throw() cancel the program through landing pads",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/9f9cdb72e790f401e478cde3ef95cbe42d953427.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:09",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,41/73] bpf: Keep a reference of the caller that a function finds NULL",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/a13ffe09c9e58e7e4bd98bbded5aede8892b355e.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:08",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,40/73] bpf: Let landing pads pass on the value of unwind_exit",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/c5f4b5cf5524039b76b9dd30e1ebd8066c45a100.1796099738.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:07",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,39/73] bpf: Refuse freplace on a function that can unwind",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/a09358564d03e7a1da849fa23b256545ad6983f7.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:06",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,38/73] bpf: Keep R0, R6-R9 and the stack live at a call of bpf_throw()",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/d4841e0e6cad7e582c97e1d926c7ec23b931e1d5.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:05",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,37/73] bpf: Share one landing pad among accesses to arena where nothing is held",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/cdd0d9363bab572b864d410ecf77c6e83af94e31.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:04",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,36/73] bpf: Cancel a program at a fault in arena",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/85a0e0f6e6efc12be58fd3a7765d8ff07ef58731.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:03",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,35/73] bpf: Let a register be the location of a lock in a global variable",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/a9ef564d41d3b17272dee886888db87213cb6b02.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:02",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,34/73] bpf, arm64: Go to the landing pad when an access to arena faults",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/c7f6421594920e787ff61de88091f86437e639e9.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:01",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,33/73] bpf, x86: Go to the landing pad when an access to arena faults",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/73c248bdef0ac4f7ffadffc76449d8caeb915bd7.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:39:00",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,32/73] bpf: Give unwind_goto a 32 bit offset and prepare it for arena accesses",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/2a69678e18dae2f7cecaeca35a5c461c6989de42.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:59",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,31/73] bpf: Give a callee a hidden slot for the reference that it is handed",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/2a0ba738d3b79890759270c0f02f510ffbb28481.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:58",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,30/73] bpf: Let a call clear the hidden slot of what its callee releases",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/95d7f16ef4483a76c6301815e9c1331bb9bb2a7c.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:57",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,29/73] bpf: Let a callee hold a reference that its call hands over",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/8b9397f5cbbf2090d16e197ef9ca822494fdff8d.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:56",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,28/73] bpf: Let hidden slots follow what a subprog does for its caller",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/34d26948820d3bdbeea1541cc08b691feee86ad4.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:55",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,27/73] bpf: Restore the sections of the call when a frame is cancelled",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/1a6321d2664b8e4e080eecfed9a4921f849f5463.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:54",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,26/73] bpf: Use hidden slots for a pointer that has no location at a site",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/883a9ff65366f6b2c07484aa438929846ba5aec2.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:53",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,25/73] bpf: Add hidden stack slots for landing pads",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/d900a27eff4df580fd1b0853ae793975435194c6.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:52",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,24/73] bpf: Record what each call acquires and releases",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/e20a17a5d172179e6c13276b6fe9747e213a078a.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:51",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,23/73] bpf: Record why a callee is cancelled when its call gets no landing pad",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/84622434259f3f790fae380cb5c1f2f866c11cdb.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:50",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,22/73] bpf: Let a may_goto that the verifier adds go to its landing pad only",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/597464264538bb260baa90d8cc6b6e600bb39c9b.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:49",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,21/73] bpf: Add unwind_goto after helpers with a callback",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/5f8f3b50bf8a5eb438f1f0a17f314d5ebcb9d5aa.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:48",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,20/73] bpf: Let the kernel cancel a frame that holds references",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/3807a9e9427b69174b6357180ffadb7c8ae117f9.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:47",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,19/73] bpf: Check pointers for NULL in landing pads",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/bb98568a64183cb6bdc34de618e044630542cb59.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:46",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,18/73] bpf: Release iterators and dynptrs in landing pads",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/f32dcb0322ac1c989f9709dd3862fa49e24e2f26.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:45",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,17/73] bpf: Release references in landing pads",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/a7ca92501a95cb12865fd4706c4315afa6c3c2ae.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:44",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,16/73] bpf: Let the kernel cancel a program in a global subprog",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/ffa8d6e5c92f5e940bfa79d771a9b3f860f55e06.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:43",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,15/73] bpf: Add unwind_goto after calls of subprogs",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/41bf0d2933ec449a5c55a45416f89680de6dab1f.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:42",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,14/73] bpf: Release locks and irq flags in landing pads",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/c7e17d518ecdeffd0b921825802de8b5bc53bcc6.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:41",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v1,13/73] bpf: Emit landing pads that leave RCU sections",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/053e15f2f31d56bcf2387a5040ca7fdaa0b5fc27.1796099737.git.memxor@gmail.com/",
+      "date": "2026-12-01T04:38:40",
+      "series": [
+        {
+          "id": 1227620,
+          "url": "https://patchwork.kernel.org/api/series/1227620/",
+          "web_url": "https://patchwork.kernel.org/series/1227620/",
+          "date": "2026-12-01T04:38:27",
+          "name": "Cancellations",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1227620/mbox/"
+        }
+      ]
+    }
+  ]
+}
