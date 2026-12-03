@@ -1,0 +1,1623 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-02",
+  "period_end": "2026-12-03",
+  "fetched_at": "2026-12-03T11:04:08Z",
+  "patches": [
+    {
+      "title": "[bpf-next] bpf: Remove unused fields of struct bpf_map_owner",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203014849.2762107-1-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T01:48:49",
+      "series": [
+        {
+          "id": 1230048,
+          "url": "https://patchwork.kernel.org/api/series/1230048/",
+          "web_url": "https://patchwork.kernel.org/series/1230048/",
+          "date": "2026-12-03T01:48:49",
+          "name": "[bpf-next] bpf: Remove unused fields of struct bpf_map_owner",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230048/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/3] selftests/bpf: Test global functions that are checked once",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203012720.2449662-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T01:27:20",
+      "series": [
+        {
+          "id": 1230034,
+          "url": "https://patchwork.kernel.org/api/series/1230034/",
+          "web_url": "https://patchwork.kernel.org/series/1230034/",
+          "date": "2026-12-03T01:27:17",
+          "name": "bpf: Speed up loads with entries",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230034/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/3] bpf: Check a global function once for all entries",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203012720.2449662-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T01:27:19",
+      "series": [
+        {
+          "id": 1230034,
+          "url": "https://patchwork.kernel.org/api/series/1230034/",
+          "web_url": "https://patchwork.kernel.org/series/1230034/",
+          "date": "2026-12-03T01:27:17",
+          "name": "bpf: Speed up loads with entries",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230034/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/3] bpf: Limit the passes of an entry to the functions that it calls",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203012720.2449662-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T01:27:18",
+      "series": [
+        {
+          "id": 1230034,
+          "url": "https://patchwork.kernel.org/api/series/1230034/",
+          "web_url": "https://patchwork.kernel.org/series/1230034/",
+          "date": "2026-12-03T01:27:17",
+          "name": "bpf: Speed up loads with entries",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230034/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/1] selftests/bpf: Check shift counts across operand register pairs",
+      "author": "Ramin Moussavi",
+      "url": "https://lore.kernel.org/bpf/20261202221801.3863568-2-ramin.moussavi@yacoub.de/",
+      "date": "2026-12-02T22:18:01",
+      "series": [
+        {
+          "id": 1229977,
+          "url": "https://patchwork.kernel.org/api/series/1229977/",
+          "web_url": "https://patchwork.kernel.org/series/1229977/",
+          "date": "2026-12-02T22:18:01",
+          "name": "selftests/bpf: cover shift counts over all operand register pairs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229977/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,7/7] selftests/bpf: Test programs that share subprogs",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202212743.647706-8-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T21:27:43",
+      "series": [
+        {
+          "id": 1229956,
+          "url": "https://patchwork.kernel.org/api/series/1229956/",
+          "web_url": "https://patchwork.kernel.org/series/1229956/",
+          "date": "2026-12-02T21:27:36",
+          "name": "bpf: Share subprogs between programs",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1229956/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,6/7] libbpf: Share subprogs in light skeletons",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202212743.647706-7-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T21:27:42",
+      "series": [
+        {
+          "id": 1229956,
+          "url": "https://patchwork.kernel.org/api/series/1229956/",
+          "web_url": "https://patchwork.kernel.org/series/1229956/",
+          "date": "2026-12-02T21:27:36",
+          "name": "bpf: Share subprogs between programs",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1229956/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,5/7] libbpf, bpftool: Share subprogs between programs",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202212743.647706-6-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T21:27:41",
+      "series": [
+        {
+          "id": 1229956,
+          "url": "https://patchwork.kernel.org/api/series/1229956/",
+          "web_url": "https://patchwork.kernel.org/series/1229956/",
+          "date": "2026-12-02T21:27:36",
+          "name": "bpf: Share subprogs between programs",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1229956/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,4/7] bpf: Take entries at BPF_PROG_LOAD",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202212743.647706-5-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T21:27:40",
+      "series": [
+        {
+          "id": 1229956,
+          "url": "https://patchwork.kernel.org/api/series/1229956/",
+          "web_url": "https://patchwork.kernel.org/series/1229956/",
+          "date": "2026-12-02T21:27:36",
+          "name": "bpf: Share subprogs between programs",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1229956/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,3/7] bpf: Generate landing pads for many main programs",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202212743.647706-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T21:27:39",
+      "series": [
+        {
+          "id": 1229956,
+          "url": "https://patchwork.kernel.org/api/series/1229956/",
+          "web_url": "https://patchwork.kernel.org/series/1229956/",
+          "date": "2026-12-02T21:27:36",
+          "name": "bpf: Share subprogs between programs",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1229956/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,2/7] bpf: Check many main programs in one set of insns",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202212743.647706-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T21:27:38",
+      "series": [
+        {
+          "id": 1229956,
+          "url": "https://patchwork.kernel.org/api/series/1229956/",
+          "web_url": "https://patchwork.kernel.org/series/1229956/",
+          "date": "2026-12-02T21:27:36",
+          "name": "bpf: Share subprogs between programs",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1229956/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,1/7] bpf: Prepare for many main programs in one load",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202212743.647706-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T21:27:37",
+      "series": [
+        {
+          "id": 1229956,
+          "url": "https://patchwork.kernel.org/api/series/1229956/",
+          "web_url": "https://patchwork.kernel.org/series/1229956/",
+          "date": "2026-12-02T21:27:36",
+          "name": "bpf: Share subprogs between programs",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1229956/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/2] selftests/bpf: Test missing strong typeless ksym in light skeleton",
+      "author": "Thi\u00e9baud Weksteen",
+      "url": "https://lore.kernel.org/bpf/20261202212151.1288936-3-tweek@google.com/",
+      "date": "2026-12-02T21:21:51",
+      "series": [
+        {
+          "id": 1229943,
+          "url": "https://patchwork.kernel.org/api/series/1229943/",
+          "web_url": "https://patchwork.kernel.org/series/1229943/",
+          "date": "2026-12-02T21:21:49",
+          "name": "libbpf: Skip host /proc/kallsyms for typeless ksyms in gen_loader",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1229943/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/2] libbpf: Skip reading /proc/kallsyms for typeless ksyms in gen_loader",
+      "author": "Thi\u00e9baud Weksteen",
+      "url": "https://lore.kernel.org/bpf/20261202212151.1288936-2-tweek@google.com/",
+      "date": "2026-12-02T21:21:50",
+      "series": [
+        {
+          "id": 1229943,
+          "url": "https://patchwork.kernel.org/api/series/1229943/",
+          "web_url": "https://patchwork.kernel.org/series/1229943/",
+          "date": "2026-12-02T21:21:49",
+          "name": "libbpf: Skip host /proc/kallsyms for typeless ksyms in gen_loader",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1229943/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,17/17] Documentation/bpf: Document BPF OOM handling and kfuncs",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-18-bgardon@google.com/",
+      "date": "2026-12-02T21:04:07",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,16/17] selftests/bpf: Add bpf_mem_cgroup_raise_max() OOM test",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-17-bgardon@google.com/",
+      "date": "2026-12-02T21:04:06",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,15/17] mm, bpf: introduce bpf_mem_cgroup_raise_max() kfunc",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-16-bgardon@google.com/",
+      "date": "2026-12-02T21:04:05",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,14/17] selftests/bpf: Add negative and verifier tests for BPF OOM kfuncs",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-15-bgardon@google.com/",
+      "date": "2026-12-02T21:04:04",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,13/17] selftests/bpf: Add bpf_oom_proactive_kill() proactive OOM test",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-14-bgardon@google.com/",
+      "date": "2026-12-02T21:04:03",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,12/17] mm, bpf: introduce bpf_oom_proactive_kill() for proactive OOM prevention",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-13-bgardon@google.com/",
+      "date": "2026-12-02T21:04:02",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,11/17] selftests/bpf: Add systemd-oomd style OOM policy test",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-12-bgardon@google.com/",
+      "date": "2026-12-02T21:04:01",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,10/17] selftests/bpf: Add PSI tracepoint OOM test",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-11-bgardon@google.com/",
+      "date": "2026-12-02T21:04:00",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,09/17] selftests/bpf: Enable CONFIG_PSI",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-10-bgardon@google.com/",
+      "date": "2026-12-02T21:03:59",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,08/17] mm, bpf: allow calling bpf_out_of_memory() from a PSI tracepoint",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-9-bgardon@google.com/",
+      "date": "2026-12-02T21:03:58",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,07/17] sched/psi: add cgroup_id field to psi_group structure",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-8-bgardon@google.com/",
+      "date": "2026-12-02T21:03:57",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,06/17] sched/psi: add a tracepoint to psi_avgs_work()",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-7-bgardon@google.com/",
+      "date": "2026-12-02T21:03:56",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,05/17] selftests/bpf: Add BPF OOM struct ops test",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-6-bgardon@google.com/",
+      "date": "2026-12-02T21:03:55",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,04/17] mm, bpf: introduce bpf_out_of_memory() BPF kfunc",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-5-bgardon@google.com/",
+      "date": "2026-12-02T21:03:54",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,03/17] mm, bpf: introduce bpf_oom_kill_process() BPF kfunc",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-4-bgardon@google.com/",
+      "date": "2026-12-02T21:03:53",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,02/17] mm, bpf: introduce BPF OOM struct ops",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-3-bgardon@google.com/",
+      "date": "2026-12-02T21:03:52",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,01/17] bpf: mark struct oom_control's memcg field as TRUSTED_OR_NULL",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261202210415.517651-2-bgardon@google.com/",
+      "date": "2026-12-02T21:03:51",
+      "series": [
+        {
+          "id": 1229932,
+          "url": "https://patchwork.kernel.org/api/series/1229932/",
+          "web_url": "https://patchwork.kernel.org/series/1229932/",
+          "date": "2026-12-02T21:03:50",
+          "name": "mm: BPF OOM",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1229932/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/4] selftests/bpf: Test perf event and multi-probe link creation logs",
+      "author": "Leon Hwang",
+      "url": "https://lore.kernel.org/bpf/20261202153739.57959-5-leon.hwang@linux.dev/",
+      "date": "2026-12-02T15:37:39",
+      "series": [
+        {
+          "id": 1229664,
+          "url": "https://patchwork.kernel.org/api/series/1229664/",
+          "web_url": "https://patchwork.kernel.org/series/1229664/",
+          "date": "2026-12-02T15:37:35",
+          "name": "bpf: Add log support for perf link_create",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229664/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/4] bpf: Add log support for uprobe_multi link_create",
+      "author": "Leon Hwang",
+      "url": "https://lore.kernel.org/bpf/20261202153739.57959-4-leon.hwang@linux.dev/",
+      "date": "2026-12-02T15:37:38",
+      "series": [
+        {
+          "id": 1229664,
+          "url": "https://patchwork.kernel.org/api/series/1229664/",
+          "web_url": "https://patchwork.kernel.org/series/1229664/",
+          "date": "2026-12-02T15:37:35",
+          "name": "bpf: Add log support for perf link_create",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229664/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/4] bpf: Add log support for kprobe_multi link_create",
+      "author": "Leon Hwang",
+      "url": "https://lore.kernel.org/bpf/20261202153739.57959-3-leon.hwang@linux.dev/",
+      "date": "2026-12-02T15:37:37",
+      "series": [
+        {
+          "id": 1229664,
+          "url": "https://patchwork.kernel.org/api/series/1229664/",
+          "web_url": "https://patchwork.kernel.org/series/1229664/",
+          "date": "2026-12-02T15:37:35",
+          "name": "bpf: Add log support for perf link_create",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229664/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/4] bpf: Add log support for perf link_create",
+      "author": "Leon Hwang",
+      "url": "https://lore.kernel.org/bpf/20261202153739.57959-2-leon.hwang@linux.dev/",
+      "date": "2026-12-02T15:37:36",
+      "series": [
+        {
+          "id": 1229664,
+          "url": "https://patchwork.kernel.org/api/series/1229664/",
+          "web_url": "https://patchwork.kernel.org/series/1229664/",
+          "date": "2026-12-02T15:37:35",
+          "name": "bpf: Add log support for perf link_create",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229664/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/3] bpf: Move branch predictor flush out of pack_mutex",
+      "author": "Xu Kuohai",
+      "url": "https://lore.kernel.org/bpf/26a5c907d23cecb956f46f4bb07d229e85e6b907.1796223449.git.xukuohai@huawei.com/",
+      "date": "2026-12-02T15:13:49",
+      "series": [
+        {
+          "id": 1229665,
+          "url": "https://patchwork.kernel.org/api/series/1229665/",
+          "web_url": "https://patchwork.kernel.org/series/1229665/",
+          "date": "2026-12-02T15:13:48",
+          "name": "bpf: Move IPIs out of pack_mutex and reduce IBPB flushes",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229665/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/3] bpf: Change dirty tracking from packs to chunks",
+      "author": "Xu Kuohai",
+      "url": "https://lore.kernel.org/bpf/f827fa79d579e2eec234a0ae031ba917f8539f69.1796223449.git.xukuohai@huawei.com/",
+      "date": "2026-12-02T15:13:48",
+      "series": [
+        {
+          "id": 1229665,
+          "url": "https://patchwork.kernel.org/api/series/1229665/",
+          "web_url": "https://patchwork.kernel.org/series/1229665/",
+          "date": "2026-12-02T15:13:48",
+          "name": "bpf: Move IPIs out of pack_mutex and reduce IBPB flushes",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229665/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/3] bpf: Move bpf_arch_text_invalidate() out of pack_mutex",
+      "author": "Xu Kuohai",
+      "url": "https://lore.kernel.org/bpf/8eca5da12269d64986653a069f02f07fc15720eb.1796223449.git.xukuohai@huawei.com/",
+      "date": "2026-12-02T15:13:47",
+      "series": [
+        {
+          "id": 1229665,
+          "url": "https://patchwork.kernel.org/api/series/1229665/",
+          "web_url": "https://patchwork.kernel.org/series/1229665/",
+          "date": "2026-12-02T15:13:48",
+          "name": "bpf: Move IPIs out of pack_mutex and reduce IBPB flushes",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229665/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/4] selftests/bpf: Expect marked programs to drop B on PREEMPT_RT",
+      "author": "Mike Bazov",
+      "url": "https://lore.kernel.org/bpf/20261202-followup-rt-stops-v1-4-22562be9ddb0@gmail.com/",
+      "date": "2026-12-02T13:15:16",
+      "series": [
+        {
+          "id": 1229505,
+          "url": "https://patchwork.kernel.org/api/series/1229505/",
+          "web_url": "https://patchwork.kernel.org/series/1229505/",
+          "date": "2026-12-02T13:15:12",
+          "name": "bpf: Per-task recursion follow-ups for struct_ops and PREEMPT_RT",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229505/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/4] selftests/bpf: Test private-stack struct_ops progs in prog arrays",
+      "author": "Mike Bazov",
+      "url": "https://lore.kernel.org/bpf/20261202-followup-rt-stops-v1-3-22562be9ddb0@gmail.com/",
+      "date": "2026-12-02T13:15:15",
+      "series": [
+        {
+          "id": 1229505,
+          "url": "https://patchwork.kernel.org/api/series/1229505/",
+          "web_url": "https://patchwork.kernel.org/series/1229505/",
+          "date": "2026-12-02T13:15:12",
+          "name": "bpf: Per-task recursion follow-ups for struct_ops and PREEMPT_RT",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229505/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/4] bpf: Keep a per-CPU counter for marked programs on PREEMPT_RT",
+      "author": "Mike Bazov",
+      "url": "https://lore.kernel.org/bpf/20261202-followup-rt-stops-v1-2-22562be9ddb0@gmail.com/",
+      "date": "2026-12-02T13:15:14",
+      "series": [
+        {
+          "id": 1229505,
+          "url": "https://patchwork.kernel.org/api/series/1229505/",
+          "web_url": "https://patchwork.kernel.org/series/1229505/",
+          "date": "2026-12-02T13:15:12",
+          "name": "bpf: Per-task recursion follow-ups for struct_ops and PREEMPT_RT",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229505/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/4] bpf: Refuse struct_ops programs with a private stack in prog arrays",
+      "author": "Mike Bazov",
+      "url": "https://lore.kernel.org/bpf/20261202-followup-rt-stops-v1-1-22562be9ddb0@gmail.com/",
+      "date": "2026-12-02T13:15:13",
+      "series": [
+        {
+          "id": 1229505,
+          "url": "https://patchwork.kernel.org/api/series/1229505/",
+          "web_url": "https://patchwork.kernel.org/series/1229505/",
+          "date": "2026-12-02T13:15:12",
+          "name": "bpf: Per-task recursion follow-ups for struct_ops and PREEMPT_RT",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229505/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,31/31] selftests/bpf: Add kprobe multi inline link info test",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-32-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:35",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,30/31] selftests/bpf: Add kprobe multi inline bench attach test",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-31-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:34",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,29/31] selftests/bpf: Add kprobe multi inline args test",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-30-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:33",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,28/31] selftests/bpf: Add kprobe multi inline strict test",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-29-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:32",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,27/31] selftests/bpf: Add kprobe multi inline module test",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-28-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:31",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,26/31] selftests/bpf: Add kprobe multi inline fails test",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-27-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:30",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,25/31] selftests/bpf: Add kprobe multi inline skip test",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-26-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:29",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,24/31] selftests/bpf: Add kprobe multi inline mixed test",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-25-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:28",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,23/31] selftests/bpf: Add kprobe multi inline attach test",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-24-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:27",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,22/31] selftests/bpf: Add inlined functions to bpf_testmod",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-23-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:26",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,21/31] bpftool: Display inlined functions for kprobe multi link",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-22-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:25",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,20/31] libbpf: Print kernel log for failed kprobe multi attach",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-21-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:24",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,19/31] libbpf: Add inline options to bpf_kprobe_multi_opts",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-20-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:23",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,18/31] bpf: Add inlined functions for kprobe multi inline tests",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-19-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:22",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,17/31] bpf: Add log messages for kprobe multi inline attach",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-18-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:21",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,16/31] bpf: Add get_func_arg[_cnt] support for kprobe multi inlined functions",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-17-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:20",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,15/31] bpf: Add get_func_arg[_cnt] support for kprobe multi functions",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-16-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:19",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,14/31] bpf: Add BPF_F_KPROBE_MULTI_INLINE_STRICT flag for kprobe multi link",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-15-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:18",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,13/31] tbpf: Add support to attach inlined functions in modules with kprobe multi link",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-14-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:17",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,12/31] bpf: Change get_modules_for_addrs to use struct modules_array",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-13-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:16",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,11/31] bpf: Add btf_for_each_module_inline function",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-12-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:15",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,10/31] bpf: Add fdinfo support for kprobe multi inlined functions",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-11-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:14",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,09/31] bpf: Add link info support for kprobe multi inlined functions",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-10-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:13",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,08/31] bpf: Add cookie support for kprobe multi inlined functions",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-9-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:12",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,07/31] bpf: Add support to attach inlined functions with kprobe multi link",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-8-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:11",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,06/31] bpf: Use goto labels for error path in bpf_kprobe_multi_link_attach",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-7-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:10",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,05/31] bpf: Add bpf_get_btf_vmlinux_inline function",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-6-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:09",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,04/31] module: Add module_sect_addr function",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-5-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:08",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,03/31] kprobes: Add enable_kprobes to enable multiple kprobes at once",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-4-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:07",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,02/31] kprobes: Make the kprobe hash table size configurable",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-3-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:06",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,01/31] x86/ptrace: Add regs_get_dwarf_register function",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261202123035.10335-2-jolsa@kernel.org/",
+      "date": "2026-12-02T12:30:05",
+      "series": [
+        {
+          "id": 1229443,
+          "url": "https://patchwork.kernel.org/api/series/1229443/",
+          "web_url": "https://patchwork.kernel.org/series/1229443/",
+          "date": "2026-12-02T12:30:04",
+          "name": "bpf: Attach kprobe multi link to inlined functions",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1229443/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,4/4] riscv, bpf: Remove arch_bpf_trampoline_skip",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261202023237.3775024-5-pulehui@huaweicloud.com/",
+      "date": "2026-12-02T02:32:37",
+      "series": [
+        {
+          "id": 1228812,
+          "url": "https://patchwork.kernel.org/api/series/1228812/",
+          "web_url": "https://patchwork.kernel.org/series/1228812/",
+          "date": "2026-12-02T02:32:33",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1228812/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,3/4] riscv, bpf: Eliminate stop_machine in bpf_arch_text_poke with per-image PLT",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261202023237.3775024-4-pulehui@huaweicloud.com/",
+      "date": "2026-12-02T02:32:36",
+      "series": [
+        {
+          "id": 1228812,
+          "url": "https://patchwork.kernel.org/api/series/1228812/",
+          "web_url": "https://patchwork.kernel.org/series/1228812/",
+          "date": "2026-12-02T02:32:33",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1228812/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/4] riscv, bpf: Reuse tailcall epilogue across tailcall sites",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261202023237.3775024-3-pulehui@huaweicloud.com/",
+      "date": "2026-12-02T02:32:35",
+      "series": [
+        {
+          "id": 1228812,
+          "url": "https://patchwork.kernel.org/api/series/1228812/",
+          "web_url": "https://patchwork.kernel.org/series/1228812/",
+          "date": "2026-12-02T02:32:33",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1228812/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/4] riscv, bpf: Fix forward jump offset calculation during JIT passes",
+      "author": "Pu Lehui",
+      "url": "https://lore.kernel.org/bpf/20261202023237.3775024-2-pulehui@huaweicloud.com/",
+      "date": "2026-12-02T02:32:34",
+      "series": [
+        {
+          "id": 1228812,
+          "url": "https://patchwork.kernel.org/api/series/1228812/",
+          "web_url": "https://patchwork.kernel.org/series/1228812/",
+          "date": "2026-12-02T02:32:33",
+          "name": "riscv, bpf: Miscellaneous JIT optimizations",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1228812/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test missing strong typeless ksym in light skeleton",
+      "author": "Thi\u00e9baud Weksteen",
+      "url": "https://lore.kernel.org/bpf/20261202003234.2630157-3-tweek@google.com/",
+      "date": "2026-12-02T00:32:34",
+      "series": [
+        {
+          "id": 1228756,
+          "url": "https://patchwork.kernel.org/api/series/1228756/",
+          "web_url": "https://patchwork.kernel.org/series/1228756/",
+          "date": "2026-12-02T00:32:32",
+          "name": "libbpf: Skip host /proc/kallsyms for typeless ksyms in gen_loader",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228756/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] libbpf: Skip reading /proc/kallsyms for typeless ksyms in gen_loader",
+      "author": "Thi\u00e9baud Weksteen",
+      "url": "https://lore.kernel.org/bpf/20261202003234.2630157-2-tweek@google.com/",
+      "date": "2026-12-02T00:32:33",
+      "series": [
+        {
+          "id": 1228756,
+          "url": "https://patchwork.kernel.org/api/series/1228756/",
+          "web_url": "https://patchwork.kernel.org/series/1228756/",
+          "date": "2026-12-02T00:32:32",
+          "name": "libbpf: Skip host /proc/kallsyms for typeless ksyms in gen_loader",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228756/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,6/6] selftests/bpf: Test programs that share subprogs",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-7-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:39",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,5/6] libbpf: Share subprogs in light skeletons",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-6-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:38",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/6] libbpf, bpftool: Share subprogs between programs",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-5-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:37",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/6] bpf: Take entries at BPF_PROG_LOAD",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:36",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/6] bpf: Check many main programs in one set of insns",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:35",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/6] bpf: Prepare for many main programs in one load",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261202001639.2301557-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-02T00:16:34",
+      "series": [
+        {
+          "id": 1228727,
+          "url": "https://patchwork.kernel.org/api/series/1228727/",
+          "web_url": "https://patchwork.kernel.org/series/1228727/",
+          "date": "2026-12-02T00:16:33",
+          "name": "bpf: Share subprogs between programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1228727/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,10/10] selftests/bpf: Test typeless module ksym resolution",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-22-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:51",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,09/10] libbpf: Resolve typeless ksyms via KALLSYMS_QUERY_BY_NAME ioctl",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-21-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:50",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,08/10] selftests/proc: Add KALLSYMS_QUERY_* ioctl tests",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-20-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:49",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,07/10] tools: Copy KALLSYMS_QUERY_* definitions to linux/fs.h",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-19-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:48",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,06/10] docs/procfs: Document KALLSYMS_QUERY_* ioctls on /proc/kallsyms",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-18-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:47",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,05/10] kallsyms: Add KALLSYMS_QUERY_BY_ADDR ioctl to /proc/kallsyms",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-17-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:46",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,04/10] kallsyms: Add KALLSYMS_QUERY_BY_NAME ioctl to /proc/kallsyms",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-16-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:45",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,03/10] bpf: Add bpf_kallsyms_query_name()",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-15-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:44",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,02/10] module: Add module_kallsyms_query_name()",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-14-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:43",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,01/10] Documentation: ioctl-number: Add PROCFS_IOCTL_MAGIC range 0x10-0x11",
+      "author": "Samuel Wu",
+      "url": "https://lore.kernel.org/bpf/20261202001344.2721429-13-wusamuel@google.com/",
+      "date": "2026-12-02T00:13:42",
+      "series": [
+        {
+          "id": 1228726,
+          "url": "https://patchwork.kernel.org/api/series/1228726/",
+          "web_url": "https://patchwork.kernel.org/series/1228726/",
+          "date": "2026-12-02T00:13:41",
+          "name": "kallsyms: Add KALLSYMS_QUERY_BY_NAME and KALLSYMS_QUERY_BY_ADDR ioctls",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1228726/mbox/"
+        }
+      ]
+    }
+  ]
+}
