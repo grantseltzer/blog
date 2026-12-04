@@ -1,0 +1,569 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-03",
+  "period_end": "2026-12-04",
+  "fetched_at": "2026-12-04T17:47:17Z",
+  "patches": [
+    {
+      "title": "[v2,bpf-next,6/6] selftests/bpf: Test xattr kfuncs on the new sleepable inode hooks",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-7-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:36",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,5/6] bpf: Add a bpf_get_inode_xattr kfunc",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-6-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:35",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,4/6] bpf: Let sleepable LSM programs attach to six more inode hooks",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-5-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:34",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,3/6] bpf: Don't allow the IMA hash helpers on hooks with the inode locked",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-4-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:33",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,2/6] bpf: Don't allow the IMA helpers on inode_getxattr and inode_getattr",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-3-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:32",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,1/6] bpf: Add path_chmod and path_chown to d_inode_locked_hooks",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-2-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:31",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,4/4] selftests/bpf: Test a vmlinux function ID with the BTF of a module",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204154705.1411391-5-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:47:03",
+      "series": [
+        {
+          "id": 1232189,
+          "url": "https://patchwork.kernel.org/api/series/1232189/",
+          "web_url": "https://patchwork.kernel.org/series/1232189/",
+          "date": "2026-12-04T15:46:59",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232189/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,3/4] libbpf: Look up the functions of a module first",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204154705.1411391-4-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:47:02",
+      "series": [
+        {
+          "id": 1232189,
+          "url": "https://patchwork.kernel.org/api/series/1232189/",
+          "web_url": "https://patchwork.kernel.org/series/1232189/",
+          "date": "2026-12-04T15:46:59",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232189/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,2/4] bpf: Refuse the vmlinux prototype for a module function in multi links",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204154705.1411391-3-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:47:01",
+      "series": [
+        {
+          "id": 1232189,
+          "url": "https://patchwork.kernel.org/api/series/1232189/",
+          "web_url": "https://patchwork.kernel.org/series/1232189/",
+          "date": "2026-12-04T15:46:59",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232189/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,1/4] bpf: Refuse the vmlinux prototype for a module function",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204154705.1411391-2-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:47:00",
+      "series": [
+        {
+          "id": 1232189,
+          "url": "https://patchwork.kernel.org/api/series/1232189/",
+          "web_url": "https://patchwork.kernel.org/series/1232189/",
+          "date": "2026-12-04T15:46:59",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232189/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2] selftests/bpf: Fix flaky refcount asserts in map_kptr_race",
+      "author": "Maxim Khmelevskii",
+      "url": "https://lore.kernel.org/bpf/20261204153138.31801-2-max@linux.ibm.com/",
+      "date": "2026-12-04T15:31:30",
+      "series": [
+        {
+          "id": 1232187,
+          "url": "https://patchwork.kernel.org/api/series/1232187/",
+          "web_url": "https://patchwork.kernel.org/series/1232187/",
+          "date": "2026-12-04T15:31:30",
+          "name": "[bpf-next,v2] selftests/bpf: Fix flaky refcount asserts in map_kptr_race",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232187/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] x86/bugs: Restrict BPF JIT IBPB flush to CPUs that ran BPF",
+      "author": "Viktor Malik",
+      "url": "https://lore.kernel.org/bpf/7ac95882a7218a0494304189d4f500fa589a651d.1796391323.git.vmalik@redhat.com/",
+      "date": "2026-12-04T13:44:02",
+      "series": [
+        {
+          "id": 1232081,
+          "url": "https://patchwork.kernel.org/api/series/1232081/",
+          "web_url": "https://patchwork.kernel.org/series/1232081/",
+          "date": "2026-12-04T13:44:00",
+          "name": "bpf, x86: Restrict BPF JIT IBPB flush to CPUs that ran BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232081/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] bpf: Track CPUs that have executed a BPF program",
+      "author": "Viktor Malik",
+      "url": "https://lore.kernel.org/bpf/5cf89312e3fea4409dc1fc9da6aa37b1e7a7f3b5.1796391323.git.vmalik@redhat.com/",
+      "date": "2026-12-04T13:44:01",
+      "series": [
+        {
+          "id": 1232081,
+          "url": "https://patchwork.kernel.org/api/series/1232081/",
+          "web_url": "https://patchwork.kernel.org/series/1232081/",
+          "date": "2026-12-04T13:44:00",
+          "name": "bpf, x86: Restrict BPF JIT IBPB flush to CPUs that ran BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232081/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/2] selftests/bpf: Cover CO-RE integer type differences",
+      "author": "Haowen Deng",
+      "url": "https://lore.kernel.org/bpf/20261204065906.1256-3-denghaowen59@gmail.com/",
+      "date": "2026-12-04T06:59:06",
+      "series": [
+        {
+          "id": 1231598,
+          "url": "https://patchwork.kernel.org/api/series/1231598/",
+          "web_url": "https://patchwork.kernel.org/series/1231598/",
+          "date": "2026-12-04T06:59:04",
+          "name": "libbpf: Fix CO-RE integer type matching",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1231598/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/2] libbpf: Fix integer matching in CO-RE relocations",
+      "author": "Haowen Deng",
+      "url": "https://lore.kernel.org/bpf/20261204065906.1256-2-denghaowen59@gmail.com/",
+      "date": "2026-12-04T06:59:05",
+      "series": [
+        {
+          "id": 1231598,
+          "url": "https://patchwork.kernel.org/api/series/1231598/",
+          "web_url": "https://patchwork.kernel.org/series/1231598/",
+          "date": "2026-12-04T06:59:04",
+          "name": "libbpf: Fix CO-RE integer type matching",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1231598/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/4] selftests/bpf: Test walks over the stack and joins of map values",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203195823.4058490-5-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T19:58:23",
+      "series": [
+        {
+          "id": 1231076,
+          "url": "https://patchwork.kernel.org/api/series/1231076/",
+          "web_url": "https://patchwork.kernel.org/series/1231076/",
+          "date": "2026-12-03T19:58:19",
+          "name": "bpf: Keep fewer states apart because of pointers",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1231076/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/4] bpf: Join pointers to values of two maps",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203195823.4058490-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T19:58:22",
+      "series": [
+        {
+          "id": 1231076,
+          "url": "https://patchwork.kernel.org/api/series/1231076/",
+          "web_url": "https://patchwork.kernel.org/series/1231076/",
+          "date": "2026-12-03T19:58:19",
+          "name": "bpf: Keep fewer states apart because of pointers",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1231076/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/4] bpf: Let bpf_dynptr_from_mem() take memory that nothing invalidates",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203195823.4058490-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T19:58:21",
+      "series": [
+        {
+          "id": 1231076,
+          "url": "https://patchwork.kernel.org/api/series/1231076/",
+          "web_url": "https://patchwork.kernel.org/series/1231076/",
+          "date": "2026-12-03T19:58:19",
+          "name": "bpf: Keep fewer states apart because of pointers",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1231076/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/4] bpf: Keep the lowest offset of a stack pointer that moves up",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203195823.4058490-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T19:58:20",
+      "series": [
+        {
+          "id": 1231076,
+          "url": "https://patchwork.kernel.org/api/series/1231076/",
+          "web_url": "https://patchwork.kernel.org/series/1231076/",
+          "date": "2026-12-03T19:58:19",
+          "name": "bpf: Keep fewer states apart because of pointers",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1231076/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v1,bpf-next,4/4] selftests/bpf: Test a vmlinux function ID with the BTF of a module",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261203172617.1137735-5-a.s.protopopov@gmail.com/",
+      "date": "2026-12-03T17:26:15",
+      "series": [
+        {
+          "id": 1230919,
+          "url": "https://patchwork.kernel.org/api/series/1230919/",
+          "web_url": "https://patchwork.kernel.org/series/1230919/",
+          "date": "2026-12-03T17:26:11",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230919/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v1,bpf-next,3/4] libbpf: Look up the functions of a module first",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261203172617.1137735-4-a.s.protopopov@gmail.com/",
+      "date": "2026-12-03T17:26:14",
+      "series": [
+        {
+          "id": 1230919,
+          "url": "https://patchwork.kernel.org/api/series/1230919/",
+          "web_url": "https://patchwork.kernel.org/series/1230919/",
+          "date": "2026-12-03T17:26:11",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230919/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v1,bpf-next,2/4] bpf: Refuse the vmlinux prototype for a module function in multi links",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261203172617.1137735-3-a.s.protopopov@gmail.com/",
+      "date": "2026-12-03T17:26:13",
+      "series": [
+        {
+          "id": 1230919,
+          "url": "https://patchwork.kernel.org/api/series/1230919/",
+          "web_url": "https://patchwork.kernel.org/series/1230919/",
+          "date": "2026-12-03T17:26:11",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230919/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v1,bpf-next,1/4] bpf: Refuse the vmlinux prototype for a module function",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261203172617.1137735-2-a.s.protopopov@gmail.com/",
+      "date": "2026-12-03T17:26:12",
+      "series": [
+        {
+          "id": 1230919,
+          "url": "https://patchwork.kernel.org/api/series/1230919/",
+          "web_url": "https://patchwork.kernel.org/series/1230919/",
+          "date": "2026-12-03T17:26:11",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230919/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/2] bpf: Reduce branch predictor flush and move it out of pack_mutex",
+      "author": "Xu Kuohai",
+      "url": "https://lore.kernel.org/bpf/b9e8f1d2f3f419bd739f8b54ba22ccbd677e0a9e.1796304466.git.xukuohai@huawei.com/",
+      "date": "2026-12-03T14:09:22",
+      "series": [
+        {
+          "id": 1230716,
+          "url": "https://patchwork.kernel.org/api/series/1230716/",
+          "web_url": "https://patchwork.kernel.org/series/1230716/",
+          "date": "2026-12-03T14:09:20",
+          "name": "bpf: Move IPIs out of pack_mutex and reduce IBPB flushes",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1230716/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/2] bpf: Invalidate freed prog pack memory without holding pack_mutex",
+      "author": "Xu Kuohai",
+      "url": "https://lore.kernel.org/bpf/0158db8e272216a3a65a7562bc73114d0ee806ca.1796304466.git.xukuohai@huawei.com/",
+      "date": "2026-12-03T14:09:21",
+      "series": [
+        {
+          "id": 1230716,
+          "url": "https://patchwork.kernel.org/api/series/1230716/",
+          "web_url": "https://patchwork.kernel.org/series/1230716/",
+          "date": "2026-12-03T14:09:20",
+          "name": "bpf: Move IPIs out of pack_mutex and reduce IBPB flushes",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1230716/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v1,bpf-next,3/3] selftests/bpf: Test xattr kfuncs on the new sleepable inode hooks",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261203134411.1092433-4-a.s.protopopov@gmail.com/",
+      "date": "2026-12-03T13:44:07",
+      "series": [
+        {
+          "id": 1230644,
+          "url": "https://patchwork.kernel.org/api/series/1230644/",
+          "web_url": "https://patchwork.kernel.org/series/1230644/",
+          "date": "2026-12-03T13:44:04",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230644/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v1,bpf-next,2/3] bpf: Add a bpf_get_inode_xattr kfunc",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261203134411.1092433-3-a.s.protopopov@gmail.com/",
+      "date": "2026-12-03T13:44:06",
+      "series": [
+        {
+          "id": 1230644,
+          "url": "https://patchwork.kernel.org/api/series/1230644/",
+          "web_url": "https://patchwork.kernel.org/series/1230644/",
+          "date": "2026-12-03T13:44:04",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230644/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v1,bpf-next,1/3] bpf: Let sleepable LSM programs attach to six more inode hooks",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261203134411.1092433-2-a.s.protopopov@gmail.com/",
+      "date": "2026-12-03T13:44:05",
+      "series": [
+        {
+          "id": 1230644,
+          "url": "https://patchwork.kernel.org/api/series/1230644/",
+          "web_url": "https://patchwork.kernel.org/series/1230644/",
+          "date": "2026-12-03T13:44:04",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230644/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2] selftests/bpf: Remove unused arch macros in bpf_misc.h",
+      "author": "Tiezhu Yang",
+      "url": "https://lore.kernel.org/bpf/20261203122108.4932-1-yangtiezhu@loongson.cn/",
+      "date": "2026-12-03T12:21:08",
+      "series": [
+        {
+          "id": 1230573,
+          "url": "https://patchwork.kernel.org/api/series/1230573/",
+          "web_url": "https://patchwork.kernel.org/series/1230573/",
+          "date": "2026-12-03T12:21:08",
+          "name": "[bpf-next,v2] selftests/bpf: Remove unused arch macros in bpf_misc.h",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1230573/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next] bpf: Remove unused fields of struct bpf_map_owner",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203014849.2762107-1-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T01:48:49",
+      "series": [
+        {
+          "id": 1230048,
+          "url": "https://patchwork.kernel.org/api/series/1230048/",
+          "web_url": "https://patchwork.kernel.org/series/1230048/",
+          "date": "2026-12-03T01:48:49",
+          "name": "[bpf-next] bpf: Remove unused fields of struct bpf_map_owner",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230048/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/3] selftests/bpf: Test global functions that are checked once",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203012720.2449662-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T01:27:20",
+      "series": [
+        {
+          "id": 1230034,
+          "url": "https://patchwork.kernel.org/api/series/1230034/",
+          "web_url": "https://patchwork.kernel.org/series/1230034/",
+          "date": "2026-12-03T01:27:17",
+          "name": "bpf: Speed up loads with entries",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230034/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/3] bpf: Check a global function once for all entries",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203012720.2449662-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T01:27:19",
+      "series": [
+        {
+          "id": 1230034,
+          "url": "https://patchwork.kernel.org/api/series/1230034/",
+          "web_url": "https://patchwork.kernel.org/series/1230034/",
+          "date": "2026-12-03T01:27:17",
+          "name": "bpf: Speed up loads with entries",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230034/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/3] bpf: Limit the passes of an entry to the functions that it calls",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261203012720.2449662-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-03T01:27:18",
+      "series": [
+        {
+          "id": 1230034,
+          "url": "https://patchwork.kernel.org/api/series/1230034/",
+          "web_url": "https://patchwork.kernel.org/series/1230034/",
+          "date": "2026-12-03T01:27:17",
+          "name": "bpf: Speed up loads with entries",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1230034/mbox/"
+        }
+      ]
+    }
+  ]
+}
