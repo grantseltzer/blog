@@ -1,0 +1,569 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-04",
+  "period_end": "2026-12-05",
+  "fetched_at": "2026-12-05T17:49:46Z",
+  "patches": [
+    {
+      "title": "[bpf-next,v2] lib/buildid: Avoid wraparound when aligning ELF note sizes",
+      "author": "Thorsten Blum",
+      "url": "https://lore.kernel.org/bpf/20261205131119.105160-2-blum@kernel.org/",
+      "date": "2026-12-05T13:11:20",
+      "series": [
+        {
+          "id": 1232902,
+          "url": "https://patchwork.kernel.org/api/series/1232902/",
+          "web_url": "https://patchwork.kernel.org/series/1232902/",
+          "date": "2026-12-05T13:11:20",
+          "name": "[bpf-next,v2] lib/buildid: Avoid wraparound when aligning ELF note sizes",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232902/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,7/7] selftests/bpf: Test may_goto state across calls and clobbers of %r11",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261205033801.1046411-8-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-05T03:38:01",
+      "series": [
+        {
+          "id": 1232636,
+          "url": "https://patchwork.kernel.org/api/series/1232636/",
+          "web_url": "https://patchwork.kernel.org/series/1232636/",
+          "date": "2026-12-05T03:37:54",
+          "name": "bpf: Keep the state of may_goto in a register",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232636/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,6/7] bpf: Keep the state of may_goto in the task on other archs",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261205033801.1046411-7-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-05T03:38:00",
+      "series": [
+        {
+          "id": 1232636,
+          "url": "https://patchwork.kernel.org/api/series/1232636/",
+          "web_url": "https://patchwork.kernel.org/series/1232636/",
+          "date": "2026-12-05T03:37:54",
+          "name": "bpf: Keep the state of may_goto in a register",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232636/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,5/7] bpf, arm64: Keep the state of may_goto in x24",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261205033801.1046411-6-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-05T03:37:59",
+      "series": [
+        {
+          "id": 1232636,
+          "url": "https://patchwork.kernel.org/api/series/1232636/",
+          "web_url": "https://patchwork.kernel.org/series/1232636/",
+          "date": "2026-12-05T03:37:54",
+          "name": "bpf: Keep the state of may_goto in a register",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232636/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/7] bpf, x86: Keep the state of may_goto in %r11",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261205033801.1046411-5-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-05T03:37:58",
+      "series": [
+        {
+          "id": 1232636,
+          "url": "https://patchwork.kernel.org/api/series/1232636/",
+          "web_url": "https://patchwork.kernel.org/series/1232636/",
+          "date": "2026-12-05T03:37:54",
+          "name": "bpf: Keep the state of may_goto in a register",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232636/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/7] bpf: Keep the state of may_goto per invocation",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261205033801.1046411-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-05T03:37:57",
+      "series": [
+        {
+          "id": 1232636,
+          "url": "https://patchwork.kernel.org/api/series/1232636/",
+          "web_url": "https://patchwork.kernel.org/series/1232636/",
+          "date": "2026-12-05T03:37:54",
+          "name": "bpf: Keep the state of may_goto in a register",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232636/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/7] selftests/bpf: Wait longer in parallel tests of libarena",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261205033801.1046411-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-05T03:37:56",
+      "series": [
+        {
+          "id": 1232636,
+          "url": "https://patchwork.kernel.org/api/series/1232636/",
+          "web_url": "https://patchwork.kernel.org/series/1232636/",
+          "date": "2026-12-05T03:37:54",
+          "name": "bpf: Keep the state of may_goto in a register",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232636/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/7] selftests/bpf: Don't depend on the expansion of may_goto",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261205033801.1046411-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-05T03:37:55",
+      "series": [
+        {
+          "id": 1232636,
+          "url": "https://patchwork.kernel.org/api/series/1232636/",
+          "web_url": "https://patchwork.kernel.org/series/1232636/",
+          "date": "2026-12-05T03:37:54",
+          "name": "bpf: Keep the state of may_goto in a register",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232636/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/4] selftests/bpf: Test places of programs and maps in a light skeleton",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261205010519.2565529-5-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-05T01:05:19",
+      "series": [
+        {
+          "id": 1232558,
+          "url": "https://patchwork.kernel.org/api/series/1232558/",
+          "web_url": "https://patchwork.kernel.org/series/1232558/",
+          "date": "2026-12-05T01:05:15",
+          "name": "libbpf: Fixes for light skeletons",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232558/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/4] libbpf: Clear the stack of a loader without a helper",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261205010519.2565529-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-05T01:05:18",
+      "series": [
+        {
+          "id": 1232558,
+          "url": "https://patchwork.kernel.org/api/series/1232558/",
+          "web_url": "https://patchwork.kernel.org/series/1232558/",
+          "date": "2026-12-05T01:05:15",
+          "name": "libbpf: Fixes for light skeletons",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232558/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/4] libbpf: Do not map an arena in gen_loader",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261205010519.2565529-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-05T01:05:17",
+      "series": [
+        {
+          "id": 1232558,
+          "url": "https://patchwork.kernel.org/api/series/1232558/",
+          "web_url": "https://patchwork.kernel.org/series/1232558/",
+          "date": "2026-12-05T01:05:15",
+          "name": "libbpf: Fixes for light skeletons",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232558/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/4] libbpf, bpftool: Keep places of programs and maps in light skeletons",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261205010519.2565529-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-05T01:05:16",
+      "series": [
+        {
+          "id": 1232558,
+          "url": "https://patchwork.kernel.org/api/series/1232558/",
+          "web_url": "https://patchwork.kernel.org/series/1232558/",
+          "date": "2026-12-05T01:05:15",
+          "name": "libbpf: Fixes for light skeletons",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232558/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2] bpf: Use isdigit() in bpf_bprintf_prepare()",
+      "author": "Thorsten Blum",
+      "url": "https://lore.kernel.org/bpf/20261204213007.75373-2-blum@kernel.org/",
+      "date": "2026-12-04T21:30:08",
+      "series": [
+        {
+          "id": 1232447,
+          "url": "https://patchwork.kernel.org/api/series/1232447/",
+          "web_url": "https://patchwork.kernel.org/series/1232447/",
+          "date": "2026-12-04T21:30:08",
+          "name": "[bpf-next,v2] bpf: Use isdigit() in bpf_bprintf_prepare()",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232447/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,5/5] selftests/bpf: Test sk storage lookups during TCP transmit",
+      "author": "Mykyta Yatsenko",
+      "url": "https://lore.kernel.org/bpf/20261204-sk_storage_prefetch-v1-5-ea52fb48b52b@meta.com/",
+      "date": "2026-12-04T20:03:56",
+      "series": [
+        {
+          "id": 1232390,
+          "url": "https://patchwork.kernel.org/api/series/1232390/",
+          "web_url": "https://patchwork.kernel.org/series/1232390/",
+          "date": "2026-12-04T20:03:51",
+          "name": "bpf: tcp: Prefetch sk storage before TCP transmit",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232390/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/5] bpf: tcp: Prefetch values of hot sk storage maps before transmit",
+      "author": "Mykyta Yatsenko",
+      "url": "https://lore.kernel.org/bpf/20261204-sk_storage_prefetch-v1-4-ea52fb48b52b@meta.com/",
+      "date": "2026-12-04T20:03:55",
+      "series": [
+        {
+          "id": 1232390,
+          "url": "https://patchwork.kernel.org/api/series/1232390/",
+          "web_url": "https://patchwork.kernel.org/series/1232390/",
+          "date": "2026-12-04T20:03:51",
+          "name": "bpf: tcp: Prefetch sk storage before TCP transmit",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232390/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/5] bpf: tcp: Prefetch sk storage cache[] before TCP transmit",
+      "author": "Mykyta Yatsenko",
+      "url": "https://lore.kernel.org/bpf/20261204-sk_storage_prefetch-v1-3-ea52fb48b52b@meta.com/",
+      "date": "2026-12-04T20:03:54",
+      "series": [
+        {
+          "id": 1232390,
+          "url": "https://patchwork.kernel.org/api/series/1232390/",
+          "web_url": "https://patchwork.kernel.org/series/1232390/",
+          "date": "2026-12-04T20:03:51",
+          "name": "bpf: tcp: Prefetch sk storage before TCP transmit",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232390/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/5] selftests/bpf: Test sk storage maps that share cache slots",
+      "author": "Mykyta Yatsenko",
+      "url": "https://lore.kernel.org/bpf/20261204-sk_storage_prefetch-v1-2-ea52fb48b52b@meta.com/",
+      "date": "2026-12-04T20:03:53",
+      "series": [
+        {
+          "id": 1232390,
+          "url": "https://patchwork.kernel.org/api/series/1232390/",
+          "web_url": "https://patchwork.kernel.org/series/1232390/",
+          "date": "2026-12-04T20:03:51",
+          "name": "bpf: tcp: Prefetch sk storage before TCP transmit",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232390/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/5] bpf: Make a NULL cache slot mean that local storage has no value",
+      "author": "Mykyta Yatsenko",
+      "url": "https://lore.kernel.org/bpf/20261204-sk_storage_prefetch-v1-1-ea52fb48b52b@meta.com/",
+      "date": "2026-12-04T20:03:52",
+      "series": [
+        {
+          "id": 1232390,
+          "url": "https://patchwork.kernel.org/api/series/1232390/",
+          "web_url": "https://patchwork.kernel.org/series/1232390/",
+          "date": "2026-12-04T20:03:51",
+          "name": "bpf: tcp: Prefetch sk storage before TCP transmit",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232390/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,6/6] selftests/bpf: Test xattr kfuncs on the new sleepable inode hooks",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-7-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:36",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,5/6] bpf: Add a bpf_get_inode_xattr kfunc",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-6-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:35",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,4/6] bpf: Let sleepable LSM programs attach to six more inode hooks",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-5-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:34",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,3/6] bpf: Don't allow the IMA hash helpers on hooks with the inode locked",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-4-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:33",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,2/6] bpf: Don't allow the IMA helpers on inode_getxattr and inode_getattr",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-3-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:32",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,1/6] bpf: Add path_chmod and path_chown to d_inode_locked_hooks",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204155438.1413411-2-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:54:31",
+      "series": [
+        {
+          "id": 1232200,
+          "url": "https://patchwork.kernel.org/api/series/1232200/",
+          "web_url": "https://patchwork.kernel.org/series/1232200/",
+          "date": "2026-12-04T15:54:30",
+          "name": "bpf: Use the xattr kfuncs on six more inode hooks",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232200/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,4/4] selftests/bpf: Test a vmlinux function ID with the BTF of a module",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204154705.1411391-5-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:47:03",
+      "series": [
+        {
+          "id": 1232189,
+          "url": "https://patchwork.kernel.org/api/series/1232189/",
+          "web_url": "https://patchwork.kernel.org/series/1232189/",
+          "date": "2026-12-04T15:46:59",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232189/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,3/4] libbpf: Look up the functions of a module first",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204154705.1411391-4-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:47:02",
+      "series": [
+        {
+          "id": 1232189,
+          "url": "https://patchwork.kernel.org/api/series/1232189/",
+          "web_url": "https://patchwork.kernel.org/series/1232189/",
+          "date": "2026-12-04T15:46:59",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232189/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,2/4] bpf: Refuse the vmlinux prototype for a module function in multi links",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204154705.1411391-3-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:47:01",
+      "series": [
+        {
+          "id": 1232189,
+          "url": "https://patchwork.kernel.org/api/series/1232189/",
+          "web_url": "https://patchwork.kernel.org/series/1232189/",
+          "date": "2026-12-04T15:46:59",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232189/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v2,bpf-next,1/4] bpf: Refuse the vmlinux prototype for a module function",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261204154705.1411391-2-a.s.protopopov@gmail.com/",
+      "date": "2026-12-04T15:47:00",
+      "series": [
+        {
+          "id": 1232189,
+          "url": "https://patchwork.kernel.org/api/series/1232189/",
+          "web_url": "https://patchwork.kernel.org/series/1232189/",
+          "date": "2026-12-04T15:46:59",
+          "name": "bpf: Refuse the vmlinux prototype for a module function",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232189/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2] selftests/bpf: Fix flaky refcount asserts in map_kptr_race",
+      "author": "Maxim Khmelevskii",
+      "url": "https://lore.kernel.org/bpf/20261204153138.31801-2-max@linux.ibm.com/",
+      "date": "2026-12-04T15:31:30",
+      "series": [
+        {
+          "id": 1232187,
+          "url": "https://patchwork.kernel.org/api/series/1232187/",
+          "web_url": "https://patchwork.kernel.org/series/1232187/",
+          "date": "2026-12-04T15:31:30",
+          "name": "[bpf-next,v2] selftests/bpf: Fix flaky refcount asserts in map_kptr_race",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1232187/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] x86/bugs: Restrict BPF JIT IBPB flush to CPUs that ran BPF",
+      "author": "Viktor Malik",
+      "url": "https://lore.kernel.org/bpf/7ac95882a7218a0494304189d4f500fa589a651d.1796391323.git.vmalik@redhat.com/",
+      "date": "2026-12-04T13:44:02",
+      "series": [
+        {
+          "id": 1232081,
+          "url": "https://patchwork.kernel.org/api/series/1232081/",
+          "web_url": "https://patchwork.kernel.org/series/1232081/",
+          "date": "2026-12-04T13:44:00",
+          "name": "bpf, x86: Restrict BPF JIT IBPB flush to CPUs that ran BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232081/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] bpf: Track CPUs that have executed a BPF program",
+      "author": "Viktor Malik",
+      "url": "https://lore.kernel.org/bpf/5cf89312e3fea4409dc1fc9da6aa37b1e7a7f3b5.1796391323.git.vmalik@redhat.com/",
+      "date": "2026-12-04T13:44:01",
+      "series": [
+        {
+          "id": 1232081,
+          "url": "https://patchwork.kernel.org/api/series/1232081/",
+          "web_url": "https://patchwork.kernel.org/series/1232081/",
+          "date": "2026-12-04T13:44:00",
+          "name": "bpf, x86: Restrict BPF JIT IBPB flush to CPUs that ran BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1232081/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/2] selftests/bpf: Cover CO-RE integer type differences",
+      "author": "emerard",
+      "url": "https://lore.kernel.org/bpf/20261204065906.1256-3-denghaowen59@gmail.com/",
+      "date": "2026-12-04T06:59:06",
+      "series": [
+        {
+          "id": 1231598,
+          "url": "https://patchwork.kernel.org/api/series/1231598/",
+          "web_url": "https://patchwork.kernel.org/series/1231598/",
+          "date": "2026-12-04T06:59:04",
+          "name": "libbpf: Fix CO-RE integer type matching",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1231598/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/2] libbpf: Fix integer matching in CO-RE relocations",
+      "author": "emerard",
+      "url": "https://lore.kernel.org/bpf/20261204065906.1256-2-denghaowen59@gmail.com/",
+      "date": "2026-12-04T06:59:05",
+      "series": [
+        {
+          "id": 1231598,
+          "url": "https://patchwork.kernel.org/api/series/1231598/",
+          "web_url": "https://patchwork.kernel.org/series/1231598/",
+          "date": "2026-12-04T06:59:04",
+          "name": "libbpf: Fix CO-RE integer type matching",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1231598/mbox/"
+        }
+      ]
+    }
+  ]
+}
