@@ -1,0 +1,909 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-06",
+  "period_end": "2026-12-07",
+  "fetched_at": "2026-12-07T22:37:16Z",
+  "patches": [
+    {
+      "title": "[RFC,bpf-next,4/4] selftests/bpf: Test 4-byte spills into the half of a slot closer to FP",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261207212227.1207691-5-priya13swarn@gmail.com/",
+      "date": "2026-12-07T21:22:27",
+      "series": [
+        {
+          "id": 1234958,
+          "url": "https://patchwork.kernel.org/api/series/1234958/",
+          "web_url": "https://patchwork.kernel.org/series/1234958/",
+          "date": "2026-12-07T21:22:23",
+          "name": "bpf: Track 4-byte spills into the half of a slot closer to FP",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234958/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,3/4] bpf: Keep the high 32 bits of a spill whose other half is dead",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261207212227.1207691-4-priya13swarn@gmail.com/",
+      "date": "2026-12-07T21:22:26",
+      "series": [
+        {
+          "id": 1234958,
+          "url": "https://patchwork.kernel.org/api/series/1234958/",
+          "web_url": "https://patchwork.kernel.org/series/1234958/",
+          "date": "2026-12-07T21:22:23",
+          "name": "bpf: Track 4-byte spills into the half of a slot closer to FP",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234958/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,2/4] bpf: Track 4-byte spills into the half of a slot closer to FP",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261207212227.1207691-3-priya13swarn@gmail.com/",
+      "date": "2026-12-07T21:22:25",
+      "series": [
+        {
+          "id": 1234958,
+          "url": "https://patchwork.kernel.org/api/series/1234958/",
+          "web_url": "https://patchwork.kernel.org/series/1234958/",
+          "date": "2026-12-07T21:22:23",
+          "name": "bpf: Track 4-byte spills into the half of a slot closer to FP",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234958/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,1/4] bpf: Fill the high half of an 8-byte scalar spill",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261207212227.1207691-2-priya13swarn@gmail.com/",
+      "date": "2026-12-07T21:22:24",
+      "series": [
+        {
+          "id": 1234958,
+          "url": "https://patchwork.kernel.org/api/series/1234958/",
+          "web_url": "https://patchwork.kernel.org/series/1234958/",
+          "date": "2026-12-07T21:22:23",
+          "name": "bpf: Track 4-byte spills into the half of a slot closer to FP",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234958/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,12/12] net: bpf_nic: mlx5: Add steering, RSS and the port",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-13-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:58",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,11/12] net: bpf_nic: mlx5: Add the queues",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-12-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:57",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,10/12] net: bpf_nic: mlx5: Bring up the firmware",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-11-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:56",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,09/12] selftests: drv-net: Test bugs in a NIC driver in BPF",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-10-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:55",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,08/12] selftests/bpf: Load the NIC drivers",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-9-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:54",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,07/12] net: bpf_nic: Add a driver for igb",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-8-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:53",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,06/12] net: bpf_nic: Add the loader and what drivers share",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-7-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:52",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,05/12] net: bpf_nic: Register the struct_ops",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-6-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:51",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,04/12] net: bpf_nic: Add the PCI driver",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-5-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:50",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,03/12] net: bpf_nic: Add the netdev and the data path",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:49",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,02/12] net: bpf_nic: Let a device reach the arena and nothing else",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:48",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,01/12] net: bpf_nic: Define the interface of NIC drivers in BPF",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207205900.4033348-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T20:58:47",
+      "series": [
+        {
+          "id": 1234942,
+          "url": "https://patchwork.kernel.org/api/series/1234942/",
+          "web_url": "https://patchwork.kernel.org/series/1234942/",
+          "date": "2026-12-07T20:58:46",
+          "name": "net: NIC drivers in BPF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1234942/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3] percpu: do not put btf_type_tag on per-cpu variable declarations",
+      "author": "Vineet Gupta",
+      "url": "https://lore.kernel.org/bpf/20261207192655.247988-1-vineet.gupta@linux.dev/",
+      "date": "2026-12-07T19:26:55",
+      "series": [
+        {
+          "id": 1234859,
+          "url": "https://patchwork.kernel.org/api/series/1234859/",
+          "web_url": "https://patchwork.kernel.org/series/1234859/",
+          "date": "2026-12-07T19:26:55",
+          "name": "[bpf-next,v3] percpu: do not put btf_type_tag on per-cpu variable declarations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1234859/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,2/2] selftests/bpf: Test enum value relocations of an ALU imm",
+      "author": "Yonghong Song",
+      "url": "https://lore.kernel.org/bpf/20261207185940.26668-1-yonghong.song@linux.dev/",
+      "date": "2026-12-07T18:59:40",
+      "series": [
+        {
+          "id": 1234824,
+          "url": "https://patchwork.kernel.org/api/series/1234824/",
+          "web_url": "https://patchwork.kernel.org/series/1234824/",
+          "date": "2026-12-07T18:59:12",
+          "name": "libbpf: Poison an ALU relocation whose value does not fit in the imm",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1234824/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,1/2] libbpf: Poison an ALU relocation whose value does not fit in the imm",
+      "author": "Yonghong Song",
+      "url": "https://lore.kernel.org/bpf/20261207185929.26595-1-yonghong.song@linux.dev/",
+      "date": "2026-12-07T18:59:29",
+      "series": [
+        {
+          "id": 1234824,
+          "url": "https://patchwork.kernel.org/api/series/1234824/",
+          "web_url": "https://patchwork.kernel.org/series/1234824/",
+          "date": "2026-12-07T18:59:12",
+          "name": "libbpf: Poison an ALU relocation whose value does not fit in the imm",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1234824/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v3,bpf-next,5/5] selftests/bpf: Test a vmlinux function ID with the BTF of a module",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261207162225.83915-6-a.s.protopopov@gmail.com/",
+      "date": "2026-12-07T16:22:23",
+      "series": [
+        {
+          "id": 1234638,
+          "url": "https://patchwork.kernel.org/api/series/1234638/",
+          "web_url": "https://patchwork.kernel.org/series/1234638/",
+          "date": "2026-12-07T16:22:18",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1234638/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v3,bpf-next,4/5] libbpf: Take only functions of a module for a module glob",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261207162225.83915-5-a.s.protopopov@gmail.com/",
+      "date": "2026-12-07T16:22:22",
+      "series": [
+        {
+          "id": 1234638,
+          "url": "https://patchwork.kernel.org/api/series/1234638/",
+          "web_url": "https://patchwork.kernel.org/series/1234638/",
+          "date": "2026-12-07T16:22:18",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1234638/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v3,bpf-next,3/5] libbpf: Look up the functions of a module first",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261207162225.83915-4-a.s.protopopov@gmail.com/",
+      "date": "2026-12-07T16:22:21",
+      "series": [
+        {
+          "id": 1234638,
+          "url": "https://patchwork.kernel.org/api/series/1234638/",
+          "web_url": "https://patchwork.kernel.org/series/1234638/",
+          "date": "2026-12-07T16:22:18",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1234638/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v3,bpf-next,2/5] bpf: Use the prototype of a module function in multi links",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261207162225.83915-3-a.s.protopopov@gmail.com/",
+      "date": "2026-12-07T16:22:20",
+      "series": [
+        {
+          "id": 1234638,
+          "url": "https://patchwork.kernel.org/api/series/1234638/",
+          "web_url": "https://patchwork.kernel.org/series/1234638/",
+          "date": "2026-12-07T16:22:18",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1234638/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v3,bpf-next,1/5] bpf: Use the prototype of a module function for a vmlinux ID",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261207162225.83915-2-a.s.protopopov@gmail.com/",
+      "date": "2026-12-07T16:22:19",
+      "series": [
+        {
+          "id": 1234638,
+          "url": "https://patchwork.kernel.org/api/series/1234638/",
+          "web_url": "https://patchwork.kernel.org/series/1234638/",
+          "date": "2026-12-07T16:22:18",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1234638/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,4/4] selftests/bpf: Test perf event and multi-probe link creation logs",
+      "author": "Leon Hwang",
+      "url": "https://lore.kernel.org/bpf/20261207143634.40150-5-leon.hwang@linux.dev/",
+      "date": "2026-12-07T14:36:34",
+      "series": [
+        {
+          "id": 1234487,
+          "url": "https://patchwork.kernel.org/api/series/1234487/",
+          "web_url": "https://patchwork.kernel.org/series/1234487/",
+          "date": "2026-12-07T14:36:30",
+          "name": "bpf: Add log support for perf link_create",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1234487/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,3/4] bpf: Add log support for uprobe_multi link_create",
+      "author": "Leon Hwang",
+      "url": "https://lore.kernel.org/bpf/20261207143634.40150-4-leon.hwang@linux.dev/",
+      "date": "2026-12-07T14:36:33",
+      "series": [
+        {
+          "id": 1234487,
+          "url": "https://patchwork.kernel.org/api/series/1234487/",
+          "web_url": "https://patchwork.kernel.org/series/1234487/",
+          "date": "2026-12-07T14:36:30",
+          "name": "bpf: Add log support for perf link_create",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1234487/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/4] bpf: Add log support for kprobe_multi link_create",
+      "author": "Leon Hwang",
+      "url": "https://lore.kernel.org/bpf/20261207143634.40150-3-leon.hwang@linux.dev/",
+      "date": "2026-12-07T14:36:32",
+      "series": [
+        {
+          "id": 1234487,
+          "url": "https://patchwork.kernel.org/api/series/1234487/",
+          "web_url": "https://patchwork.kernel.org/series/1234487/",
+          "date": "2026-12-07T14:36:30",
+          "name": "bpf: Add log support for perf link_create",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1234487/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/4] bpf: Log invalid flags and target fds for perf link_create",
+      "author": "Leon Hwang",
+      "url": "https://lore.kernel.org/bpf/20261207143634.40150-2-leon.hwang@linux.dev/",
+      "date": "2026-12-07T14:36:31",
+      "series": [
+        {
+          "id": 1234487,
+          "url": "https://patchwork.kernel.org/api/series/1234487/",
+          "web_url": "https://patchwork.kernel.org/series/1234487/",
+          "date": "2026-12-07T14:36:30",
+          "name": "bpf: Add log support for perf link_create",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1234487/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,3/3] selftests/bpf: Test weak typed ksyms without vmlinux BTF",
+      "author": "Geyslan Greg\u00f3rio",
+      "url": "https://lore.kernel.org/bpf/20261207-libbpf-weak-typed-ksyms-no-vmlinux-btf-v2-3-92ae7ea3ed1a@condado.dev/",
+      "date": "2026-12-07T12:01:18",
+      "series": [
+        {
+          "id": 1234289,
+          "url": "https://patchwork.kernel.org/api/series/1234289/",
+          "web_url": "https://patchwork.kernel.org/series/1234289/",
+          "date": "2026-12-07T12:01:16",
+          "name": "libbpf: Load objects with weak typed ksyms on kernels without BTF",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1234289/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/3] libbpf: Load objects with weak typed ksyms on kernels without BTF",
+      "author": "Geyslan Greg\u00f3rio",
+      "url": "https://lore.kernel.org/bpf/20261207-libbpf-weak-typed-ksyms-no-vmlinux-btf-v2-2-92ae7ea3ed1a@condado.dev/",
+      "date": "2026-12-07T12:01:17",
+      "series": [
+        {
+          "id": 1234289,
+          "url": "https://patchwork.kernel.org/api/series/1234289/",
+          "web_url": "https://patchwork.kernel.org/series/1234289/",
+          "date": "2026-12-07T12:01:16",
+          "name": "libbpf: Load objects with weak typed ksyms on kernels without BTF",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1234289/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/3] libbpf: Do not resolve typed ksyms through kallsyms",
+      "author": "Geyslan Greg\u00f3rio",
+      "url": "https://lore.kernel.org/bpf/20261207-libbpf-weak-typed-ksyms-no-vmlinux-btf-v2-1-92ae7ea3ed1a@condado.dev/",
+      "date": "2026-12-07T12:01:16",
+      "series": [
+        {
+          "id": 1234289,
+          "url": "https://patchwork.kernel.org/api/series/1234289/",
+          "web_url": "https://patchwork.kernel.org/series/1234289/",
+          "date": "2026-12-07T12:01:16",
+          "name": "libbpf: Load objects with weak typed ksyms on kernels without BTF",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1234289/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test 32-bit results whose range is not computed",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261207065554.1051065-3-priya13swarn@gmail.com/",
+      "date": "2026-12-07T06:55:54",
+      "series": [
+        {
+          "id": 1233948,
+          "url": "https://patchwork.kernel.org/api/series/1233948/",
+          "web_url": "https://patchwork.kernel.org/series/1233948/",
+          "date": "2026-12-07T06:55:52",
+          "name": "bpf: Keep the upper half of 32-bit results zero",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233948/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] bpf: Zero-extend 32-bit ALU results whose range is not computed",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261207065554.1051065-2-priya13swarn@gmail.com/",
+      "date": "2026-12-07T06:55:53",
+      "series": [
+        {
+          "id": 1233948,
+          "url": "https://patchwork.kernel.org/api/series/1233948/",
+          "web_url": "https://patchwork.kernel.org/series/1233948/",
+          "date": "2026-12-07T06:55:52",
+          "name": "bpf: Keep the upper half of 32-bit results zero",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233948/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] tracing/perf: Wait for a normal RCU grace period on kprobe unregister",
+      "author": "Qiliang Yuan",
+      "url": "https://lore.kernel.org/bpf/20261207-wip-bpf-detach-kprobe-gp-bn-v1-2-8aaad463796d@linux.dev/",
+      "date": "2026-12-07T05:50:47",
+      "series": [
+        {
+          "id": 1233908,
+          "url": "https://patchwork.kernel.org/api/series/1233908/",
+          "web_url": "https://patchwork.kernel.org/series/1233908/",
+          "date": "2026-12-07T05:50:45",
+          "name": "Avoid tasks-trace grace periods when releasing kprobe perf events",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233908/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] bpf: Skip the tasks-trace grace period on kprobe detach",
+      "author": "Qiliang Yuan",
+      "url": "https://lore.kernel.org/bpf/20261207-wip-bpf-detach-kprobe-gp-bn-v1-1-8aaad463796d@linux.dev/",
+      "date": "2026-12-07T05:50:46",
+      "series": [
+        {
+          "id": 1233908,
+          "url": "https://patchwork.kernel.org/api/series/1233908/",
+          "web_url": "https://patchwork.kernel.org/series/1233908/",
+          "date": "2026-12-07T05:50:45",
+          "name": "Avoid tasks-trace grace periods when releasing kprobe perf events",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233908/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test that a light skeleton binds the arena",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207041644.1801926-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T04:16:44",
+      "series": [
+        {
+          "id": 1233854,
+          "url": "https://patchwork.kernel.org/api/series/1233854/",
+          "web_url": "https://patchwork.kernel.org/series/1233854/",
+          "date": "2026-12-07T04:16:42",
+          "name": "libbpf: Bind the arena to programs of a light skeleton",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233854/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] libbpf: Bind the arena to programs of a light skeleton",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207041644.1801926-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T04:16:43",
+      "series": [
+        {
+          "id": 1233854,
+          "url": "https://patchwork.kernel.org/api/series/1233854/",
+          "web_url": "https://patchwork.kernel.org/series/1233854/",
+          "date": "2026-12-07T04:16:42",
+          "name": "libbpf: Bind the arena to programs of a light skeleton",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233854/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,7/7] selftests/bpf: Test JITed calls of subprogs",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207030454.1522917-8-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T03:04:54",
+      "series": [
+        {
+          "id": 1233808,
+          "url": "https://patchwork.kernel.org/api/series/1233808/",
+          "web_url": "https://patchwork.kernel.org/series/1233808/",
+          "date": "2026-12-07T03:04:47",
+          "name": "bpf: Make calls of subprogs cheaper on x86 and arm64",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233808/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,6/7] bpf, arm64: Emit short frames for subprogs",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207030454.1522917-7-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T03:04:53",
+      "series": [
+        {
+          "id": 1233808,
+          "url": "https://patchwork.kernel.org/api/series/1233808/",
+          "web_url": "https://patchwork.kernel.org/series/1233808/",
+          "date": "2026-12-07T03:04:47",
+          "name": "bpf: Make calls of subprogs cheaper on x86 and arm64",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233808/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,5/7] bpf, x86: Combine pairs of insns",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207030454.1522917-6-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T03:04:52",
+      "series": [
+        {
+          "id": 1233808,
+          "url": "https://patchwork.kernel.org/api/series/1233808/",
+          "web_url": "https://patchwork.kernel.org/series/1233808/",
+          "date": "2026-12-07T03:04:47",
+          "name": "bpf: Make calls of subprogs cheaper on x86 and arm64",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233808/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/7] bpf, x86: Use return thunk for ITS only where it's needed",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207030454.1522917-5-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T03:04:51",
+      "series": [
+        {
+          "id": 1233808,
+          "url": "https://patchwork.kernel.org/api/series/1233808/",
+          "web_url": "https://patchwork.kernel.org/series/1233808/",
+          "date": "2026-12-07T03:04:47",
+          "name": "bpf: Make calls of subprogs cheaper on x86 and arm64",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233808/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/7] bpf, x86: Turn calls in tail position into jumps",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207030454.1522917-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T03:04:50",
+      "series": [
+        {
+          "id": 1233808,
+          "url": "https://patchwork.kernel.org/api/series/1233808/",
+          "web_url": "https://patchwork.kernel.org/series/1233808/",
+          "date": "2026-12-07T03:04:47",
+          "name": "bpf: Make calls of subprogs cheaper on x86 and arm64",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233808/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/7] bpf, x86: Emit short prologue for subprogs",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207030454.1522917-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T03:04:49",
+      "series": [
+        {
+          "id": 1233808,
+          "url": "https://patchwork.kernel.org/api/series/1233808/",
+          "web_url": "https://patchwork.kernel.org/series/1233808/",
+          "date": "2026-12-07T03:04:47",
+          "name": "bpf: Make calls of subprogs cheaper on x86 and arm64",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233808/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/7] bpf: Load the arena base once per invocation",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261207030454.1522917-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-07T03:04:48",
+      "series": [
+        {
+          "id": 1233808,
+          "url": "https://patchwork.kernel.org/api/series/1233808/",
+          "web_url": "https://patchwork.kernel.org/series/1233808/",
+          "date": "2026-12-07T03:04:47",
+          "name": "bpf: Make calls of subprogs cheaper on x86 and arm64",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233808/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,3/3] selftests/bpf: Test enum value relocations out of the imm range",
+      "author": "Yonghong Song",
+      "url": "https://lore.kernel.org/bpf/20261206183107.35661-1-yonghong.song@linux.dev/",
+      "date": "2026-12-06T18:31:07",
+      "series": [
+        {
+          "id": 1233549,
+          "url": "https://patchwork.kernel.org/api/series/1233549/",
+          "web_url": "https://patchwork.kernel.org/series/1233549/",
+          "date": "2026-12-06T18:30:26",
+          "name": "libbpf: Poison an ALU relocation whose value does not fit in the imm",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1233549/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/3] selftests/bpf: Test enum value relocations within the imm range",
+      "author": "Yonghong Song",
+      "url": "https://lore.kernel.org/bpf/20261206183056.35592-1-yonghong.song@linux.dev/",
+      "date": "2026-12-06T18:30:56",
+      "series": [
+        {
+          "id": 1233549,
+          "url": "https://patchwork.kernel.org/api/series/1233549/",
+          "web_url": "https://patchwork.kernel.org/series/1233549/",
+          "date": "2026-12-06T18:30:26",
+          "name": "libbpf: Poison an ALU relocation whose value does not fit in the imm",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1233549/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/3] libbpf: Poison an ALU relocation whose value does not fit in the imm",
+      "author": "Yonghong Song",
+      "url": "https://lore.kernel.org/bpf/20261206183046.35522-1-yonghong.song@linux.dev/",
+      "date": "2026-12-06T18:30:46",
+      "series": [
+        {
+          "id": 1233549,
+          "url": "https://patchwork.kernel.org/api/series/1233549/",
+          "web_url": "https://patchwork.kernel.org/series/1233549/",
+          "date": "2026-12-06T18:30:26",
+          "name": "libbpf: Poison an ALU relocation whose value does not fit in the imm",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1233549/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,6/6] bpf, arm64: Remove instruction sync when invalidating freed memory",
+      "author": "Xu Kuohai",
+      "url": "https://lore.kernel.org/bpf/a20bcab197a77976edcadd53ca00c7f522debc8e.1796545068.git.xukuohai@huawei.com/",
+      "date": "2026-12-06T09:23:47",
+      "series": [
+        {
+          "id": 1233309,
+          "url": "https://patchwork.kernel.org/api/series/1233309/",
+          "web_url": "https://patchwork.kernel.org/series/1233309/",
+          "date": "2026-12-06T09:23:46",
+          "name": "bpf, arm64: Reduce instruction sync IPIs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233309/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,5/6] bpf, arm64: Defer trampoline creation instruction sync",
+      "author": "Xu Kuohai",
+      "url": "https://lore.kernel.org/bpf/5bcb02d50e4690d53db0e108e03d892ac0c2cf89.1796545068.git.xukuohai@huawei.com/",
+      "date": "2026-12-06T09:23:46",
+      "series": [
+        {
+          "id": 1233309,
+          "url": "https://patchwork.kernel.org/api/series/1233309/",
+          "web_url": "https://patchwork.kernel.org/series/1233309/",
+          "date": "2026-12-06T09:23:46",
+          "name": "bpf, arm64: Reduce instruction sync IPIs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233309/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/6] bpf, arm64: Defer JIT instruction sync",
+      "author": "Xu Kuohai",
+      "url": "https://lore.kernel.org/bpf/190c80959b4e35c8eadaa06dd0ed199c9500ebb4.1796545068.git.xukuohai@huawei.com/",
+      "date": "2026-12-06T09:23:45",
+      "series": [
+        {
+          "id": 1233309,
+          "url": "https://patchwork.kernel.org/api/series/1233309/",
+          "web_url": "https://patchwork.kernel.org/series/1233309/",
+          "date": "2026-12-06T09:23:46",
+          "name": "bpf, arm64: Reduce instruction sync IPIs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233309/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/6] arm64: patching: Add nosync helpers for instruction copy and set",
+      "author": "Xu Kuohai",
+      "url": "https://lore.kernel.org/bpf/bbcaf7df94dcdd01625a78ad3038fbe8fc6bac65.1796545068.git.xukuohai@huawei.com/",
+      "date": "2026-12-06T09:23:44",
+      "series": [
+        {
+          "id": 1233309,
+          "url": "https://patchwork.kernel.org/api/series/1233309/",
+          "web_url": "https://patchwork.kernel.org/series/1233309/",
+          "date": "2026-12-06T09:23:46",
+          "name": "bpf, arm64: Reduce instruction sync IPIs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233309/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/6] bpf: Defer trampoline creation instruction sync",
+      "author": "Xu Kuohai",
+      "url": "https://lore.kernel.org/bpf/5a76a96263b44ce58f9abd05943e79a9079504c8.1796545068.git.xukuohai@huawei.com/",
+      "date": "2026-12-06T09:23:43",
+      "series": [
+        {
+          "id": 1233309,
+          "url": "https://patchwork.kernel.org/api/series/1233309/",
+          "web_url": "https://patchwork.kernel.org/series/1233309/",
+          "date": "2026-12-06T09:23:46",
+          "name": "bpf, arm64: Reduce instruction sync IPIs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233309/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/6] bpf: Defer instruction sync to the end of load time",
+      "author": "Xu Kuohai",
+      "url": "https://lore.kernel.org/bpf/6a70b4a4ee0923fb8e580d2ada7f56848d3f84e2.1796545068.git.xukuohai@huawei.com/",
+      "date": "2026-12-06T09:23:42",
+      "series": [
+        {
+          "id": 1233309,
+          "url": "https://patchwork.kernel.org/api/series/1233309/",
+          "web_url": "https://patchwork.kernel.org/series/1233309/",
+          "date": "2026-12-06T09:23:46",
+          "name": "bpf, arm64: Reduce instruction sync IPIs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1233309/mbox/"
+        }
+      ]
+    }
+  ]
+}
