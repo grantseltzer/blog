@@ -1,0 +1,1487 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-08",
+  "period_end": "2026-12-09",
+  "fetched_at": "2026-12-09T23:56:21Z",
+  "patches": [
+    {
+      "title": "[bpf-next,v2,5/5] selftests/bpf: Test struct_ops programs that are called directly",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261209225807.3515667-6-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-09T22:58:07",
+      "series": [
+        {
+          "id": 1237597,
+          "url": "https://patchwork.kernel.org/api/series/1237597/",
+          "web_url": "https://patchwork.kernel.org/series/1237597/",
+          "date": "2026-12-09T22:58:02",
+          "name": "bpf: Call struct_ops programs without trampolines",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1237597/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,4/5] bpf: Call struct_ops programs without trampolines",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261209225807.3515667-5-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-09T22:58:06",
+      "series": [
+        {
+          "id": 1237597,
+          "url": "https://patchwork.kernel.org/api/series/1237597/",
+          "web_url": "https://patchwork.kernel.org/series/1237597/",
+          "date": "2026-12-09T22:58:02",
+          "name": "bpf: Call struct_ops programs without trampolines",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1237597/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,3/5] bpf, x86, arm64: Emit the CFI hash of a struct_ops member",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261209225807.3515667-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-09T22:58:05",
+      "series": [
+        {
+          "id": 1237597,
+          "url": "https://patchwork.kernel.org/api/series/1237597/",
+          "web_url": "https://patchwork.kernel.org/series/1237597/",
+          "date": "2026-12-09T22:58:02",
+          "name": "bpf: Call struct_ops programs without trampolines",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1237597/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/5] bpf: Let struct_ops programs take arguments",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261209225807.3515667-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-09T22:58:04",
+      "series": [
+        {
+          "id": 1237597,
+          "url": "https://patchwork.kernel.org/api/series/1237597/",
+          "web_url": "https://patchwork.kernel.org/series/1237597/",
+          "date": "2026-12-09T22:58:02",
+          "name": "bpf: Call struct_ops programs without trampolines",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1237597/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/5] bpf: Factor out the state of a register loaded from ctx",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261209225807.3515667-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-09T22:58:03",
+      "series": [
+        {
+          "id": 1237597,
+          "url": "https://patchwork.kernel.org/api/series/1237597/",
+          "web_url": "https://patchwork.kernel.org/series/1237597/",
+          "date": "2026-12-09T22:58:02",
+          "name": "bpf: Call struct_ops programs without trampolines",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1237597/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next] bpf, btf: allow pointer-sized ctx loads for bpf_iter on 32-bit kernels",
+      "author": "Wei-chung Hsu",
+      "url": "https://lore.kernel.org/bpf/20261209223740.3960875-1-weihsu@google.com/",
+      "date": "2026-12-09T22:37:40",
+      "series": [
+        {
+          "id": 1237577,
+          "url": "https://patchwork.kernel.org/api/series/1237577/",
+          "web_url": "https://patchwork.kernel.org/series/1237577/",
+          "date": "2026-12-09T22:37:40",
+          "name": "[bpf-next] bpf, btf: allow pointer-sized ctx loads for bpf_iter on 32-bit kernels",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1237577/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,3/3] selftests/bpf: Run the arena tests with GCC's __arena keyword",
+      "author": "Vineet Gupta",
+      "url": "https://lore.kernel.org/bpf/20261209222629.36046-4-vineet.gupta@linux.dev/",
+      "date": "2026-12-09T22:26:26",
+      "series": [
+        {
+          "id": 1237572,
+          "url": "https://patchwork.kernel.org/api/series/1237572/",
+          "web_url": "https://patchwork.kernel.org/series/1237572/",
+          "date": "2026-12-09T22:26:23",
+          "name": "bpf: Use GCC's __arena keyword for the BPF arena",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1237572/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/3] sched_ext: Use GCC's __arena keyword for the BPF arena",
+      "author": "Vineet Gupta",
+      "url": "https://lore.kernel.org/bpf/20261209222629.36046-3-vineet.gupta@linux.dev/",
+      "date": "2026-12-09T22:26:25",
+      "series": [
+        {
+          "id": 1237572,
+          "url": "https://patchwork.kernel.org/api/series/1237572/",
+          "web_url": "https://patchwork.kernel.org/series/1237572/",
+          "date": "2026-12-09T22:26:23",
+          "name": "bpf: Use GCC's __arena keyword for the BPF arena",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1237572/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/3] bpftool, selftests/bpf: Use GCC's __arena keyword for the BPF arena",
+      "author": "Vineet Gupta",
+      "url": "https://lore.kernel.org/bpf/20261209222629.36046-2-vineet.gupta@linux.dev/",
+      "date": "2026-12-09T22:26:24",
+      "series": [
+        {
+          "id": 1237572,
+          "url": "https://patchwork.kernel.org/api/series/1237572/",
+          "web_url": "https://patchwork.kernel.org/series/1237572/",
+          "date": "2026-12-09T22:26:23",
+          "name": "bpf: Use GCC's __arena keyword for the BPF arena",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1237572/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] bpf: Speed up kallsyms dumps",
+      "author": "Emil Tsalapatis",
+      "url": "https://lore.kernel.org/bpf/20261209210653.7460-3-emil@etsalapatis.com/",
+      "date": "2026-12-09T21:06:53",
+      "series": [
+        {
+          "id": 1237523,
+          "url": "https://patchwork.kernel.org/api/series/1237523/",
+          "web_url": "https://patchwork.kernel.org/series/1237523/",
+          "date": "2026-12-09T21:06:51",
+          "name": "kallsyms: Speed up BPF kallsyms dumps",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1237523/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] rbtree_latch: Add lower-bound lookup",
+      "author": "Emil Tsalapatis",
+      "url": "https://lore.kernel.org/bpf/20261209210653.7460-2-emil@etsalapatis.com/",
+      "date": "2026-12-09T21:06:52",
+      "series": [
+        {
+          "id": 1237523,
+          "url": "https://patchwork.kernel.org/api/series/1237523/",
+          "web_url": "https://patchwork.kernel.org/series/1237523/",
+          "date": "2026-12-09T21:06:51",
+          "name": "kallsyms: Speed up BPF kallsyms dumps",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1237523/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/3] selftests/bpf: Run the arena tests with GCC's __arena keyword",
+      "author": "Vineet Gupta",
+      "url": "https://lore.kernel.org/bpf/20261209184915.3323180-4-vineet.gupta@linux.dev/",
+      "date": "2026-12-09T18:49:14",
+      "series": [
+        {
+          "id": 1237399,
+          "url": "https://patchwork.kernel.org/api/series/1237399/",
+          "web_url": "https://patchwork.kernel.org/series/1237399/",
+          "date": "2026-12-09T18:49:11",
+          "name": "bpf: Use GCC's __arena keyword for the BPF arena",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1237399/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/3] sched_ext: Use GCC's __arena keyword for the BPF arena",
+      "author": "Vineet Gupta",
+      "url": "https://lore.kernel.org/bpf/20261209184915.3323180-3-vineet.gupta@linux.dev/",
+      "date": "2026-12-09T18:49:13",
+      "series": [
+        {
+          "id": 1237399,
+          "url": "https://patchwork.kernel.org/api/series/1237399/",
+          "web_url": "https://patchwork.kernel.org/series/1237399/",
+          "date": "2026-12-09T18:49:11",
+          "name": "bpf: Use GCC's __arena keyword for the BPF arena",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1237399/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/3] bpftool, selftests/bpf: Use GCC's __arena keyword for the BPF arena",
+      "author": "Vineet Gupta",
+      "url": "https://lore.kernel.org/bpf/20261209184915.3323180-2-vineet.gupta@linux.dev/",
+      "date": "2026-12-09T18:49:12",
+      "series": [
+        {
+          "id": 1237399,
+          "url": "https://patchwork.kernel.org/api/series/1237399/",
+          "web_url": "https://patchwork.kernel.org/series/1237399/",
+          "date": "2026-12-09T18:49:11",
+          "name": "bpf: Use GCC's __arena keyword for the BPF arena",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1237399/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,13/13] Documentation/bpf: Document BPF OOM handling and kfuncs",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-14-bgardon@google.com/",
+      "date": "2026-12-09T18:32:32",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,12/13] selftests/bpf: Add systemd-oomd style OOM policy test",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-13-bgardon@google.com/",
+      "date": "2026-12-09T18:32:31",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,11/13] bpf, preload: add bpf_preload_oomd loader and bpffs pinning",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-12-bgardon@google.com/",
+      "date": "2026-12-09T18:32:30",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,10/13] bpf, preload: add generated lskel headers for BPF OOM policy",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-11-bgardon@google.com/",
+      "date": "2026-12-09T18:32:29",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,09/13] bpf, preload: add systemd-oomd style BPF OOM policy source",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-10-bgardon@google.com/",
+      "date": "2026-12-09T18:32:28",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,08/13] bpf, cgroup: add kernel-internal cgroup struct_ops attach helper",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-9-bgardon@google.com/",
+      "date": "2026-12-09T18:32:27",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,07/13] selftests/bpf: Add verifier negative tests for BPF OOM ops",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-8-bgardon@google.com/",
+      "date": "2026-12-09T18:32:26",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,06/13] selftests/bpf: Add BPF OOM struct ops test",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-7-bgardon@google.com/",
+      "date": "2026-12-09T18:32:25",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,05/13] mm, bpf: introduce bpf_oom_kill_process() BPF kfunc",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-6-bgardon@google.com/",
+      "date": "2026-12-09T18:32:24",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,04/13] mm, bpf: introduce BPF OOM struct ops",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-5-bgardon@google.com/",
+      "date": "2026-12-09T18:32:23",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,03/13] bpf: add is_kfunc_allowed() hook to struct bpf_verifier_ops",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-4-bgardon@google.com/",
+      "date": "2026-12-09T18:32:22",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,02/13] bpf: fix -Wunused-value warning in register_bpf_struct_ops() stub",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-3-bgardon@google.com/",
+      "date": "2026-12-09T18:32:21",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,01/13] bpf: mark struct oom_control's memcg field as TRUSTED_OR_NULL",
+      "author": "Ben Gardon",
+      "url": "https://lore.kernel.org/bpf/20261209183232.2129429-2-bgardon@google.com/",
+      "date": "2026-12-09T18:32:20",
+      "series": [
+        {
+          "id": 1237389,
+          "url": "https://patchwork.kernel.org/api/series/1237389/",
+          "web_url": "https://patchwork.kernel.org/series/1237389/",
+          "date": "2026-12-09T18:32:19",
+          "name": "mm: BPF OOM",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1237389/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,2/2] selftests/bpf: Test reading user floating-point registers",
+      "author": "Derek Parker",
+      "url": "https://lore.kernel.org/bpf/20261209182601.2492487-3-deparker@redhat.com/",
+      "date": "2026-12-09T18:26:01",
+      "series": [
+        {
+          "id": 1237366,
+          "url": "https://patchwork.kernel.org/api/series/1237366/",
+          "web_url": "https://patchwork.kernel.org/series/1237366/",
+          "date": "2026-12-09T18:25:59",
+          "name": "bpf: Read user floating-point registers from uprobes",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1237366/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,1/2] bpf: Add kfunc to read user floating-point registers",
+      "author": "Derek Parker",
+      "url": "https://lore.kernel.org/bpf/20261209182601.2492487-2-deparker@redhat.com/",
+      "date": "2026-12-09T18:26:00",
+      "series": [
+        {
+          "id": 1237366,
+          "url": "https://patchwork.kernel.org/api/series/1237366/",
+          "web_url": "https://patchwork.kernel.org/series/1237366/",
+          "date": "2026-12-09T18:25:59",
+          "name": "bpf: Read user floating-point registers from uprobes",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1237366/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,3/3] selftests/bpf: Test weak typed ksyms without vmlinux BTF",
+      "author": "Geyslan Greg\u00f3rio",
+      "url": "https://lore.kernel.org/bpf/20261209-libbpf-weak-typed-ksyms-no-vmlinux-btf-v3-3-a2edc9dd0560@condado.dev/",
+      "date": "2026-12-09T12:24:03",
+      "series": [
+        {
+          "id": 1236966,
+          "url": "https://patchwork.kernel.org/api/series/1236966/",
+          "web_url": "https://patchwork.kernel.org/series/1236966/",
+          "date": "2026-12-09T12:24:00",
+          "name": "libbpf: Load objects with weak typed ksyms on kernels without BTF",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1236966/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,2/3] libbpf: Load objects with weak typed ksyms on kernels without BTF",
+      "author": "Geyslan Greg\u00f3rio",
+      "url": "https://lore.kernel.org/bpf/20261209-libbpf-weak-typed-ksyms-no-vmlinux-btf-v3-2-a2edc9dd0560@condado.dev/",
+      "date": "2026-12-09T12:24:02",
+      "series": [
+        {
+          "id": 1236966,
+          "url": "https://patchwork.kernel.org/api/series/1236966/",
+          "web_url": "https://patchwork.kernel.org/series/1236966/",
+          "date": "2026-12-09T12:24:00",
+          "name": "libbpf: Load objects with weak typed ksyms on kernels without BTF",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1236966/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,1/3] libbpf: Do not resolve typed ksyms through kallsyms",
+      "author": "Geyslan Greg\u00f3rio",
+      "url": "https://lore.kernel.org/bpf/20261209-libbpf-weak-typed-ksyms-no-vmlinux-btf-v3-1-a2edc9dd0560@condado.dev/",
+      "date": "2026-12-09T12:24:01",
+      "series": [
+        {
+          "id": 1236966,
+          "url": "https://patchwork.kernel.org/api/series/1236966/",
+          "web_url": "https://patchwork.kernel.org/series/1236966/",
+          "date": "2026-12-09T12:24:00",
+          "name": "libbpf: Load objects with weak typed ksyms on kernels without BTF",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1236966/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/4] selftests/bpf: Test the BPF program iterator",
+      "author": "Martynas Pumputis",
+      "url": "https://lore.kernel.org/bpf/20261209103133.599935-5-martynas@pumputis.org/",
+      "date": "2026-12-09T10:31:33",
+      "series": [
+        {
+          "id": 1236833,
+          "url": "https://patchwork.kernel.org/api/series/1236833/",
+          "web_url": "https://patchwork.kernel.org/series/1236833/",
+          "date": "2026-12-09T10:31:29",
+          "name": "bpf: Allow syscall progs to find and open BPF programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236833/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/4] bpf: Add open-coded iterator over BPF progs",
+      "author": "Martynas Pumputis",
+      "url": "https://lore.kernel.org/bpf/20261209103133.599935-4-martynas@pumputis.org/",
+      "date": "2026-12-09T10:31:32",
+      "series": [
+        {
+          "id": 1236833,
+          "url": "https://patchwork.kernel.org/api/series/1236833/",
+          "web_url": "https://patchwork.kernel.org/series/1236833/",
+          "date": "2026-12-09T10:31:29",
+          "name": "bpf: Allow syscall progs to find and open BPF programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236833/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/4] selftests/bpf: Test BPF_PROG_GET_FD_BY_ID from a syscall prog",
+      "author": "Martynas Pumputis",
+      "url": "https://lore.kernel.org/bpf/20261209103133.599935-3-martynas@pumputis.org/",
+      "date": "2026-12-09T10:31:31",
+      "series": [
+        {
+          "id": 1236833,
+          "url": "https://patchwork.kernel.org/api/series/1236833/",
+          "web_url": "https://patchwork.kernel.org/series/1236833/",
+          "date": "2026-12-09T10:31:29",
+          "name": "bpf: Allow syscall progs to find and open BPF programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236833/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/4] bpf: Allow BPF_PROG_GET_FD_BY_ID from syscall progs",
+      "author": "Martynas Pumputis",
+      "url": "https://lore.kernel.org/bpf/20261209103133.599935-2-martynas@pumputis.org/",
+      "date": "2026-12-09T10:31:30",
+      "series": [
+        {
+          "id": 1236833,
+          "url": "https://patchwork.kernel.org/api/series/1236833/",
+          "web_url": "https://patchwork.kernel.org/series/1236833/",
+          "date": "2026-12-09T10:31:29",
+          "name": "bpf: Allow syscall progs to find and open BPF programs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236833/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next] bpf: Do not trust the skb of tp_btf/qdisc_enqueue",
+      "author": "Sanghyun Park",
+      "url": "https://lore.kernel.org/bpf/20261209084001.4075815-2-sanghyun.park.cnu@gmail.com/",
+      "date": "2026-12-09T08:40:01",
+      "series": [
+        {
+          "id": 1236704,
+          "url": "https://patchwork.kernel.org/api/series/1236704/",
+          "web_url": "https://patchwork.kernel.org/series/1236704/",
+          "date": "2026-12-09T08:40:01",
+          "name": "[bpf-next] bpf: Do not trust the skb of tp_btf/qdisc_enqueue",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236704/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,5/5] selftests/bpf: Test struct_ops programs that are called directly",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261209044212.1251242-6-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-09T04:42:12",
+      "series": [
+        {
+          "id": 1236542,
+          "url": "https://patchwork.kernel.org/api/series/1236542/",
+          "web_url": "https://patchwork.kernel.org/series/1236542/",
+          "date": "2026-12-09T04:42:07",
+          "name": "bpf: Call struct_ops programs without trampolines",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236542/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/5] bpf: Call struct_ops programs without trampolines",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261209044212.1251242-5-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-09T04:42:11",
+      "series": [
+        {
+          "id": 1236542,
+          "url": "https://patchwork.kernel.org/api/series/1236542/",
+          "web_url": "https://patchwork.kernel.org/series/1236542/",
+          "date": "2026-12-09T04:42:07",
+          "name": "bpf: Call struct_ops programs without trampolines",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236542/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/5] bpf, x86, arm64: Emit the CFI hash of a struct_ops member",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261209044212.1251242-4-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-09T04:42:10",
+      "series": [
+        {
+          "id": 1236542,
+          "url": "https://patchwork.kernel.org/api/series/1236542/",
+          "web_url": "https://patchwork.kernel.org/series/1236542/",
+          "date": "2026-12-09T04:42:07",
+          "name": "bpf: Call struct_ops programs without trampolines",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236542/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/5] bpf: Let struct_ops programs take arguments",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261209044212.1251242-3-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-09T04:42:09",
+      "series": [
+        {
+          "id": 1236542,
+          "url": "https://patchwork.kernel.org/api/series/1236542/",
+          "web_url": "https://patchwork.kernel.org/series/1236542/",
+          "date": "2026-12-09T04:42:07",
+          "name": "bpf: Call struct_ops programs without trampolines",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236542/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/5] bpf: Factor out the state of a register loaded from ctx",
+      "author": "Alexei Starovoitov",
+      "url": "https://lore.kernel.org/bpf/20261209044212.1251242-2-alexei.starovoitov@gmail.com/",
+      "date": "2026-12-09T04:42:08",
+      "series": [
+        {
+          "id": 1236542,
+          "url": "https://patchwork.kernel.org/api/series/1236542/",
+          "web_url": "https://patchwork.kernel.org/series/1236542/",
+          "date": "2026-12-09T04:42:07",
+          "name": "bpf: Call struct_ops programs without trampolines",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236542/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2] bpftool: Skip cgroups removed during cgroup tree walk",
+      "author": "Jonathan Bastari Thamrin",
+      "url": "https://lore.kernel.org/bpf/20261209-bpftool-cgroup-tree-enoent-v2-1-db44ef6becfb@gmail.com/",
+      "date": "2026-12-09T03:33:37",
+      "series": [
+        {
+          "id": 1236502,
+          "url": "https://patchwork.kernel.org/api/series/1236502/",
+          "web_url": "https://patchwork.kernel.org/series/1236502/",
+          "date": "2026-12-09T03:33:37",
+          "name": "[bpf-next,v2] bpftool: Skip cgroups removed during cgroup tree walk",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1236502/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next] bpftool: Fix exit code of \"link show\" for a single link",
+      "author": "Jiayuan Chen",
+      "url": "https://lore.kernel.org/bpf/20261209022931.120309-1-jiayuan.chen@linux.dev/",
+      "date": "2026-12-09T02:29:30",
+      "series": [
+        {
+          "id": 1236450,
+          "url": "https://patchwork.kernel.org/api/series/1236450/",
+          "web_url": "https://patchwork.kernel.org/series/1236450/",
+          "date": "2026-12-09T02:29:30",
+          "name": "[bpf-next] bpftool: Fix exit code of \"link show\" for a single link",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236450/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,5/5] selftests/bpf: Refuse SIMD register reads from kernel probes",
+      "author": "Derek Parker",
+      "url": "https://lore.kernel.org/bpf/20261208213000.2441599-6-deparker@redhat.com/",
+      "date": "2026-12-08T21:30:00",
+      "series": [
+        {
+          "id": 1236304,
+          "url": "https://patchwork.kernel.org/api/series/1236304/",
+          "web_url": "https://patchwork.kernel.org/series/1236304/",
+          "date": "2026-12-08T21:29:55",
+          "name": "bpf: Read user floating-point registers from uprobes",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236304/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,4/5] selftests/bpf: Test current user SIMD register access",
+      "author": "Derek Parker",
+      "url": "https://lore.kernel.org/bpf/20261208213000.2441599-5-deparker@redhat.com/",
+      "date": "2026-12-08T21:29:59",
+      "series": [
+        {
+          "id": 1236304,
+          "url": "https://patchwork.kernel.org/api/series/1236304/",
+          "web_url": "https://patchwork.kernel.org/series/1236304/",
+          "date": "2026-12-08T21:29:55",
+          "name": "bpf: Read user floating-point registers from uprobes",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236304/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,3/5] bpf: Add kfunc to read current user SIMD registers",
+      "author": "Derek Parker",
+      "url": "https://lore.kernel.org/bpf/20261208213000.2441599-4-deparker@redhat.com/",
+      "date": "2026-12-08T21:29:58",
+      "series": [
+        {
+          "id": 1236304,
+          "url": "https://patchwork.kernel.org/api/series/1236304/",
+          "web_url": "https://patchwork.kernel.org/series/1236304/",
+          "date": "2026-12-08T21:29:55",
+          "name": "bpf: Read user floating-point registers from uprobes",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236304/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,2/5] x86/fpu: Implement user SIMD register access",
+      "author": "Derek Parker",
+      "url": "https://lore.kernel.org/bpf/20261208213000.2441599-3-deparker@redhat.com/",
+      "date": "2026-12-08T21:29:57",
+      "series": [
+        {
+          "id": 1236304,
+          "url": "https://patchwork.kernel.org/api/series/1236304/",
+          "web_url": "https://patchwork.kernel.org/series/1236304/",
+          "date": "2026-12-08T21:29:55",
+          "name": "bpf: Read user floating-point registers from uprobes",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236304/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,1/5] simd: Add architecture API for reading user registers",
+      "author": "Derek Parker",
+      "url": "https://lore.kernel.org/bpf/20261208213000.2441599-2-deparker@redhat.com/",
+      "date": "2026-12-08T21:29:56",
+      "series": [
+        {
+          "id": 1236304,
+          "url": "https://patchwork.kernel.org/api/series/1236304/",
+          "web_url": "https://patchwork.kernel.org/series/1236304/",
+          "date": "2026-12-08T21:29:55",
+          "name": "bpf: Read user floating-point registers from uprobes",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236304/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,7/7] selftests/bpf: test bpf_task_real_parent()",
+      "author": "Chris Mason",
+      "url": "https://lore.kernel.org/bpf/20261208195337.14861-8-mason@kernel.org/",
+      "date": "2026-12-08T21:28:37",
+      "series": [
+        {
+          "id": 1236302,
+          "url": "https://patchwork.kernel.org/api/series/1236302/",
+          "web_url": "https://patchwork.kernel.org/series/1236302/",
+          "date": "2026-12-08T21:27:49",
+          "name": "bpf, fork: fix use-after-frees on task pointers",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1236302/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,6/7] bpf: add bpf_task_real_parent()",
+      "author": "Chris Mason",
+      "url": "https://lore.kernel.org/bpf/20261208195337.14861-7-mason@kernel.org/",
+      "date": "2026-12-08T21:28:33",
+      "series": [
+        {
+          "id": 1236302,
+          "url": "https://patchwork.kernel.org/api/series/1236302/",
+          "web_url": "https://patchwork.kernel.org/series/1236302/",
+          "date": "2026-12-08T21:27:49",
+          "name": "bpf, fork: fix use-after-frees on task pointers",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1236302/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,5/7] kdb: don't read the parent of a reaped task",
+      "author": "Chris Mason",
+      "url": "https://lore.kernel.org/bpf/20261208195337.14861-6-mason@kernel.org/",
+      "date": "2026-12-08T21:28:30",
+      "series": [
+        {
+          "id": 1236302,
+          "url": "https://patchwork.kernel.org/api/series/1236302/",
+          "web_url": "https://patchwork.kernel.org/series/1236302/",
+          "date": "2026-12-08T21:27:49",
+          "name": "bpf, fork: fix use-after-frees on task pointers",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1236302/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,4/7] drm/amdkfd: fix exit races in kfd_create_process()",
+      "author": "Chris Mason",
+      "url": "https://lore.kernel.org/bpf/20261208195337.14861-5-mason@kernel.org/",
+      "date": "2026-12-08T21:28:27",
+      "series": [
+        {
+          "id": 1236302,
+          "url": "https://patchwork.kernel.org/api/series/1236302/",
+          "web_url": "https://patchwork.kernel.org/series/1236302/",
+          "date": "2026-12-08T21:27:49",
+          "name": "bpf, fork: fix use-after-frees on task pointers",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1236302/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,3/7] tsacct: don't read the leader of a reaped thread",
+      "author": "Chris Mason",
+      "url": "https://lore.kernel.org/bpf/20261208195337.14861-4-mason@kernel.org/",
+      "date": "2026-12-08T21:28:07",
+      "series": [
+        {
+          "id": 1236302,
+          "url": "https://patchwork.kernel.org/api/series/1236302/",
+          "web_url": "https://patchwork.kernel.org/series/1236302/",
+          "date": "2026-12-08T21:27:49",
+          "name": "bpf, fork: fix use-after-frees on task pointers",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1236302/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,2/7] fork: make init_task the parent of idle tasks",
+      "author": "Chris Mason",
+      "url": "https://lore.kernel.org/bpf/20261208195337.14861-3-mason@kernel.org/",
+      "date": "2026-12-08T21:28:03",
+      "series": [
+        {
+          "id": 1236302,
+          "url": "https://patchwork.kernel.org/api/series/1236302/",
+          "web_url": "https://patchwork.kernel.org/series/1236302/",
+          "date": "2026-12-08T21:27:49",
+          "name": "bpf, fork: fix use-after-frees on task pointers",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1236302/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,1/7] bpf: don't let the task iterator reach freed tasks",
+      "author": "Chris Mason",
+      "url": "https://lore.kernel.org/bpf/20261208195337.14861-2-mason@kernel.org/",
+      "date": "2026-12-08T21:27:58",
+      "series": [
+        {
+          "id": 1236302,
+          "url": "https://patchwork.kernel.org/api/series/1236302/",
+          "web_url": "https://patchwork.kernel.org/series/1236302/",
+          "date": "2026-12-08T21:27:49",
+          "name": "bpf, fork: fix use-after-frees on task pointers",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1236302/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,5/5] selftests/bpf: Cover BPF map create strategies and manual creation",
+      "author": "Andrey Grodzovsky",
+      "url": "https://lore.kernel.org/bpf/20261208212621.1900721-6-andrey.grodzovsky@crowdstrike.com/",
+      "date": "2026-12-08T21:26:21",
+      "series": [
+        {
+          "id": 1236301,
+          "url": "https://patchwork.kernel.org/api/series/1236301/",
+          "web_url": "https://patchwork.kernel.org/series/1236301/",
+          "date": "2026-12-08T21:26:16",
+          "name": "libbpf: BPF maps manual creation",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236301/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/5] libbpf: BPF maps manual creation",
+      "author": "Andrey Grodzovsky",
+      "url": "https://lore.kernel.org/bpf/20261208212621.1900721-5-andrey.grodzovsky@crowdstrike.com/",
+      "date": "2026-12-08T21:26:20",
+      "series": [
+        {
+          "id": 1236301,
+          "url": "https://patchwork.kernel.org/api/series/1236301/",
+          "web_url": "https://patchwork.kernel.org/series/1236301/",
+          "date": "2026-12-08T21:26:16",
+          "name": "libbpf: BPF maps manual creation",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236301/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/5] libbpf: Populate map-in-map slots after all maps are created",
+      "author": "Andrey Grodzovsky",
+      "url": "https://lore.kernel.org/bpf/20261208212621.1900721-4-andrey.grodzovsky@crowdstrike.com/",
+      "date": "2026-12-08T21:26:19",
+      "series": [
+        {
+          "id": 1236301,
+          "url": "https://patchwork.kernel.org/api/series/1236301/",
+          "web_url": "https://patchwork.kernel.org/series/1236301/",
+          "date": "2026-12-08T21:26:16",
+          "name": "libbpf: BPF maps manual creation",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236301/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/5] libbpf: BPF map create strategy enum",
+      "author": "Andrey Grodzovsky",
+      "url": "https://lore.kernel.org/bpf/20261208212621.1900721-3-andrey.grodzovsky@crowdstrike.com/",
+      "date": "2026-12-08T21:26:18",
+      "series": [
+        {
+          "id": 1236301,
+          "url": "https://patchwork.kernel.org/api/series/1236301/",
+          "web_url": "https://patchwork.kernel.org/series/1236301/",
+          "date": "2026-12-08T21:26:16",
+          "name": "libbpf: BPF maps manual creation",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236301/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/5] libbpf: Reject bpf_map__set_type() on maps with static slots",
+      "author": "Andrey Grodzovsky",
+      "url": "https://lore.kernel.org/bpf/20261208212621.1900721-2-andrey.grodzovsky@crowdstrike.com/",
+      "date": "2026-12-08T21:26:17",
+      "series": [
+        {
+          "id": 1236301,
+          "url": "https://patchwork.kernel.org/api/series/1236301/",
+          "web_url": "https://patchwork.kernel.org/series/1236301/",
+          "date": "2026-12-08T21:26:16",
+          "name": "libbpf: BPF maps manual creation",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1236301/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v7,6/6] selftests/bpf: Add test for attaching fentry to a module with bpf_token",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v7-6-92919eb64f08@toke.dk/",
+      "date": "2026-12-08T18:05:01",
+      "series": [
+        {
+          "id": 1236128,
+          "url": "https://patchwork.kernel.org/api/series/1236128/",
+          "web_url": "https://patchwork.kernel.org/series/1236128/",
+          "date": "2026-12-08T18:04:55",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 7,
+          "mbox": "https://patchwork.kernel.org/series/1236128/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v7,5/6] selftests/bpf: Explicitly disable token in token/obj_priv_freplace_prog_fail test",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v7-5-92919eb64f08@toke.dk/",
+      "date": "2026-12-08T18:05:00",
+      "series": [
+        {
+          "id": 1236128,
+          "url": "https://patchwork.kernel.org/api/series/1236128/",
+          "web_url": "https://patchwork.kernel.org/series/1236128/",
+          "date": "2026-12-08T18:04:55",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 7,
+          "mbox": "https://patchwork.kernel.org/series/1236128/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v7,4/6] libbpf: Pass in token_fd when iterating kernel BTF objects",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v7-4-92919eb64f08@toke.dk/",
+      "date": "2026-12-08T18:04:59",
+      "series": [
+        {
+          "id": 1236128,
+          "url": "https://patchwork.kernel.org/api/series/1236128/",
+          "web_url": "https://patchwork.kernel.org/series/1236128/",
+          "date": "2026-12-08T18:04:55",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 7,
+          "mbox": "https://patchwork.kernel.org/series/1236128/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v7,3/6] libbpf: Call bpf_object_prepare_token() when setting attach target",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v7-3-92919eb64f08@toke.dk/",
+      "date": "2026-12-08T18:04:58",
+      "series": [
+        {
+          "id": 1236128,
+          "url": "https://patchwork.kernel.org/api/series/1236128/",
+          "web_url": "https://patchwork.kernel.org/series/1236128/",
+          "date": "2026-12-08T18:04:55",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 7,
+          "mbox": "https://patchwork.kernel.org/series/1236128/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v7,2/6] libbpf: Add bpf_get_next_id_opts() function",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v7-2-92919eb64f08@toke.dk/",
+      "date": "2026-12-08T18:04:57",
+      "series": [
+        {
+          "id": 1236128,
+          "url": "https://patchwork.kernel.org/api/series/1236128/",
+          "web_url": "https://patchwork.kernel.org/series/1236128/",
+          "date": "2026-12-08T18:04:55",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 7,
+          "mbox": "https://patchwork.kernel.org/series/1236128/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v7,1/6] bpf: Allow BPF_*_GET_NEXT_ID permission checks to pass with bpf_token",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v7-1-92919eb64f08@toke.dk/",
+      "date": "2026-12-08T18:04:56",
+      "series": [
+        {
+          "id": 1236128,
+          "url": "https://patchwork.kernel.org/api/series/1236128/",
+          "web_url": "https://patchwork.kernel.org/series/1236128/",
+          "date": "2026-12-08T18:04:55",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 7,
+          "mbox": "https://patchwork.kernel.org/series/1236128/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v6,6/6] selftests/bpf: Add test for attaching fentry to a module with bpf_token",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v6-6-e021465980af@toke.dk/",
+      "date": "2026-12-08T13:59:39",
+      "series": [
+        {
+          "id": 1235742,
+          "url": "https://patchwork.kernel.org/api/series/1235742/",
+          "web_url": "https://patchwork.kernel.org/series/1235742/",
+          "date": "2026-12-08T13:59:36",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 6,
+          "mbox": "https://patchwork.kernel.org/series/1235742/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v6,5/6] selftests/bpf: Explicitly disable token in token/obj_priv_freplace_prog_fail test",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v6-5-e021465980af@toke.dk/",
+      "date": "2026-12-08T13:59:38",
+      "series": [
+        {
+          "id": 1235742,
+          "url": "https://patchwork.kernel.org/api/series/1235742/",
+          "web_url": "https://patchwork.kernel.org/series/1235742/",
+          "date": "2026-12-08T13:59:36",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 6,
+          "mbox": "https://patchwork.kernel.org/series/1235742/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v6,4/6] libbpf: Pass in token_fd when iterating kernel BTF objects",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v6-4-e021465980af@toke.dk/",
+      "date": "2026-12-08T13:59:37",
+      "series": [
+        {
+          "id": 1235742,
+          "url": "https://patchwork.kernel.org/api/series/1235742/",
+          "web_url": "https://patchwork.kernel.org/series/1235742/",
+          "date": "2026-12-08T13:59:36",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 6,
+          "mbox": "https://patchwork.kernel.org/series/1235742/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v6,3/6] libbpf: Call bpf_object_prepare_token() when setting attach target",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v6-3-e021465980af@toke.dk/",
+      "date": "2026-12-08T13:59:36",
+      "series": [
+        {
+          "id": 1235742,
+          "url": "https://patchwork.kernel.org/api/series/1235742/",
+          "web_url": "https://patchwork.kernel.org/series/1235742/",
+          "date": "2026-12-08T13:59:36",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 6,
+          "mbox": "https://patchwork.kernel.org/series/1235742/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v6,2/6] libbpf: Add bpf_get_next_id_opts() function",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v6-2-e021465980af@toke.dk/",
+      "date": "2026-12-08T13:59:35",
+      "series": [
+        {
+          "id": 1235742,
+          "url": "https://patchwork.kernel.org/api/series/1235742/",
+          "web_url": "https://patchwork.kernel.org/series/1235742/",
+          "date": "2026-12-08T13:59:36",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 6,
+          "mbox": "https://patchwork.kernel.org/series/1235742/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v6,1/6] bpf: Allow BPF_*_GET_NEXT_ID permission checks to pass with bpf_token",
+      "author": "Toke H\u00f8iland-J\u00f8rgensen",
+      "url": "https://lore.kernel.org/bpf/20261208-bpf-relax-get-next-id-v6-1-e021465980af@toke.dk/",
+      "date": "2026-12-08T13:59:34",
+      "series": [
+        {
+          "id": 1235742,
+          "url": "https://patchwork.kernel.org/api/series/1235742/",
+          "web_url": "https://patchwork.kernel.org/series/1235742/",
+          "date": "2026-12-08T13:59:36",
+          "name": "Improvements to access module BTF with bpf_token",
+          "version": 6,
+          "mbox": "https://patchwork.kernel.org/series/1235742/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v11,2/2] selftests/bpf: add selftests for bpf_tcp_ops ecn_init",
+      "author": "Irlanki Sandeep",
+      "url": "https://lore.kernel.org/bpf/20261208103356.495507-3-irlanki.s@samsung.com/",
+      "date": "2026-12-08T10:33:56",
+      "series": [
+        {
+          "id": 1235515,
+          "url": "https://patchwork.kernel.org/api/series/1235515/",
+          "web_url": "https://patchwork.kernel.org/series/1235515/",
+          "date": "2026-12-08T10:33:55",
+          "name": "bpf: tcp: add ecn_init callback to bpf_tcp_ops",
+          "version": 11,
+          "mbox": "https://patchwork.kernel.org/series/1235515/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v11,1/2] bpf: tcp: add ecn_init callback to bpf_tcp_ops for per-connection ECN",
+      "author": "Irlanki Sandeep",
+      "url": "https://lore.kernel.org/bpf/20261208103356.495507-2-irlanki.s@samsung.com/",
+      "date": "2026-12-08T10:33:55",
+      "series": [
+        {
+          "id": 1235515,
+          "url": "https://patchwork.kernel.org/api/series/1235515/",
+          "web_url": "https://patchwork.kernel.org/series/1235515/",
+          "date": "2026-12-08T10:33:55",
+          "name": "bpf: tcp: add ecn_init callback to bpf_tcp_ops",
+          "version": 11,
+          "mbox": "https://patchwork.kernel.org/series/1235515/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v4,bpf-next,5/5] selftests/bpf: Test a vmlinux function ID with the BTF of a module",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261208093209.291091-6-a.s.protopopov@gmail.com/",
+      "date": "2026-12-08T09:32:08",
+      "series": [
+        {
+          "id": 1235437,
+          "url": "https://patchwork.kernel.org/api/series/1235437/",
+          "web_url": "https://patchwork.kernel.org/series/1235437/",
+          "date": "2026-12-08T09:32:03",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1235437/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v4,bpf-next,4/5] libbpf: Take only functions of a module for a module glob",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261208093209.291091-5-a.s.protopopov@gmail.com/",
+      "date": "2026-12-08T09:32:07",
+      "series": [
+        {
+          "id": 1235437,
+          "url": "https://patchwork.kernel.org/api/series/1235437/",
+          "web_url": "https://patchwork.kernel.org/series/1235437/",
+          "date": "2026-12-08T09:32:03",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1235437/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v4,bpf-next,3/5] libbpf: Look up the functions of a module first",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261208093209.291091-4-a.s.protopopov@gmail.com/",
+      "date": "2026-12-08T09:32:06",
+      "series": [
+        {
+          "id": 1235437,
+          "url": "https://patchwork.kernel.org/api/series/1235437/",
+          "web_url": "https://patchwork.kernel.org/series/1235437/",
+          "date": "2026-12-08T09:32:03",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1235437/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v4,bpf-next,2/5] bpf: Use the prototype of a module function in multi links",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261208093209.291091-3-a.s.protopopov@gmail.com/",
+      "date": "2026-12-08T09:32:05",
+      "series": [
+        {
+          "id": 1235437,
+          "url": "https://patchwork.kernel.org/api/series/1235437/",
+          "web_url": "https://patchwork.kernel.org/series/1235437/",
+          "date": "2026-12-08T09:32:03",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1235437/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[v4,bpf-next,1/5] bpf: Use the prototype of a module function for a vmlinux ID",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261208093209.291091-2-a.s.protopopov@gmail.com/",
+      "date": "2026-12-08T09:32:04",
+      "series": [
+        {
+          "id": 1235437,
+          "url": "https://patchwork.kernel.org/api/series/1235437/",
+          "web_url": "https://patchwork.kernel.org/series/1235437/",
+          "date": "2026-12-08T09:32:03",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1235437/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next] bpf: Fix target BTF use-after-free in program info",
+      "author": "Sanghyun Park",
+      "url": "https://lore.kernel.org/bpf/20261208084452.223986-2-sanghyun.park.cnu@gmail.com/",
+      "date": "2026-12-08T08:44:44",
+      "series": [
+        {
+          "id": 1235418,
+          "url": "https://patchwork.kernel.org/api/series/1235418/",
+          "web_url": "https://patchwork.kernel.org/series/1235418/",
+          "date": "2026-12-08T08:44:44",
+          "name": "[bpf-next] bpf: Fix target BTF use-after-free in program info",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1235418/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,6/6] kbuild, btf: Add global variable BTF as a tristate",
+      "author": "Stephen Brennan",
+      "url": "https://lore.kernel.org/bpf/20261208010400.2462647-7-stephen.s.brennan@oracle.com/",
+      "date": "2026-12-08T01:03:44",
+      "series": [
+        {
+          "id": 1235129,
+          "url": "https://patchwork.kernel.org/api/series/1235129/",
+          "web_url": "https://patchwork.kernel.org/series/1235129/",
+          "date": "2026-12-08T01:03:41",
+          "name": "Include all global vars in vmlinux & module BTF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1235129/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,5/6] kallsyms: Place generated rodata after other read-only variables",
+      "author": "Stephen Brennan",
+      "url": "https://lore.kernel.org/bpf/20261208010400.2462647-6-stephen.s.brennan@oracle.com/",
+      "date": "2026-12-08T01:03:43",
+      "series": [
+        {
+          "id": 1235129,
+          "url": "https://patchwork.kernel.org/api/series/1235129/",
+          "web_url": "https://patchwork.kernel.org/series/1235129/",
+          "date": "2026-12-08T01:03:41",
+          "name": "Include all global vars in vmlinux & module BTF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1235129/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/6] resolve_btfids: Split global variables into a separate BTF file",
+      "author": "Stephen Brennan",
+      "url": "https://lore.kernel.org/bpf/20261208010400.2462647-5-stephen.s.brennan@oracle.com/",
+      "date": "2026-12-08T01:03:42",
+      "series": [
+        {
+          "id": 1235129,
+          "url": "https://patchwork.kernel.org/api/series/1235129/",
+          "web_url": "https://patchwork.kernel.org/series/1235129/",
+          "date": "2026-12-08T01:03:41",
+          "name": "Include all global vars in vmlinux & module BTF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1235129/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/6] bpf: allow var overlap in read-only data sections",
+      "author": "Stephen Brennan",
+      "url": "https://lore.kernel.org/bpf/20261208010400.2462647-4-stephen.s.brennan@oracle.com/",
+      "date": "2026-12-08T01:03:41",
+      "series": [
+        {
+          "id": 1235129,
+          "url": "https://patchwork.kernel.org/api/series/1235129/",
+          "web_url": "https://patchwork.kernel.org/series/1235129/",
+          "date": "2026-12-08T01:03:41",
+          "name": "Include all global vars in vmlinux & module BTF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1235129/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/6] libbpf: Deduplicate DATASEC var_secinfo entries",
+      "author": "Stephen Brennan",
+      "url": "https://lore.kernel.org/bpf/20261208010400.2462647-3-stephen.s.brennan@oracle.com/",
+      "date": "2026-12-08T01:03:40",
+      "series": [
+        {
+          "id": 1235129,
+          "url": "https://patchwork.kernel.org/api/series/1235129/",
+          "web_url": "https://patchwork.kernel.org/series/1235129/",
+          "date": "2026-12-08T01:03:41",
+          "name": "Include all global vars in vmlinux & module BTF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1235129/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/6] libbpf: Deduplicate VARs, respecting DECL_TAG",
+      "author": "Stephen Brennan",
+      "url": "https://lore.kernel.org/bpf/20261208010400.2462647-2-stephen.s.brennan@oracle.com/",
+      "date": "2026-12-08T01:03:39",
+      "series": [
+        {
+          "id": 1235129,
+          "url": "https://patchwork.kernel.org/api/series/1235129/",
+          "web_url": "https://patchwork.kernel.org/series/1235129/",
+          "date": "2026-12-08T01:03:41",
+          "name": "Include all global vars in vmlinux & module BTF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1235129/mbox/"
+        }
+      ]
+    }
+  ]
+}
