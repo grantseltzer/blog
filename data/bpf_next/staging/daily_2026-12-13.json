@@ -1,0 +1,212 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-12",
+  "period_end": "2026-12-13",
+  "fetched_at": "2026-12-13T00:58:39Z",
+  "patches": [
+    {
+      "title": "[bpf-next,v3,12/12] bpf: Raise the limit of releases in a landing pad to 64",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/f69f5699ef25707b13b1a2cf61fd9f73c78d5b26.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:46",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,11/12] bpf: Drop the unused aux data buffer of bpf_insert_sites()",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/3041b823e33c738d4bfc9ba874a749c0c51ede61.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:45",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,10/12] selftests/bpf: Fix stack_arg may_goto test for JITs without unwinding",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/8b22fd7b8b1c35f5786b3a144e6d958d7ad5b4f3.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:44",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,09/12] HID: bpf: Fail the operation when the kernel cancels a program",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/28302b461a81d2450530467f6763f72e0c216253.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:43",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,08/12] bpf: Drop the unused state argument of sub_no_slots()",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/ef55c62eb3c1223f7e800aeb50a47c7b3e42ffd5.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:42",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,07/12] bpf: Fix kCFI failure on bpf_prog_report_cancelled() in the interpreter",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/731448e50e88676c9e860a27e216faa3922b28d4.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:41",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,06/12] bpf: Fix the reason logged for a callback that cannot be cancelled",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/2dd6d1b750d250729ba67d1bc8e56d1cd0752ecd.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:40",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,05/12] bpf: Keep the cache of checked unwind labels across passes",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/3d151ecee69d987371e28ce80fa32a4744b608d8.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:39",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,04/12] bpf: Don't log a limit that a failed pass did not hit",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/dc0eb9a05ec3d0a8ee9a3c4588d88f002a9789ff.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:38",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,03/12] bpf: Don't mark R2 live at a bpf_throw() call that ends a subprog",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/983216c1902a2d7d07dfd14b74c935a554d13a49.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:37",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,02/12] bpf: Mark R0 as a scalar after a void global subprog unwinds",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/2de43149ae0e4a2f4ae036932cdffd38902701a5.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:36",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,01/12] bpf: Don't repeat a pass because the main program can be cancelled",
+      "author": "Kumar Kartikeya Dwivedi",
+      "url": "https://lore.kernel.org/bpf/ffcbb1d0d5b9e036cca6122c40bd76f4ff9f77a4.1797033492.git.memxor@gmail.com/",
+      "date": "2026-12-12T00:09:35",
+      "series": [
+        {
+          "id": 1240541,
+          "url": "https://patchwork.kernel.org/api/series/1240541/",
+          "web_url": "https://patchwork.kernel.org/series/1240541/",
+          "date": "2026-12-12T00:09:34",
+          "name": "Follow ups for cancellations",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1240541/mbox/"
+        }
+      ]
+    }
+  ]
+}
