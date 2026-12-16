@@ -2,8 +2,365 @@
   "period": "daily",
   "period_start": "2026-12-15",
   "period_end": "2026-12-16",
-  "fetched_at": "2026-12-16T04:11:41Z",
+  "fetched_at": "2026-12-16T19:20:40Z",
   "patches": [
+    {
+      "title": "[bpf-next,v5,5/5] selftests/bpf: Test a vmlinux function ID with the BTF of a module",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261216131642.27619-6-a.s.protopopov@gmail.com/",
+      "date": "2026-12-16T13:16:40",
+      "series": [
+        {
+          "id": 1245425,
+          "url": "https://patchwork.kernel.org/api/series/1245425/",
+          "web_url": "https://patchwork.kernel.org/series/1245425/",
+          "date": "2026-12-16T13:16:35",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1245425/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,4/5] libbpf: Take only functions of a module for a module glob",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261216131642.27619-5-a.s.protopopov@gmail.com/",
+      "date": "2026-12-16T13:16:39",
+      "series": [
+        {
+          "id": 1245425,
+          "url": "https://patchwork.kernel.org/api/series/1245425/",
+          "web_url": "https://patchwork.kernel.org/series/1245425/",
+          "date": "2026-12-16T13:16:35",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1245425/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,3/5] libbpf: Look up the functions of a module first",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261216131642.27619-4-a.s.protopopov@gmail.com/",
+      "date": "2026-12-16T13:16:38",
+      "series": [
+        {
+          "id": 1245425,
+          "url": "https://patchwork.kernel.org/api/series/1245425/",
+          "web_url": "https://patchwork.kernel.org/series/1245425/",
+          "date": "2026-12-16T13:16:35",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1245425/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,2/5] bpf: Use the prototype of a module function in multi links",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261216131642.27619-3-a.s.protopopov@gmail.com/",
+      "date": "2026-12-16T13:16:37",
+      "series": [
+        {
+          "id": 1245425,
+          "url": "https://patchwork.kernel.org/api/series/1245425/",
+          "web_url": "https://patchwork.kernel.org/series/1245425/",
+          "date": "2026-12-16T13:16:35",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1245425/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,1/5] bpf: Use the prototype of a module function for a vmlinux ID",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261216131642.27619-2-a.s.protopopov@gmail.com/",
+      "date": "2026-12-16T13:16:36",
+      "series": [
+        {
+          "id": 1245425,
+          "url": "https://patchwork.kernel.org/api/series/1245425/",
+          "web_url": "https://patchwork.kernel.org/series/1245425/",
+          "date": "2026-12-16T13:16:35",
+          "name": "bpf: Use the prototype of a module function for a vmlinux ID",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1245425/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2] libbpf: Fix double munmap() of vmlinux BTF on a parse error",
+      "author": "Mykyta Yatsenko",
+      "url": "https://lore.kernel.org/bpf/20261216-btf_mmap_munmap-v2-1-4a30efa4127e@meta.com/",
+      "date": "2026-12-16T12:22:25",
+      "series": [
+        {
+          "id": 1245394,
+          "url": "https://patchwork.kernel.org/api/series/1245394/",
+          "web_url": "https://patchwork.kernel.org/series/1245394/",
+          "date": "2026-12-16T12:22:25",
+          "name": "[bpf-next,v2] libbpf: Fix double munmap() of vmlinux BTF on a parse error",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1245394/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,4/4] selftests/bpf: Test object loads with a narrow BPF token",
+      "author": "Mykyta Yatsenko",
+      "url": "https://lore.kernel.org/bpf/20261216-token_narrow-v2-4-fdee7a31c2ae@meta.com/",
+      "date": "2026-12-16T12:21:28",
+      "series": [
+        {
+          "id": 1245393,
+          "url": "https://patchwork.kernel.org/api/series/1245393/",
+          "web_url": "https://patchwork.kernel.org/series/1245393/",
+          "date": "2026-12-16T12:21:24",
+          "name": "libbpf: Fix feature detection with a narrow BPF token",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1245393/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,3/4] libbpf: Check enum bpf_features when a feature probe fails with -EPERM",
+      "author": "Mykyta Yatsenko",
+      "url": "https://lore.kernel.org/bpf/20261216-token_narrow-v2-3-fdee7a31c2ae@meta.com/",
+      "date": "2026-12-16T12:21:27",
+      "series": [
+        {
+          "id": 1245393,
+          "url": "https://patchwork.kernel.org/api/series/1245393/",
+          "web_url": "https://patchwork.kernel.org/series/1245393/",
+          "date": "2026-12-16T12:21:24",
+          "name": "libbpf: Fix feature detection with a narrow BPF token",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1245393/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/4] libbpf: Do not probe features that are older than BPF tokens",
+      "author": "Mykyta Yatsenko",
+      "url": "https://lore.kernel.org/bpf/20261216-token_narrow-v2-2-fdee7a31c2ae@meta.com/",
+      "date": "2026-12-16T12:21:26",
+      "series": [
+        {
+          "id": 1245393,
+          "url": "https://patchwork.kernel.org/api/series/1245393/",
+          "web_url": "https://patchwork.kernel.org/series/1245393/",
+          "date": "2026-12-16T12:21:24",
+          "name": "libbpf: Fix feature detection with a narrow BPF token",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1245393/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/4] bpf: Add per-CPU data, fd_array and arena features to enum bpf_features",
+      "author": "Mykyta Yatsenko",
+      "url": "https://lore.kernel.org/bpf/20261216-token_narrow-v2-1-fdee7a31c2ae@meta.com/",
+      "date": "2026-12-16T12:21:25",
+      "series": [
+        {
+          "id": 1245393,
+          "url": "https://patchwork.kernel.org/api/series/1245393/",
+          "web_url": "https://patchwork.kernel.org/series/1245393/",
+          "date": "2026-12-16T12:21:24",
+          "name": "libbpf: Fix feature detection with a narrow BPF token",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1245393/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test FUNCs of split BTF in dedup",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261216120606.15089-2-a.s.protopopov@gmail.com/",
+      "date": "2026-12-16T12:06:02",
+      "series": [
+        {
+          "id": 1245362,
+          "url": "https://patchwork.kernel.org/api/series/1245362/",
+          "web_url": "https://patchwork.kernel.org/series/1245362/",
+          "date": "2026-12-16T12:06:01",
+          "name": "[bpf-next,1/2] libbpf: Do not merge FUNCs of split BTF into base BTF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1245362/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] libbpf: Do not merge FUNCs of split BTF into base BTF",
+      "author": "Anton Protopopov",
+      "url": "https://lore.kernel.org/bpf/20261216120606.15089-1-a.s.protopopov@gmail.com/",
+      "date": "2026-12-16T12:06:01",
+      "series": [
+        {
+          "id": 1245362,
+          "url": "https://patchwork.kernel.org/api/series/1245362/",
+          "web_url": "https://patchwork.kernel.org/series/1245362/",
+          "date": "2026-12-16T12:06:01",
+          "name": "[bpf-next,1/2] libbpf: Do not merge FUNCs of split BTF into base BTF",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1245362/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[PATCHv2,bpf-next,6/6] selftests/bpf: Add dereferenced address to bpftool btf dump test",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261216114153.1076562-7-jolsa@kernel.org/",
+      "date": "2026-12-16T11:41:53",
+      "series": [
+        {
+          "id": 1245348,
+          "url": "https://patchwork.kernel.org/api/series/1245348/",
+          "web_url": "https://patchwork.kernel.org/series/1245348/",
+          "date": "2026-12-16T11:41:47",
+          "name": "bpf: Extend BTF_KIND_LOC_PARAM address",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1245348/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[PATCHv2,bpf-next,5/6] selftests/bpf: Add section-relative address to bpftool btf dump test",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261216114153.1076562-6-jolsa@kernel.org/",
+      "date": "2026-12-16T11:41:52",
+      "series": [
+        {
+          "id": 1245348,
+          "url": "https://patchwork.kernel.org/api/series/1245348/",
+          "web_url": "https://patchwork.kernel.org/series/1245348/",
+          "date": "2026-12-16T11:41:47",
+          "name": "bpf: Extend BTF_KIND_LOC_PARAM address",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1245348/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[PATCHv2,bpf-next,4/6] bpftool: Show section of section-relative address location",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261216114153.1076562-5-jolsa@kernel.org/",
+      "date": "2026-12-16T11:41:51",
+      "series": [
+        {
+          "id": 1245348,
+          "url": "https://patchwork.kernel.org/api/series/1245348/",
+          "web_url": "https://patchwork.kernel.org/series/1245348/",
+          "date": "2026-12-16T11:41:47",
+          "name": "bpf: Extend BTF_KIND_LOC_PARAM address",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1245348/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[PATCHv2,bpf-next,3/6] libbpf: Add btf__add_loc_param_opts function",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261216114153.1076562-4-jolsa@kernel.org/",
+      "date": "2026-12-16T11:41:50",
+      "series": [
+        {
+          "id": 1245348,
+          "url": "https://patchwork.kernel.org/api/series/1245348/",
+          "web_url": "https://patchwork.kernel.org/series/1245348/",
+          "date": "2026-12-16T11:41:47",
+          "name": "bpf: Extend BTF_KIND_LOC_PARAM address",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1245348/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[PATCHv2,bpf-next,2/6] bpf: Allow dereference of BTF_KIND_LOC_PARAM address",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261216114153.1076562-3-jolsa@kernel.org/",
+      "date": "2026-12-16T11:41:49",
+      "series": [
+        {
+          "id": 1245348,
+          "url": "https://patchwork.kernel.org/api/series/1245348/",
+          "web_url": "https://patchwork.kernel.org/series/1245348/",
+          "date": "2026-12-16T11:41:47",
+          "name": "bpf: Extend BTF_KIND_LOC_PARAM address",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1245348/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[PATCHv2,bpf-next,1/6] bpf: Allow section name for BTF_KIND_LOC_PARAM address",
+      "author": "Jiri Olsa",
+      "url": "https://lore.kernel.org/bpf/20261216114153.1076562-2-jolsa@kernel.org/",
+      "date": "2026-12-16T11:41:48",
+      "series": [
+        {
+          "id": 1245348,
+          "url": "https://patchwork.kernel.org/api/series/1245348/",
+          "web_url": "https://patchwork.kernel.org/series/1245348/",
+          "date": "2026-12-16T11:41:47",
+          "name": "bpf: Extend BTF_KIND_LOC_PARAM address",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1245348/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/3] selftests/bpf: drop duplicate close in perf_event_helpers test",
+      "author": "Alexis Lothor\u00e9",
+      "url": "https://lore.kernel.org/bpf/20261216-perf_event_helpers_testing_improvements-v1-3-d2c45b088d44@bootlin.com/",
+      "date": "2026-12-16T10:57:14",
+      "series": [
+        {
+          "id": 1245306,
+          "url": "https://patchwork.kernel.org/api/series/1245306/",
+          "web_url": "https://patchwork.kernel.org/series/1245306/",
+          "date": "2026-12-16T10:57:11",
+          "name": "selftests/bpf: a few small follow-up fixes for perf_event_helpers",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1245306/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/3] selftests/bpf: make sure that the tested perf program had the opportunity to run once",
+      "author": "Alexis Lothor\u00e9",
+      "url": "https://lore.kernel.org/bpf/20261216-perf_event_helpers_testing_improvements-v1-2-d2c45b088d44@bootlin.com/",
+      "date": "2026-12-16T10:57:13",
+      "series": [
+        {
+          "id": 1245306,
+          "url": "https://patchwork.kernel.org/api/series/1245306/",
+          "web_url": "https://patchwork.kernel.org/series/1245306/",
+          "date": "2026-12-16T10:57:11",
+          "name": "selftests/bpf: a few small follow-up fixes for perf_event_helpers",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1245306/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/3] selftests/bpf: use proper assert on returned fd",
+      "author": "Alexis Lothor\u00e9",
+      "url": "https://lore.kernel.org/bpf/20261216-perf_event_helpers_testing_improvements-v1-1-d2c45b088d44@bootlin.com/",
+      "date": "2026-12-16T10:57:12",
+      "series": [
+        {
+          "id": 1245306,
+          "url": "https://patchwork.kernel.org/api/series/1245306/",
+          "web_url": "https://patchwork.kernel.org/series/1245306/",
+          "date": "2026-12-16T10:57:11",
+          "name": "selftests/bpf: a few small follow-up fixes for perf_event_helpers",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1245306/mbox/"
+        }
+      ]
+    },
     {
       "title": "[bpf-next,v2,4/4] selftests/bpf: Test uprobes and fork() with busy mmap_lock",
       "author": "JP Kobryn (CrowdStrike)",
@@ -516,7 +873,7 @@
     },
     {
       "title": "[bpf-next,6/6] samples/bpf: drop sampleip example",
-      "author": "Alexis Lothor\u00e9 (eBPF Foundation)",
+      "author": "Alexis Lothor\u00e9",
       "url": "https://lore.kernel.org/bpf/20261215-clean_bpf_samples-v1-6-2095cdeda6a4@bootlin.com/",
       "date": "2026-12-15T13:57:58",
       "series": [
@@ -533,7 +890,7 @@
     },
     {
       "title": "[bpf-next,5/6] samples/bpf: drop the tracex6 sample",
-      "author": "Alexis Lothor\u00e9 (eBPF Foundation)",
+      "author": "Alexis Lothor\u00e9",
       "url": "https://lore.kernel.org/bpf/20261215-clean_bpf_samples-v1-5-2095cdeda6a4@bootlin.com/",
       "date": "2026-12-15T13:57:57",
       "series": [
@@ -550,7 +907,7 @@
     },
     {
       "title": "[bpf-next,4/6] samples/bpf: drop the trace_event sample",
-      "author": "Alexis Lothor\u00e9 (eBPF Foundation)",
+      "author": "Alexis Lothor\u00e9",
       "url": "https://lore.kernel.org/bpf/20261215-clean_bpf_samples-v1-4-2095cdeda6a4@bootlin.com/",
       "date": "2026-12-15T13:57:56",
       "series": [
@@ -567,7 +924,7 @@
     },
     {
       "title": "[bpf-next,3/6] selftests/bpf: Add tests for other bpf_perf_ helpers",
-      "author": "Alexis Lothor\u00e9 (eBPF Foundation)",
+      "author": "Alexis Lothor\u00e9",
       "url": "https://lore.kernel.org/bpf/20261215-clean_bpf_samples-v1-3-2095cdeda6a4@bootlin.com/",
       "date": "2026-12-15T13:57:55",
       "series": [
@@ -584,7 +941,7 @@
     },
     {
       "title": "[bpf-next,2/6] selftests/bpf: Rename pe_preserve_elems test to perf_event_helpers",
-      "author": "Alexis Lothor\u00e9 (eBPF Foundation)",
+      "author": "Alexis Lothor\u00e9",
       "url": "https://lore.kernel.org/bpf/20261215-clean_bpf_samples-v1-2-2095cdeda6a4@bootlin.com/",
       "date": "2026-12-15T13:57:54",
       "series": [
@@ -601,7 +958,7 @@
     },
     {
       "title": "[bpf-next,1/6] samples/bpf: Drop stale test_overhead build rule",
-      "author": "Alexis Lothor\u00e9 (eBPF Foundation)",
+      "author": "Alexis Lothor\u00e9",
       "url": "https://lore.kernel.org/bpf/20261215-clean_bpf_samples-v1-1-2095cdeda6a4@bootlin.com/",
       "date": "2026-12-15T13:57:53",
       "series": [
