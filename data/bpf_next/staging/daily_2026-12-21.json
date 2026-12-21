@@ -1,0 +1,161 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-20",
+  "period_end": "2026-12-21",
+  "fetched_at": "2026-12-21T18:43:29Z",
+  "patches": [
+    {
+      "title": "linux-next: manual merge of the bpf-next tree with the origin tree",
+      "author": "Mark Brown",
+      "url": "https://lore.kernel.org/bpf/ayk2M37Gf6Z4Bo1O@sirena.org.uk/",
+      "date": "2026-12-21T14:22:43",
+      "series": [
+        {
+          "id": 1250387,
+          "url": "https://patchwork.kernel.org/api/series/1250387/",
+          "web_url": "https://patchwork.kernel.org/series/1250387/",
+          "date": "2026-12-21T14:22:43",
+          "name": "linux-next: manual merge of the bpf-next tree with the origin tree",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250387/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test a weak typed ksym that only kallsyms has",
+      "author": "Geyslan Greg\u00f3rio",
+      "url": "https://lore.kernel.org/bpf/20261221-libbpf-typed-ksyms-kallsyms-v1-2-4bbeb7f63aa4@condado.dev/",
+      "date": "2026-12-21T13:29:02",
+      "series": [
+        {
+          "id": 1250331,
+          "url": "https://patchwork.kernel.org/api/series/1250331/",
+          "web_url": "https://patchwork.kernel.org/series/1250331/",
+          "date": "2026-12-21T13:29:02",
+          "name": "libbpf: Fix weak typed ksyms found only in kallsyms",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250331/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] libbpf: Do not resolve typed ksyms through kallsyms",
+      "author": "Geyslan Greg\u00f3rio",
+      "url": "https://lore.kernel.org/bpf/20261221-libbpf-typed-ksyms-kallsyms-v1-1-4bbeb7f63aa4@condado.dev/",
+      "date": "2026-12-21T13:29:01",
+      "series": [
+        {
+          "id": 1250331,
+          "url": "https://patchwork.kernel.org/api/series/1250331/",
+          "web_url": "https://patchwork.kernel.org/series/1250331/",
+          "date": "2026-12-21T13:29:02",
+          "name": "libbpf: Fix weak typed ksyms found only in kallsyms",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250331/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next] bpf: Use synchronize_net() for XDP dispatcher updates",
+      "author": "Qiliang Yuan",
+      "url": "https://lore.kernel.org/bpf/20261221-feat-xdp-dispatcher-sync-net-v1-1-e0ba1265669f@linux.dev/",
+      "date": "2026-12-21T09:57:25",
+      "series": [
+        {
+          "id": 1250130,
+          "url": "https://patchwork.kernel.org/api/series/1250130/",
+          "web_url": "https://patchwork.kernel.org/series/1250130/",
+          "date": "2026-12-21T09:57:25",
+          "name": "[bpf-next] bpf: Use synchronize_net() for XDP dispatcher updates",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250130/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,2/2] selftests/bpf: Test narrow reads from inside an 8-byte scalar spill",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261220193845.4016153-3-priya13swarn@gmail.com/",
+      "date": "2026-12-20T19:38:45",
+      "series": [
+        {
+          "id": 1249640,
+          "url": "https://patchwork.kernel.org/api/series/1249640/",
+          "web_url": "https://patchwork.kernel.org/series/1249640/",
+          "date": "2026-12-20T19:38:43",
+          "name": "bpf: Fill a narrow read from inside an 8-byte scalar spill",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1249640/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v3,1/2] bpf: Fill a narrow read from inside an 8-byte scalar spill",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261220193845.4016153-2-priya13swarn@gmail.com/",
+      "date": "2026-12-20T19:38:44",
+      "series": [
+        {
+          "id": 1249640,
+          "url": "https://patchwork.kernel.org/api/series/1249640/",
+          "web_url": "https://patchwork.kernel.org/series/1249640/",
+          "date": "2026-12-20T19:38:43",
+          "name": "bpf: Fill a narrow read from inside an 8-byte scalar spill",
+          "version": 3,
+          "mbox": "https://patchwork.kernel.org/series/1249640/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/2] selftests/bpf: Test narrow reads from inside an 8-byte scalar spill",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261220081215.3950615-3-priya13swarn@gmail.com/",
+      "date": "2026-12-20T08:12:15",
+      "series": [
+        {
+          "id": 1249256,
+          "url": "https://patchwork.kernel.org/api/series/1249256/",
+          "web_url": "https://patchwork.kernel.org/series/1249256/",
+          "date": "2026-12-20T08:12:13",
+          "name": "bpf: Fill a narrow read from inside an 8-byte scalar spill",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1249256/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/2] bpf: Fill a narrow read from inside an 8-byte scalar spill",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261220081215.3950615-2-priya13swarn@gmail.com/",
+      "date": "2026-12-20T08:12:14",
+      "series": [
+        {
+          "id": 1249256,
+          "url": "https://patchwork.kernel.org/api/series/1249256/",
+          "web_url": "https://patchwork.kernel.org/series/1249256/",
+          "date": "2026-12-20T08:12:13",
+          "name": "bpf: Fill a narrow read from inside an 8-byte scalar spill",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1249256/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,2/2] selftests/bpf: Test graph root teardown with a resilient spin lock",
+      "author": "Quan Sun",
+      "url": "https://lore.kernel.org/bpf/20261220004608.2581389-1-m202672221@hust.edu.cn/",
+      "date": "2026-12-20T00:46:08",
+      "series": [
+        {
+          "id": 1248967,
+          "url": "https://patchwork.kernel.org/api/series/1248967/",
+          "web_url": "https://patchwork.kernel.org/series/1248967/",
+          "date": "2026-12-19T16:06:14",
+          "name": "Free BPF graph roots without taking the object lock",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1248967/mbox/"
+        }
+      ]
+    }
+  ]
+}
