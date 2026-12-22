@@ -1,0 +1,382 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-21",
+  "period_end": "2026-12-22",
+  "fetched_at": "2026-12-22T16:32:06Z",
+  "patches": [
+    {
+      "title": "[bpf-next,v2] bpf: Use synchronize_net() for XDP dispatcher updates",
+      "author": "Qiliang Yuan",
+      "url": "https://lore.kernel.org/bpf/20261222-feat-xdp-dispatcher-sync-net-v2-1-65f2d86e5874@linux.dev/",
+      "date": "2026-12-22T09:57:47",
+      "series": [
+        {
+          "id": 1251155,
+          "url": "https://patchwork.kernel.org/api/series/1251155/",
+          "web_url": "https://patchwork.kernel.org/series/1251155/",
+          "date": "2026-12-22T09:57:47",
+          "name": "[bpf-next,v2] bpf: Use synchronize_net() for XDP dispatcher updates",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251155/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,6/6] selftests/bpf: Test ranges of callbacks, ctx fields, rodata and stack",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-7-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:17",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,5/6] bpf: Give the union of spilled scalars to a stack read at a variable offset",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-6-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:16",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,4/6] bpf: Bound a read-only map read at a variable offset",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-5-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:15",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,3/6] bpf: Give ranges to __sk_buff pkt_type and vlan_present",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-4-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:14",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/6] bpf: Bound the key of an array map read in a callback",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-3-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:13",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/6] bpf: Bound the index that bpf_loop() passes to its callback",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-2-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:12",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next] bpf, arm32: Implement 32- and 64-bit BPF_ATOMIC JIT",
+      "author": "Wei-chung Hsu",
+      "url": "https://lore.kernel.org/bpf/20261222001432.2966576-1-weihsu@google.com/",
+      "date": "2026-12-22T00:14:31",
+      "series": [
+        {
+          "id": 1250726,
+          "url": "https://patchwork.kernel.org/api/series/1250726/",
+          "web_url": "https://patchwork.kernel.org/series/1250726/",
+          "date": "2026-12-22T00:14:31",
+          "name": "[bpf-next] bpf, arm32: Implement 32- and 64-bit BPF_ATOMIC JIT",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250726/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test a bound that reaches a number through a compare",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261221232806.4149866-3-priya13swarn@gmail.com/",
+      "date": "2026-12-21T23:28:06",
+      "series": [
+        {
+          "id": 1250695,
+          "url": "https://patchwork.kernel.org/api/series/1250695/",
+          "web_url": "https://patchwork.kernel.org/series/1250695/",
+          "date": "2026-12-21T23:28:04",
+          "name": "bpf: Keep the difference of two numbers that a jump compares",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250695/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] bpf: Keep the difference of two numbers that a jump compares",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261221232806.4149866-2-priya13swarn@gmail.com/",
+      "date": "2026-12-21T23:28:05",
+      "series": [
+        {
+          "id": 1250695,
+          "url": "https://patchwork.kernel.org/api/series/1250695/",
+          "web_url": "https://patchwork.kernel.org/series/1250695/",
+          "date": "2026-12-21T23:28:04",
+          "name": "bpf: Keep the difference of two numbers that a jump compares",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250695/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,6/6] selftests/bpf: Test ranges of callbacks, ctx fields, rodata and stack",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261221231643.4148390-7-priya13swarn@gmail.com/",
+      "date": "2026-12-21T23:16:43",
+      "series": [
+        {
+          "id": 1250686,
+          "url": "https://patchwork.kernel.org/api/series/1250686/",
+          "web_url": "https://patchwork.kernel.org/series/1250686/",
+          "date": "2026-12-21T23:16:37",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250686/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,5/6] bpf: Give the union of spilled scalars to a stack read at a variable offset",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261221231643.4148390-6-priya13swarn@gmail.com/",
+      "date": "2026-12-21T23:16:42",
+      "series": [
+        {
+          "id": 1250686,
+          "url": "https://patchwork.kernel.org/api/series/1250686/",
+          "web_url": "https://patchwork.kernel.org/series/1250686/",
+          "date": "2026-12-21T23:16:37",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250686/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,4/6] bpf: Bound a read-only map read at a variable offset",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261221231643.4148390-5-priya13swarn@gmail.com/",
+      "date": "2026-12-21T23:16:41",
+      "series": [
+        {
+          "id": 1250686,
+          "url": "https://patchwork.kernel.org/api/series/1250686/",
+          "web_url": "https://patchwork.kernel.org/series/1250686/",
+          "date": "2026-12-21T23:16:37",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250686/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,3/6] bpf: Give ranges to __sk_buff fields read from narrower fields",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261221231643.4148390-4-priya13swarn@gmail.com/",
+      "date": "2026-12-21T23:16:40",
+      "series": [
+        {
+          "id": 1250686,
+          "url": "https://patchwork.kernel.org/api/series/1250686/",
+          "web_url": "https://patchwork.kernel.org/series/1250686/",
+          "date": "2026-12-21T23:16:37",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250686/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/6] bpf: Bound the key of an array map read in a callback",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261221231643.4148390-3-priya13swarn@gmail.com/",
+      "date": "2026-12-21T23:16:39",
+      "series": [
+        {
+          "id": 1250686,
+          "url": "https://patchwork.kernel.org/api/series/1250686/",
+          "web_url": "https://patchwork.kernel.org/series/1250686/",
+          "date": "2026-12-21T23:16:37",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250686/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/6] bpf: Bound the index that bpf_loop() passes to its callback",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261221231643.4148390-2-priya13swarn@gmail.com/",
+      "date": "2026-12-21T23:16:38",
+      "series": [
+        {
+          "id": 1250686,
+          "url": "https://patchwork.kernel.org/api/series/1250686/",
+          "web_url": "https://patchwork.kernel.org/series/1250686/",
+          "date": "2026-12-21T23:16:37",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250686/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,2/2] selftests/bpf: Test reading user floating-point registers",
+      "author": "Derek Parker",
+      "url": "https://lore.kernel.org/bpf/20261221220819.3618546-3-deparker@redhat.com/",
+      "date": "2026-12-21T22:08:19",
+      "series": [
+        {
+          "id": 1250668,
+          "url": "https://patchwork.kernel.org/api/series/1250668/",
+          "web_url": "https://patchwork.kernel.org/series/1250668/",
+          "date": "2026-12-21T22:08:17",
+          "name": "bpf: Read user floating-point registers from uprobes",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1250668/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,1/2] bpf: Add kfunc to read user floating-point registers",
+      "author": "Derek Parker",
+      "url": "https://lore.kernel.org/bpf/20261221220819.3618546-2-deparker@redhat.com/",
+      "date": "2026-12-21T22:08:18",
+      "series": [
+        {
+          "id": 1250668,
+          "url": "https://patchwork.kernel.org/api/series/1250668/",
+          "web_url": "https://patchwork.kernel.org/series/1250668/",
+          "date": "2026-12-21T22:08:17",
+          "name": "bpf: Read user floating-point registers from uprobes",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1250668/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "linux-next: manual merge of the bpf-next tree with the origin tree",
+      "author": "Mark Brown",
+      "url": "https://lore.kernel.org/bpf/ayk2M37Gf6Z4Bo1O@sirena.org.uk/",
+      "date": "2026-12-21T14:22:43",
+      "series": [
+        {
+          "id": 1250387,
+          "url": "https://patchwork.kernel.org/api/series/1250387/",
+          "web_url": "https://patchwork.kernel.org/series/1250387/",
+          "date": "2026-12-21T14:22:43",
+          "name": "linux-next: manual merge of the bpf-next tree with the origin tree",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250387/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test a weak typed ksym that only kallsyms has",
+      "author": "Geyslan Greg\u00f3rio",
+      "url": "https://lore.kernel.org/bpf/20261221-libbpf-typed-ksyms-kallsyms-v1-2-4bbeb7f63aa4@condado.dev/",
+      "date": "2026-12-21T13:29:02",
+      "series": [
+        {
+          "id": 1250331,
+          "url": "https://patchwork.kernel.org/api/series/1250331/",
+          "web_url": "https://patchwork.kernel.org/series/1250331/",
+          "date": "2026-12-21T13:29:02",
+          "name": "libbpf: Fix weak typed ksyms found only in kallsyms",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250331/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] libbpf: Do not resolve typed ksyms through kallsyms",
+      "author": "Geyslan Greg\u00f3rio",
+      "url": "https://lore.kernel.org/bpf/20261221-libbpf-typed-ksyms-kallsyms-v1-1-4bbeb7f63aa4@condado.dev/",
+      "date": "2026-12-21T13:29:01",
+      "series": [
+        {
+          "id": 1250331,
+          "url": "https://patchwork.kernel.org/api/series/1250331/",
+          "web_url": "https://patchwork.kernel.org/series/1250331/",
+          "date": "2026-12-21T13:29:02",
+          "name": "libbpf: Fix weak typed ksyms found only in kallsyms",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250331/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next] bpf: Use synchronize_net() for XDP dispatcher updates",
+      "author": "Qiliang Yuan",
+      "url": "https://lore.kernel.org/bpf/20261221-feat-xdp-dispatcher-sync-net-v1-1-e0ba1265669f@linux.dev/",
+      "date": "2026-12-21T09:57:25",
+      "series": [
+        {
+          "id": 1250130,
+          "url": "https://patchwork.kernel.org/api/series/1250130/",
+          "web_url": "https://patchwork.kernel.org/series/1250130/",
+          "date": "2026-12-21T09:57:25",
+          "name": "[bpf-next] bpf: Use synchronize_net() for XDP dispatcher updates",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250130/mbox/"
+        }
+      ]
+    }
+  ]
+}
