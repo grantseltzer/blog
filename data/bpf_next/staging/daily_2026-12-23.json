@@ -1,0 +1,569 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-22",
+  "period_end": "2026-12-23",
+  "fetched_at": "2026-12-23T16:22:37Z",
+  "patches": [
+    {
+      "title": "[bpf-next,v4,3/3] selftests/bpf: libarena: Cache the rbtree's leftmost node and count",
+      "author": "Changwoo Min",
+      "url": "https://lore.kernel.org/bpf/20261223150506.447388-4-changwoo@igalia.com/",
+      "date": "2026-12-23T15:05:06",
+      "series": [
+        {
+          "id": 1252386,
+          "url": "https://patchwork.kernel.org/api/series/1252386/",
+          "web_url": "https://patchwork.kernel.org/series/1252386/",
+          "date": "2026-12-23T15:05:04",
+          "name": "selftests/bpf: libarena: Add ordered-walk and lockless-peek support to the rbtree",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1252386/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,2/3] selftests/bpf: libarena: Add rb_next()",
+      "author": "Changwoo Min",
+      "url": "https://lore.kernel.org/bpf/20261223150506.447388-3-changwoo@igalia.com/",
+      "date": "2026-12-23T15:05:05",
+      "series": [
+        {
+          "id": 1252386,
+          "url": "https://patchwork.kernel.org/api/series/1252386/",
+          "web_url": "https://patchwork.kernel.org/series/1252386/",
+          "date": "2026-12-23T15:05:04",
+          "name": "selftests/bpf: libarena: Add ordered-walk and lockless-peek support to the rbtree",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1252386/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,1/3] selftests/bpf: libarena: Order equal rbtree keys FIFO",
+      "author": "Changwoo Min",
+      "url": "https://lore.kernel.org/bpf/20261223150506.447388-2-changwoo@igalia.com/",
+      "date": "2026-12-23T15:05:04",
+      "series": [
+        {
+          "id": 1252386,
+          "url": "https://patchwork.kernel.org/api/series/1252386/",
+          "web_url": "https://patchwork.kernel.org/series/1252386/",
+          "date": "2026-12-23T15:05:04",
+          "name": "selftests/bpf: libarena: Add ordered-walk and lockless-peek support to the rbtree",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1252386/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test clearing a program log buffer after object load",
+      "author": "Haowen Deng",
+      "url": "https://lore.kernel.org/bpf/20261223114210.675-3-denghaowen59@gmail.com/",
+      "date": "2026-12-23T11:42:10",
+      "series": [
+        {
+          "id": 1252220,
+          "url": "https://patchwork.kernel.org/api/series/1252220/",
+          "web_url": "https://patchwork.kernel.org/series/1252220/",
+          "date": "2026-12-23T11:42:08",
+          "name": "libbpf: Allow clearing program log buffers after object load",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1252220/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] libbpf: Allow clearing a program's log buffer after object load",
+      "author": "Haowen Deng",
+      "url": "https://lore.kernel.org/bpf/20261223114210.675-2-denghaowen59@gmail.com/",
+      "date": "2026-12-23T11:42:09",
+      "series": [
+        {
+          "id": 1252220,
+          "url": "https://patchwork.kernel.org/api/series/1252220/",
+          "web_url": "https://patchwork.kernel.org/series/1252220/",
+          "date": "2026-12-23T11:42:08",
+          "name": "libbpf: Allow clearing program log buffers after object load",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1252220/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,2/2] selftests/bpf: Test graph root teardown with a resilient spin lock",
+      "author": "Quan Sun",
+      "url": "https://lore.kernel.org/bpf/20261223082353.29507-3-m202672221@hust.edu.cn/",
+      "date": "2026-12-23T08:23:53",
+      "series": [
+        {
+          "id": 1252089,
+          "url": "https://patchwork.kernel.org/api/series/1252089/",
+          "web_url": "https://patchwork.kernel.org/series/1252089/",
+          "date": "2026-12-23T08:23:53",
+          "name": "Free BPF graph roots without taking the object lock",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1252089/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,1/2] bpf: Free graph roots without taking the object lock",
+      "author": "Quan Sun",
+      "url": "https://lore.kernel.org/bpf/20261223082353.29507-2-m202672221@hust.edu.cn/",
+      "date": "2026-12-23T08:23:52",
+      "series": [
+        {
+          "id": 1252089,
+          "url": "https://patchwork.kernel.org/api/series/1252089/",
+          "web_url": "https://patchwork.kernel.org/series/1252089/",
+          "date": "2026-12-23T08:23:53",
+          "name": "Free BPF graph roots without taking the object lock",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1252089/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,6/6] selftests/bpf: Exercise rewrites at instruction page boundaries",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/5b4948b5b8dfb4e941539b21f9ff228c890fe9fb.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:31",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,5/6] bpf: Test helper fixups and instruction permissions",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/c410627cf0cc5edbf372ab2c054f80f5e5148ce1.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:30",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,4/6] bpf: Protect loaded instruction pages before verification",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/c7c57b57436c4e7be7a345655a2637a4e0b60bdb.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:29",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,3/6] bpf: Finish instruction fixups before queuing edits",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/62ae0aa42ae478d4bfa0eda5c60ba012092c746e.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:28",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,2/6] bpf: Reuse sealed images across verifier rewrites",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/b86b258107ba0508254bf137ba6aeb0ad09e4c41.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:27",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,1/6] bpf: Prepare page-aligned verifier instruction storage",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/d8a47c11939dbb18579e9ad183ccb04e608ce4c6.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:26",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test stack writes at a variable offset over spilled scalars",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222230743.19188-3-priya13swarn@gmail.com/",
+      "date": "2026-12-22T23:07:43",
+      "series": [
+        {
+          "id": 1251706,
+          "url": "https://patchwork.kernel.org/api/series/1251706/",
+          "web_url": "https://patchwork.kernel.org/series/1251706/",
+          "date": "2026-12-22T23:07:41",
+          "name": "bpf: Keep spilled scalars over a stack write at a variable offset",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1251706/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] bpf: Keep spilled scalars over a stack write at a variable offset",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222230743.19188-2-priya13swarn@gmail.com/",
+      "date": "2026-12-22T23:07:42",
+      "series": [
+        {
+          "id": 1251706,
+          "url": "https://patchwork.kernel.org/api/series/1251706/",
+          "web_url": "https://patchwork.kernel.org/series/1251706/",
+          "date": "2026-12-22T23:07:41",
+          "name": "bpf: Keep spilled scalars over a stack write at a variable offset",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1251706/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RESEND,bpf-next,2/2] bpf, parisc: Add support for BPF_MOVSX in the parisc32 JIT",
+      "author": "Nicholas Dudar",
+      "url": "https://lore.kernel.org/bpf/20261222-parisc_bpf_jit_movsx_20261112-v1-2-6ac19397562b@gmail.com/",
+      "date": "2026-12-22T21:21:03",
+      "series": [
+        {
+          "id": 1251645,
+          "url": "https://patchwork.kernel.org/api/series/1251645/",
+          "web_url": "https://patchwork.kernel.org/series/1251645/",
+          "date": "2026-12-22T21:21:01",
+          "name": "bpf, parisc: Add support for BPF_MOVSX in the JITs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1251645/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RESEND,bpf-next,1/2] bpf, parisc: Add support for BPF_MOVSX in the parisc64 JIT",
+      "author": "Nicholas Dudar",
+      "url": "https://lore.kernel.org/bpf/20261222-parisc_bpf_jit_movsx_20261112-v1-1-6ac19397562b@gmail.com/",
+      "date": "2026-12-22T21:21:02",
+      "series": [
+        {
+          "id": 1251645,
+          "url": "https://patchwork.kernel.org/api/series/1251645/",
+          "web_url": "https://patchwork.kernel.org/series/1251645/",
+          "date": "2026-12-22T21:21:01",
+          "name": "bpf, parisc: Add support for BPF_MOVSX in the JITs",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1251645/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/2] selftests/bpf: Test xlated dumps of signed probe loads",
+      "author": "Vinicius Sampaio",
+      "url": "https://lore.kernel.org/bpf/20261222210905.43708-3-vldsampaio@pm.me/",
+      "date": "2026-12-22T21:09:37",
+      "series": [
+        {
+          "id": 1251639,
+          "url": "https://patchwork.kernel.org/api/series/1251639/",
+          "web_url": "https://patchwork.kernel.org/series/1251639/",
+          "date": "2026-12-22T21:09:29",
+          "name": "Normalize probe instructions in xlated dumps",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251639/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/2] bpf: Normalize probe loads and atomics in xlated dumps",
+      "author": "Vinicius Sampaio",
+      "url": "https://lore.kernel.org/bpf/20261222210905.43708-2-vldsampaio@pm.me/",
+      "date": "2026-12-22T21:09:33",
+      "series": [
+        {
+          "id": 1251639,
+          "url": "https://patchwork.kernel.org/api/series/1251639/",
+          "web_url": "https://patchwork.kernel.org/series/1251639/",
+          "date": "2026-12-22T21:09:29",
+          "name": "Normalize probe instructions in xlated dumps",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251639/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2] bpf, arm32: Implement 32- and 64-bit BPF_ATOMIC JIT",
+      "author": "Wei-chung Hsu",
+      "url": "https://lore.kernel.org/bpf/20261222205016.99056-1-weihsu@google.com/",
+      "date": "2026-12-22T20:50:16",
+      "series": [
+        {
+          "id": 1251625,
+          "url": "https://patchwork.kernel.org/api/series/1251625/",
+          "web_url": "https://patchwork.kernel.org/series/1251625/",
+          "date": "2026-12-22T20:50:16",
+          "name": "[bpf-next,v2] bpf, arm32: Implement 32- and 64-bit BPF_ATOMIC JIT",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251625/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,4/4] selftests/bpf: Run stacktrace_ips raw_tp, tp and fentry tests on arm64",
+      "author": "Andrii Nakryiko",
+      "url": "https://lore.kernel.org/bpf/20261222204206.847953-5-andrii@kernel.org/",
+      "date": "2026-12-22T20:42:06",
+      "series": [
+        {
+          "id": 1251612,
+          "url": "https://patchwork.kernel.org/api/series/1251612/",
+          "web_url": "https://patchwork.kernel.org/series/1251612/",
+          "date": "2026-12-22T20:42:02",
+          "name": "Fix duplicate caller frame in arm64 stack traces",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1251612/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,3/4] selftests/bpf: Add stacktrace_ips test for tracepoint",
+      "author": "Andrii Nakryiko",
+      "url": "https://lore.kernel.org/bpf/20261222204206.847953-4-andrii@kernel.org/",
+      "date": "2026-12-22T20:42:05",
+      "series": [
+        {
+          "id": 1251612,
+          "url": "https://patchwork.kernel.org/api/series/1251612/",
+          "web_url": "https://patchwork.kernel.org/series/1251612/",
+          "date": "2026-12-22T20:42:02",
+          "name": "Fix duplicate caller frame in arm64 stack traces",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1251612/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,2/4] arm64: perf: Don't report the caller twice in caller-regs callchains",
+      "author": "Andrii Nakryiko",
+      "url": "https://lore.kernel.org/bpf/20261222204206.847953-3-andrii@kernel.org/",
+      "date": "2026-12-22T20:42:04",
+      "series": [
+        {
+          "id": 1251612,
+          "url": "https://patchwork.kernel.org/api/series/1251612/",
+          "web_url": "https://patchwork.kernel.org/series/1251612/",
+          "date": "2026-12-22T20:42:02",
+          "name": "Fix duplicate caller frame in arm64 stack traces",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1251612/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,1/4] perf: Make perf_fetch_caller_regs() __always_inline",
+      "author": "Andrii Nakryiko",
+      "url": "https://lore.kernel.org/bpf/20261222204206.847953-2-andrii@kernel.org/",
+      "date": "2026-12-22T20:42:03",
+      "series": [
+        {
+          "id": 1251612,
+          "url": "https://patchwork.kernel.org/api/series/1251612/",
+          "web_url": "https://patchwork.kernel.org/series/1251612/",
+          "date": "2026-12-22T20:42:02",
+          "name": "Fix duplicate caller frame in arm64 stack traces",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1251612/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next] bpf: keep only the header of JITed classic filters and subprograms",
+      "author": "Usama Arif",
+      "url": "https://lore.kernel.org/bpf/20261222173535.770611-1-usama.arif@linux.dev/",
+      "date": "2026-12-22T17:35:35",
+      "series": [
+        {
+          "id": 1251514,
+          "url": "https://patchwork.kernel.org/api/series/1251514/",
+          "web_url": "https://patchwork.kernel.org/series/1251514/",
+          "date": "2026-12-22T17:35:35",
+          "name": "[bpf-next] bpf: keep only the header of JITed classic filters and subprograms",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1251514/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2] bpf: Use synchronize_net() for XDP dispatcher updates",
+      "author": "Qiliang Yuan",
+      "url": "https://lore.kernel.org/bpf/20261222-feat-xdp-dispatcher-sync-net-v2-1-65f2d86e5874@linux.dev/",
+      "date": "2026-12-22T09:57:47",
+      "series": [
+        {
+          "id": 1251155,
+          "url": "https://patchwork.kernel.org/api/series/1251155/",
+          "web_url": "https://patchwork.kernel.org/series/1251155/",
+          "date": "2026-12-22T09:57:47",
+          "name": "[bpf-next,v2] bpf: Use synchronize_net() for XDP dispatcher updates",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251155/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,6/6] selftests/bpf: Test ranges of callbacks, ctx fields, rodata and stack",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-7-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:17",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,5/6] bpf: Give the union of spilled scalars to a stack read at a variable offset",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-6-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:16",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,4/6] bpf: Bound a read-only map read at a variable offset",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-5-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:15",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,3/6] bpf: Give ranges to __sk_buff pkt_type and vlan_present",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-4-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:14",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,2/6] bpf: Bound the key of an array map read in a callback",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-3-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:13",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,1/6] bpf: Bound the index that bpf_loop() passes to its callback",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261222015417.4167978-2-priya13swarn@gmail.com/",
+      "date": "2026-12-22T01:54:12",
+      "series": [
+        {
+          "id": 1250764,
+          "url": "https://patchwork.kernel.org/api/series/1250764/",
+          "web_url": "https://patchwork.kernel.org/series/1250764/",
+          "date": "2026-12-22T01:54:11",
+          "name": "bpf: Ranges from callbacks, ctx fields, rodata and the stack",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1250764/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next] bpf, arm32: Implement 32- and 64-bit BPF_ATOMIC JIT",
+      "author": "Wei-chung Hsu",
+      "url": "https://lore.kernel.org/bpf/20261222001432.2966576-1-weihsu@google.com/",
+      "date": "2026-12-22T00:14:31",
+      "series": [
+        {
+          "id": 1250726,
+          "url": "https://patchwork.kernel.org/api/series/1250726/",
+          "web_url": "https://patchwork.kernel.org/series/1250726/",
+          "date": "2026-12-22T00:14:31",
+          "name": "[bpf-next] bpf, arm32: Implement 32- and 64-bit BPF_ATOMIC JIT",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1250726/mbox/"
+        }
+      ]
+    }
+  ]
+}
