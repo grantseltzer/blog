@@ -1,0 +1,229 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-23",
+  "period_end": "2026-12-24",
+  "fetched_at": "2026-12-24T16:12:17Z",
+  "patches": [
+    {
+      "title": "[bpf-next,v4,3/3] selftests/bpf: libarena: Cache the rbtree's leftmost node and count",
+      "author": "Changwoo Min",
+      "url": "https://lore.kernel.org/bpf/20261223150506.447388-4-changwoo@igalia.com/",
+      "date": "2026-12-23T15:05:06",
+      "series": [
+        {
+          "id": 1252386,
+          "url": "https://patchwork.kernel.org/api/series/1252386/",
+          "web_url": "https://patchwork.kernel.org/series/1252386/",
+          "date": "2026-12-23T15:05:04",
+          "name": "selftests/bpf: libarena: Add ordered-walk and lockless-peek support to the rbtree",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1252386/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,2/3] selftests/bpf: libarena: Add rb_next()",
+      "author": "Changwoo Min",
+      "url": "https://lore.kernel.org/bpf/20261223150506.447388-3-changwoo@igalia.com/",
+      "date": "2026-12-23T15:05:05",
+      "series": [
+        {
+          "id": 1252386,
+          "url": "https://patchwork.kernel.org/api/series/1252386/",
+          "web_url": "https://patchwork.kernel.org/series/1252386/",
+          "date": "2026-12-23T15:05:04",
+          "name": "selftests/bpf: libarena: Add ordered-walk and lockless-peek support to the rbtree",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1252386/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v4,1/3] selftests/bpf: libarena: Order equal rbtree keys FIFO",
+      "author": "Changwoo Min",
+      "url": "https://lore.kernel.org/bpf/20261223150506.447388-2-changwoo@igalia.com/",
+      "date": "2026-12-23T15:05:04",
+      "series": [
+        {
+          "id": 1252386,
+          "url": "https://patchwork.kernel.org/api/series/1252386/",
+          "web_url": "https://patchwork.kernel.org/series/1252386/",
+          "date": "2026-12-23T15:05:04",
+          "name": "selftests/bpf: libarena: Add ordered-walk and lockless-peek support to the rbtree",
+          "version": 4,
+          "mbox": "https://patchwork.kernel.org/series/1252386/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test clearing a program log buffer after object load",
+      "author": "Haowen Deng",
+      "url": "https://lore.kernel.org/bpf/20261223114210.675-3-denghaowen59@gmail.com/",
+      "date": "2026-12-23T11:42:10",
+      "series": [
+        {
+          "id": 1252220,
+          "url": "https://patchwork.kernel.org/api/series/1252220/",
+          "web_url": "https://patchwork.kernel.org/series/1252220/",
+          "date": "2026-12-23T11:42:08",
+          "name": "libbpf: Allow clearing program log buffers after object load",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1252220/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] libbpf: Allow clearing a program's log buffer after object load",
+      "author": "Haowen Deng",
+      "url": "https://lore.kernel.org/bpf/20261223114210.675-2-denghaowen59@gmail.com/",
+      "date": "2026-12-23T11:42:09",
+      "series": [
+        {
+          "id": 1252220,
+          "url": "https://patchwork.kernel.org/api/series/1252220/",
+          "web_url": "https://patchwork.kernel.org/series/1252220/",
+          "date": "2026-12-23T11:42:08",
+          "name": "libbpf: Allow clearing program log buffers after object load",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1252220/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,2/2] selftests/bpf: Test graph root teardown with a resilient spin lock",
+      "author": "Quan Sun",
+      "url": "https://lore.kernel.org/bpf/20261223082353.29507-3-m202672221@hust.edu.cn/",
+      "date": "2026-12-23T08:23:53",
+      "series": [
+        {
+          "id": 1252089,
+          "url": "https://patchwork.kernel.org/api/series/1252089/",
+          "web_url": "https://patchwork.kernel.org/series/1252089/",
+          "date": "2026-12-23T08:23:53",
+          "name": "Free BPF graph roots without taking the object lock",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1252089/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v5,1/2] bpf: Free graph roots without taking the object lock",
+      "author": "Quan Sun",
+      "url": "https://lore.kernel.org/bpf/20261223082353.29507-2-m202672221@hust.edu.cn/",
+      "date": "2026-12-23T08:23:52",
+      "series": [
+        {
+          "id": 1252089,
+          "url": "https://patchwork.kernel.org/api/series/1252089/",
+          "web_url": "https://patchwork.kernel.org/series/1252089/",
+          "date": "2026-12-23T08:23:53",
+          "name": "Free BPF graph roots without taking the object lock",
+          "version": 5,
+          "mbox": "https://patchwork.kernel.org/series/1252089/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,6/6] selftests/bpf: Exercise rewrites at instruction page boundaries",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/5b4948b5b8dfb4e941539b21f9ff228c890fe9fb.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:31",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,5/6] bpf: Test helper fixups and instruction permissions",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/c410627cf0cc5edbf372ab2c054f80f5e5148ce1.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:30",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,4/6] bpf: Protect loaded instruction pages before verification",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/c7c57b57436c4e7be7a345655a2637a4e0b60bdb.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:29",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,3/6] bpf: Finish instruction fixups before queuing edits",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/62ae0aa42ae478d4bfa0eda5c60ba012092c746e.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:28",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,2/6] bpf: Reuse sealed images across verifier rewrites",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/b86b258107ba0508254bf137ba6aeb0ad09e4c41.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:27",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[RFC,bpf-next,v2,1/6] bpf: Prepare page-aligned verifier instruction storage",
+      "author": "nullKratos",
+      "url": "https://lore.kernel.org/bpf/d8a47c11939dbb18579e9ad183ccb04e608ce4c6.1798001241.git.jorgeekratos@gmail.com/",
+      "date": "2026-12-23T05:10:26",
+      "series": [
+        {
+          "id": 1251901,
+          "url": "https://patchwork.kernel.org/api/series/1251901/",
+          "web_url": "https://patchwork.kernel.org/series/1251901/",
+          "date": "2026-12-23T05:10:25",
+          "name": "bpf: Protect instruction pages during verification and JIT compilation",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1251901/mbox/"
+        }
+      ]
+    }
+  ]
+}
