@@ -1,0 +1,586 @@
+{
+  "period": "daily",
+  "period_start": "2026-12-25",
+  "period_end": "2026-12-26",
+  "fetched_at": "2026-12-26T15:34:18Z",
+  "patches": [
+    {
+      "title": "[bpf-next,v2,15/15] bpf, docs: Describe the length of the packet in the equations",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-16-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:26",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,14/15] selftests/bpf: Test sizes and loops that depend on the packet length",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-15-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:25",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,13/15] bpf: Bound the pointers of a loop that only data_end stops",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-14-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:24",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,12/15] bpf: Check packet accesses against the length of the packet",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-13-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:23",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,11/15] bpf: Track the length of the packet in the equations",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-12-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:22",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,10/15] bpf: Keep the length of a packet between 0 and 2^29 - 1 bytes",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-11-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:21",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,09/15] bpf: Bound the part that a truncation drops",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-10-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:20",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,08/15] bpf: Keep the difference of two pointers into one object",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-9-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:19",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,07/15] bpf: Relate two numbers that a jump compares",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-8-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:18",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,06/15] bpf: Search the equations for the largest offset of an access",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-7-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:17",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,05/15] bpf: Add a constant to a scalar without a copy in memory",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-6-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:16",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,04/15] bpf: Find with the equations that a branch of >= is never taken",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-5-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:15",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,03/15] bpf: Compare packet pointers with a 64-bit jump",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-4-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:14",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,02/15] bpf: Let \"p < data_end\" prove one byte",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-3-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:13",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,v2,01/15] bpf: Clear the upper half after a 32-bit operation on a pointer",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261226132126.95296-2-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-26T13:21:12",
+      "series": [
+        {
+          "id": 1254271,
+          "url": "https://patchwork.kernel.org/api/series/1254271/",
+          "web_url": "https://patchwork.kernel.org/series/1254271/",
+          "date": "2026-12-26T13:21:11",
+          "name": "bpf: Track the length of the packet",
+          "version": 2,
+          "mbox": "https://patchwork.kernel.org/series/1254271/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] bpftool: Show the expected attach type in prog show",
+      "author": "Zhenzhong Wu",
+      "url": "https://lore.kernel.org/bpf/20261226063847.400359-3-jt26wzz@gmail.com/",
+      "date": "2026-12-26T06:38:47",
+      "series": [
+        {
+          "id": 1254090,
+          "url": "https://patchwork.kernel.org/api/series/1254090/",
+          "web_url": "https://patchwork.kernel.org/series/1254090/",
+          "date": "2026-12-26T06:38:45",
+          "name": "Report the expected attach type in BPF program info",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1254090/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] bpf: Expose expected_attach_type in bpf_prog_info",
+      "author": "Zhenzhong Wu",
+      "url": "https://lore.kernel.org/bpf/20261226063847.400359-2-jt26wzz@gmail.com/",
+      "date": "2026-12-26T06:38:46",
+      "series": [
+        {
+          "id": 1254090,
+          "url": "https://patchwork.kernel.org/api/series/1254090/",
+          "web_url": "https://patchwork.kernel.org/series/1254090/",
+          "date": "2026-12-26T06:38:45",
+          "name": "Report the expected attach type in BPF program info",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1254090/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,2/2] selftests/bpf: Test jump tables in linked objects",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261225194432.406225-3-priya13swarn@gmail.com/",
+      "date": "2026-12-25T19:44:32",
+      "series": [
+        {
+          "id": 1253931,
+          "url": "https://patchwork.kernel.org/api/series/1253931/",
+          "web_url": "https://patchwork.kernel.org/series/1253931/",
+          "date": "2026-12-25T19:44:30",
+          "name": "libbpf: Adjust jump table entries when linking objects",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253931/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,1/2] libbpf: Adjust jump table entries when linking objects",
+      "author": "Swarn Priya",
+      "url": "https://lore.kernel.org/bpf/20261225194432.406225-2-priya13swarn@gmail.com/",
+      "date": "2026-12-25T19:44:31",
+      "series": [
+        {
+          "id": 1253931,
+          "url": "https://patchwork.kernel.org/api/series/1253931/",
+          "web_url": "https://patchwork.kernel.org/series/1253931/",
+          "date": "2026-12-25T19:44:30",
+          "name": "libbpf: Adjust jump table entries when linking objects",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253931/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,15/15] bpf, docs: Describe the length of the packet in the equations",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-16-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:49",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,14/15] selftests/bpf: Test sizes and loops that depend on the packet length",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-15-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:48",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,13/15] bpf: Bound the pointers of a loop that only data_end stops",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-14-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:47",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,12/15] bpf: Check packet accesses against the length of the packet",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-13-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:46",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,11/15] bpf: Track the length of the packet in the equations",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-12-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:45",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,10/15] bpf: Keep the length of a packet between 0 and 2^29 - 1 bytes",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-11-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:44",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,09/15] bpf: Bound the part that a truncation drops",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-10-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:43",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,08/15] bpf: Keep the difference of two pointers into one object",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-9-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:42",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,07/15] bpf: Relate two numbers that a jump compares",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-8-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:41",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,06/15] bpf: Search the equations for the largest offset of an access",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-7-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:40",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,05/15] bpf: Add a constant to a scalar without a copy in memory",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-6-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:39",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,04/15] bpf: Find with the equations that a branch of >= is never taken",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-5-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:38",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,03/15] bpf: Compare packet pointers with a 64-bit jump",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-4-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:37",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,02/15] bpf: Let \"p < data_end\" prove one byte",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-3-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:36",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    },
+    {
+      "title": "[bpf-next,01/15] bpf: Clear the upper half after a 32-bit operation on a pointer",
+      "author": "Sebastian Drazsky",
+      "url": "https://lore.kernel.org/bpf/20261225130949.55536-2-sebastian@sebastiandrazsky.com/",
+      "date": "2026-12-25T13:09:35",
+      "series": [
+        {
+          "id": 1253802,
+          "url": "https://patchwork.kernel.org/api/series/1253802/",
+          "web_url": "https://patchwork.kernel.org/series/1253802/",
+          "date": "2026-12-25T13:09:44",
+          "name": "bpf: Track the length of the packet",
+          "version": 1,
+          "mbox": "https://patchwork.kernel.org/series/1253802/mbox/"
+        }
+      ]
+    }
+  ]
+}
